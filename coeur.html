@@ -43,10 +43,7 @@
     <!-- Orb zone (2D placeholder — remplacé par 3D en Task 6) -->
     <section class="flex justify-center items-center py-4">
       <div id="orb" class="w-[280px] h-[280px] flex items-center justify-center">
-        <div id="orb-circle" class="w-full h-full rounded-full"
-          style="background: radial-gradient(circle at 38% 36%, rgba(255,220,170,0.95) 0%, rgba(230,155,95,0.80) 40%, rgba(200,110,50,0.55) 70%, rgba(180,90,30,0.20) 100%);
-                 box-shadow: 0 12px 48px -12px rgba(230,155,95,0.55), inset 0 2px 12px rgba(255,255,255,0.35);">
-        </div>
+        <canvas id="orbCanvas" class="w-full h-full"></canvas>
       </div>
     </section>
 
@@ -94,12 +91,17 @@
 <script type="module">
   import { HEART_STATES } from './assets/data/coeur.js';
   import { injectNav } from './assets/js/nav.js';
+  import { mountOrb } from './assets/js/three/checkin-orb.js';
+
+  const orb = mountOrb(document.getElementById('orbCanvas'));
 
   // Render states grid
   const grid = document.getElementById('states-grid');
   grid.innerHTML = HEART_STATES.map(s => `
     <button
       onclick="location.href='prescription.html?state=${s.id}'"
+      onmouseenter="__orb.setState('${s.id}')"
+      onfocus="__orb.setState('${s.id}')"
       class="glass-panel rounded-2xl border border-white/30 flex flex-col items-center justify-center gap-1.5 py-3.5 px-1 shadow-[0_4px_16px_-6px_rgba(230,155,95,0.12)] active:scale-95 transition"
       aria-label="${s.label}"
     >
@@ -107,6 +109,8 @@
       <span class="text-[10px] font-light text-deep-brown/75 leading-tight text-center">${s.label}</span>
     </button>
   `).join('');
+
+  window.__orb = orb;
 
   injectNav('coeur');
 </script>
