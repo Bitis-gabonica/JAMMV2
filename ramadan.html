@@ -35,12 +35,6 @@
     font-variation-settings: 'wght' 200;
     color: rgba(74,55,40,0.3);
   }
-  .nafila-row:not(.checked) .check-icon::before {
-    content: 'radio_button_unchecked';
-  }
-  .nafila-row.checked .check-icon::before {
-    content: 'check_circle';
-  }
 </style>
 </head>
 <body class="min-h-screen">
@@ -224,7 +218,6 @@
 <script>
   // Toggle fasting card
   function toggleFast() {
-    const card = document.getElementById('fasting-card');
     const btn = document.getElementById('fast-check-btn');
     const icon = btn.querySelector('.material-symbols-outlined');
     const isFasted = btn.dataset.fasted !== 'false';
@@ -267,6 +260,10 @@
       icon.textContent = 'check_circle';
       icon.style.fontVariationSettings = "'FILL' 1,'wght' 200";
       icon.style.color = '#E69B5F';
+      // restore text colors
+      const ps = row.querySelectorAll('p');
+      if (ps[0]) ps[0].style.color = '#4A3728';
+      if (ps[1]) ps[1].style.color = 'rgba(74,55,40,0.50)';
     }
 
     // Update badge count
