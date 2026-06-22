@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Journal du cœur</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&family=Epilogue:wght@100;200;300;400&family=Amiri:ital@0;1&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/app.css"/>
+</head>
+<body class="min-h-screen">
+
+<!-- Fixed gradient background -->
+<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+
+<!-- Mosque silhouette overlay -->
+<div class="fixed top-0 left-0 right-0 h-80 overflow-hidden pointer-events-none z-0 mosque-silhouette">
+  <svg class="w-full h-full fill-deep-brown translate-y-4" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,400 L0,300 L50,300 C70,300 80,260 100,260 C120,260 130,300 150,300 L200,300 L200,220 C220,220 230,160 250,160 C270,160 280,220 300,220 L300,300 L350,300 C370,300 380,240 400,240 C420,240 430,300 450,300 L500,300 L500,100 C525,100 535,20 550,20 C565,20 575,100 600,100 L600,300 L650,300 C670,300 680,250 700,250 C720,250 730,300 750,300 L800,300 L800,200 C820,200 830,140 850,140 C870,140 880,200 900,200 L900,300 L1000,300 L1000,400 Z"></path>
+  </svg>
+</div>
+
+<div class="relative z-10">
+
+  <!-- Header -->
+  <header class="px-6 pt-14 pb-4 text-center">
+    <p class="text-[9px] uppercase tracking-[0.4em] font-light text-deep-brown/45 mb-1">Le Cœur</p>
+    <h1 class="text-[22px] font-extralight tracking-tight text-deep-brown/90" style="font-family: 'Epilogue', sans-serif; font-weight: 200;">Journal du cœur</h1>
+  </header>
+
+  <main class="px-5 pb-40 space-y-6" id="main-content">
+
+    <!-- 7-day band — rendered by JS -->
+    <section id="section-band" class="hidden">
+      <p class="text-[9px] uppercase tracking-[0.35em] font-light text-deep-brown/45 mb-3 text-center">Les 7 derniers jours</p>
+      <div id="day-band" class="flex justify-between gap-2">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Chronological list — rendered by JS -->
+    <section id="section-list" class="hidden">
+      <p class="text-[9px] uppercase tracking-[0.35em] font-light text-deep-brown/45 mb-3">Historique</p>
+      <div id="entry-list" class="space-y-2">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Insight card — rendered by JS -->
+    <section id="section-insight" class="hidden">
+      <div class="glass-panel rounded-[1.75rem] px-5 py-5 border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.15)]">
+        <div class="flex items-center gap-2.5 mb-3">
+          <div class="w-8 h-8 rounded-xl bg-accent-orange/15 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-accent-orange text-[18px]">auto_awesome</span>
+          </div>
+          <p class="text-[8.5px] font-semibold uppercase tracking-[0.35em] text-accent-orange">Ce que ton cœur raconte</p>
+        </div>
+        <p class="text-[13px] font-light text-deep-brown/70 leading-relaxed italic">
+          Exemple — Tu te sens plus serein les jours où tu lis le Coran le matin.
+        </p>
+        <p class="text-[9.5px] font-extralight text-deep-brown/35 mt-2">Analyse personnalisée disponible en Phase 2.</p>
+      </div>
+    </section>
+
+    <!-- Empty state — shown by JS when no entries -->
+    <section id="section-empty" class="hidden">
+      <div class="flex flex-col items-center justify-center py-16 gap-5">
+        <div class="w-16 h-16 rounded-full bg-accent-orange/10 flex items-center justify-center">
+          <span class="material-symbols-outlined text-accent-orange/60 text-[36px]">book_2</span>
+        </div>
+        <div class="text-center">
+          <p class="text-[16px] font-light text-deep-brown/70 tracking-tight">Ton journal commence aujourd&#8217;hui</p>
+          <p class="text-[11.5px] font-extralight text-deep-brown/45 mt-2 leading-relaxed">Note ton état depuis l&#8217;écran Cœur<br/>pour voir ton évolution ici.</p>
+        </div>
+        <a href="coeur.html" class="mt-1 px-6 py-2.5 rounded-full bg-accent-orange/15 text-accent-orange text-[11.5px] font-medium tracking-wide active:scale-95 transition">
+          Commencer
+        </a>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script type="module">
+  import { HEART_STATES } from './assets/data/coeur.js';
+  import { injectNav } from './assets/js/nav.js';
+
+  // ── State → color map (soft palette-coherent tints) ──────────────────────
+  const STATE_COLORS = {
+    anxieux:       '#C98B6B',
+    triste:        '#8FA6B8',
+    colere:        '#D06A4F',
+    perdu:         '#B9AFA3',
+    vide:          '#CFC6BC',
+    reconnaissant: '#E6B566',
+    serein:        '#E69B5F',
+  };
+
+  // Build a lookup map from HEART_STATES by id
+  const stateMap = {};
+  HEART_STATES.forEach(s => { stateMap[s.id] = s; });
+
+  // ── Load journal entries from localStorage ────────────────────────────────
+  let entries = [];
+  try {
+    const raw = localStorage.getItem('coeur_journal_v1');
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) {
+        entries = parsed;
+      }
+    }
+  } catch (e) {
+    entries = [];
+  }
+
+  // ── Helpers ───────────────────────────────────────────────────────────────
+  // Format a YYYY-MM-DD string as « 22 juin »
+  const FR_MONTHS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+  function formatDateFR(dateStr) {
+    const [, m, d] = dateStr.split('-');
+    return `${parseInt(d, 10)} ${FR_MONTHS[parseInt(m, 10) - 1]}`;
+  }
+
+  // Short weekday abbreviations in French
+  const FR_DAYS_SHORT = ['Di','Lu','Ma','Me','Je','Ve','Sa'];
+
+  // Return YYYY-MM-DD string for a given Date object (local time)
+  function toDateStr(date) {
+    const y = date.getFullYear();
+    const m = String(date.getMonth() + 1).padStart(2, '0');
+    const d = String(date.getDate()).padStart(2, '0');
+    return `${y}-${m}-${d}`;
+  }
+
+  // Build a quick lookup: dateStr → entry (latest wins if duplicate dates)
+  const entryByDate = {};
+  entries.forEach(e => { entryByDate[e.date] = e; });
+
+  // ── Branch: empty vs. populated ──────────────────────────────────────────
+  if (entries.length === 0) {
+    document.getElementById('section-empty').classList.remove('hidden');
+  } else {
+    // ── 7-day band ─────────────────────────────────────────────────────────
+    const bandEl = document.getElementById('day-band');
+    const sectionBand = document.getElementById('section-band');
+    sectionBand.classList.remove('hidden');
+
+    const today = new Date();
+    const days = [];
+    for (let i = 6; i >= 0; i--) {
+      const d = new Date(today);
+      d.setDate(today.getDate() - i);
+      days.push(d);
+    }
+
+    bandEl.innerHTML = days.map(d => {
+      const dateStr = toDateStr(d);
+      const entry = entryByDate[dateStr];
+      const dayAbbr = FR_DAYS_SHORT[d.getDay()];
+      const dayNum = d.getDate();
+
+      if (entry && stateMap[entry.state]) {
+        const s = stateMap[entry.state];
+        const color = STATE_COLORS[entry.state] || '#E69B5F';
+        return `
+          <div class="flex-1 flex flex-col items-center gap-1">
+            <div class="w-full rounded-2xl py-2.5 flex flex-col items-center gap-1 border border-white/40"
+                 style="background: ${color}22; border-color: ${color}44;">
+              <span class="material-symbols-outlined text-[17px]" style="color:${color}; font-variation-settings:'FILL' 0,'wght' 300;">${s.icon}</span>
+              <span class="text-[10px] font-semibold" style="color:${color};">${dayNum}</span>
+            </div>
+            <span class="text-[8.5px] font-light text-deep-brown/45">${dayAbbr}</span>
+          </div>`;
+      } else {
+        const isToday = (i === 0); // last in loop was today
+        const isActuallyToday = dateStr === toDateStr(today);
+        return `
+          <div class="flex-1 flex flex-col items-center gap-1">
+            <div class="w-full rounded-2xl py-2.5 flex flex-col items-center gap-1 border border-white/20"
+                 style="background: rgba(74,55,40,0.04);">
+              <span class="material-symbols-outlined text-[17px] text-deep-brown/20">circle</span>
+              <span class="text-[10px] font-light text-deep-brown/30">${dayNum}</span>
+            </div>
+            <span class="text-[8.5px] font-light ${isActuallyToday ? 'text-accent-orange' : 'text-deep-brown/45'}">${dayAbbr}</span>
+          </div>`;
+      }
+    }).join('');
+
+    // ── Chronological list (most recent first) ──────────────────────────────
+    const listEl = document.getElementById('entry-list');
+    const sectionList = document.getElementById('section-list');
+    sectionList.classList.remove('hidden');
+
+    const sorted = [...entries].sort((a, b) => b.date.localeCompare(a.date));
+    listEl.innerHTML = sorted.map(e => {
+      const s = stateMap[e.state];
+      if (!s) return '';
+      const color = STATE_COLORS[e.state] || '#E69B5F';
+      return `
+        <div class="glass-panel rounded-2xl px-4 py-3.5 border border-white/30 flex items-center gap-3.5"
+             style="box-shadow: 0 4px 16px -6px ${color}30;">
+          <div class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0"
+               style="background: ${color}22;">
+            <span class="material-symbols-outlined text-[20px]" style="color:${color}; font-variation-settings:'FILL' 0,'wght' 300;">${s.icon}</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <p class="text-[12.5px] font-light text-deep-brown/85 leading-snug">${s.label}</p>
+            <p class="text-[10px] font-extralight text-deep-brown/45 mt-0.5">${formatDateFR(e.date)}</p>
+          </div>
+        </div>`;
+    }).join('');
+
+    // ── Insight card ────────────────────────────────────────────────────────
+    document.getElementById('section-insight').classList.remove('hidden');
+  }
+
+  injectNav('coeur');
+</script>
+
+</body>
+</html>
