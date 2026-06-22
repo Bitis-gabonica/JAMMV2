@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Maladie du cœur</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&family=Epilogue:wght@100;200;300;400&family=Amiri:ital@0;1&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/app.css"/>
+<style>
+  @keyframes slide-up {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .slide-up { animation: slide-up 420ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .slide-up-2 { animation: slide-up 420ms 80ms  cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .slide-up-3 { animation: slide-up 420ms 160ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .slide-up-4 { animation: slide-up 420ms 240ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+</style>
+</head>
+<body class="min-h-screen">
+
+<!-- Fixed gradient background -->
+<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+
+<!-- Mosque silhouette overlay -->
+<div class="fixed top-0 left-0 right-0 h-80 overflow-hidden pointer-events-none z-0 mosque-silhouette">
+  <svg class="w-full h-full fill-deep-brown translate-y-4" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,400 L0,300 L50,300 C70,300 80,260 100,260 C120,260 130,300 150,300 L200,300 L200,220 C220,220 230,160 250,160 C270,160 280,220 300,220 L300,300 L350,300 C370,300 380,240 400,240 C420,240 430,300 450,300 L500,300 L500,100 C525,100 535,20 550,20 C565,20 575,100 600,100 L600,300 L650,300 C670,300 680,250 700,250 C720,250 730,300 750,300 L800,300 L800,200 C820,200 830,140 850,140 C870,140 880,200 900,200 L900,300 L1000,300 L1000,400 Z"></path>
+  </svg>
+</div>
+
+<div class="relative z-10">
+
+  <!-- Header avec bouton retour -->
+  <header class="px-5 pt-12 pb-4 flex items-center gap-3">
+    <button
+      onclick="history.back()"
+      class="w-9 h-9 rounded-full glass-panel border border-white/30 flex items-center justify-center shrink-0 active:scale-95 transition"
+      aria-label="Retour"
+    >
+      <span class="material-symbols-outlined text-deep-brown/70 text-[20px]" style="font-variation-settings:'wght' 300;">arrow_back_ios_new</span>
+    </button>
+    <div class="flex-1 min-w-0">
+      <p id="header-supertitle" class="text-[9px] uppercase tracking-[0.4em] font-light text-deep-brown/45 mb-0.5">Maladie du cœur</p>
+      <h1 id="header-nom" class="text-[18px] font-light tracking-tight text-deep-brown/90 truncate" style="font-family:'Epilogue',sans-serif; font-weight:300;"></h1>
+    </div>
+    <p id="header-arabe" class="font-serif text-deep-brown/50 shrink-0" dir="rtl" style="font-family:'Amiri',serif; font-size:20px;"></p>
+  </header>
+
+  <!-- Contenu — les 4 temps -->
+  <main id="detail-main" class="px-5 pb-40 space-y-4">
+    <!-- Rendered by JS -->
+  </main>
+
+</div>
+
+<script type="module">
+  import { MALADIES, illustrationSVG } from './assets/data/maladies.js';
+  import { injectNav } from './assets/js/nav.js';
+
+  // Lire l'id depuis l'URL
+  const params = new URLSearchParams(location.search);
+  const rawId = params.get('id') || '';
+  const m = MALADIES.find(x => x.id === rawId) || MALADIES[0];
+
+  // Mettre à jour le header
+  document.title = m.nom + ' — cœur';
+  document.getElementById('header-nom').textContent = m.nom;
+  document.getElementById('header-arabe').textContent = m.arabe;
+
+  // Construire les 4 blocs
+  const main = document.getElementById('detail-main');
+
+  main.innerHTML = `
+
+    <!-- ① Ce que c'est -->
+    <section class="glass-panel rounded-[1.75rem] border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.10)] p-5 slide-up">
+      <p class="text-[8.5px] font-semibold uppercase tracking-[0.35em] text-deep-brown/40 mb-3">① Ce que c'est</p>
+      <div class="flex items-start gap-4">
+        <div class="w-16 h-16 shrink-0 opacity-90">
+          ${illustrationSVG(m.illustration)}
+        </div>
+        <p class="text-[14px] font-light text-deep-brown/80 leading-relaxed flex-1">${m.ceQueCest}</p>
+      </div>
+    </section>
+
+    <!-- ② Le statut -->
+    <section class="glass-panel rounded-[1.75rem] border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.08)] px-5 py-4 slide-up-2">
+      <p class="text-[8.5px] font-semibold uppercase tracking-[0.35em] text-deep-brown/40 mb-2">② Le statut</p>
+      <p class="text-[14px] font-medium text-deep-brown/85 leading-relaxed">${m.statut}</p>
+      <p class="text-[9.5px] uppercase tracking-[0.2em] font-light text-deep-brown/40 mt-2">${m.source}</p>
+    </section>
+
+    <!-- ③ Pourquoi ça t'abîme — bloc mis en valeur -->
+    <section class="rounded-[1.75rem] border border-deep-brown/12 bg-deep-brown/[0.07] px-5 py-5 slide-up-3">
+      <p class="text-[8.5px] font-semibold uppercase tracking-[0.35em] text-deep-brown/55 mb-3">③ Pourquoi ça t'abîme</p>
+      <p class="text-[16px] font-light text-deep-brown/90 leading-[1.7] tracking-tight">${m.pourquoi}</p>
+    </section>
+
+    <!-- ④ La sortie — accent orange, ton libérateur -->
+    <section class="rounded-[1.75rem] border border-accent-orange/25 bg-accent-orange/[0.08] px-5 py-5 slide-up-4">
+      <p class="text-[8.5px] font-semibold uppercase tracking-[0.35em] text-accent-orange mb-3">④ La sortie</p>
+      <p class="text-[14px] font-light text-deep-brown/85 leading-relaxed mb-5">${m.sortie}</p>
+      <a
+        href="refuge.html"
+        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-accent-orange/90 text-white text-[11px] font-medium tracking-wide active:scale-95 transition shadow-[0_6px_18px_-6px_rgba(230,155,95,0.55)]"
+      >
+        <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'wght' 300;">spa</span>
+        Aller au Refuge
+      </a>
+    </section>
+
+  `;
+
+  injectNav('coeur');
+</script>
+
+</body>
+</html>
