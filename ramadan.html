@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ramadan Kareem</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&family=Amiri:ital@0;1&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/app.css"/>
+<style>
+  .date-circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 9999px;
+    transition: all 0.3s;
+    border: 0;
+  }
+  .date-circle-inactive {
+    background: rgba(255,255,255,0.20);
+  }
+  .date-circle-active {
+    background: #E69B5F;
+  }
+  .nafila-row { cursor: pointer; }
+  .nafila-row.checked .check-icon {
+    font-variation-settings: 'FILL' 1, 'wght' 200;
+    color: #E69B5F;
+  }
+  .nafila-row:not(.checked) .check-icon {
+    font-variation-settings: 'wght' 200;
+    color: rgba(74,55,40,0.3);
+  }
+  .nafila-row:not(.checked) .check-icon::before {
+    content: 'radio_button_unchecked';
+  }
+  .nafila-row.checked .check-icon::before {
+    content: 'check_circle';
+  }
+</style>
+</head>
+<body class="min-h-screen">
+
+<!-- Background gradient -->
+<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+
+<!-- Mosque silhouette -->
+<div class="fixed top-0 left-0 right-0 h-80 overflow-hidden pointer-events-none z-0 mosque-silhouette">
+  <svg class="w-full h-full fill-current" style="color:#4A3728; transform:translateY(1rem);" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,400 L0,300 L50,300 C70,300 80,260 100,260 C120,260 130,300 150,300 L200,300 L200,220 C220,220 230,160 250,160 C270,160 280,220 300,220 L300,300 L350,300 C370,300 380,240 400,240 C420,240 430,300 450,300 L500,300 L500,100 C525,100 535,20 550,20 C565,20 575,100 600,100 L600,300 L650,300 C670,300 680,250 700,250 C720,250 730,300 750,300 L800,300 L800,200 C820,200 830,140 850,140 C870,140 880,200 900,200 L900,300 L1000,300 L1000,400 Z"/>
+  </svg>
+</div>
+
+<div class="relative z-10">
+
+  <!-- Header -->
+  <header class="px-8 pt-14 pb-4">
+    <div class="flex justify-between items-start">
+      <div class="flex-1">
+        <p class="text-[10px] uppercase tracking-[0.3em] font-light" style="color:rgba(74,55,40,0.50)">Dakar, Sénégal</p>
+        <h1 class="text-3xl font-extralight tracking-tight" style="color:#4A3728; font-family:'Amiri', serif; font-style:italic; font-size:2.25rem;">Ramadan Kareem</h1>
+      </div>
+      <button class="w-10 h-10 rounded-full flex items-center justify-center shrink-0" style="background:rgba(255,255,255,0.30); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,0.10);">
+        <span class="material-symbols-outlined" style="color:rgba(74,55,40,0.60); font-size:1.25rem;">notifications</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Day band -->
+  <div class="px-6 mt-2 mb-6">
+    <div class="flex items-center justify-between gap-2">
+
+      <!-- LUN 07 — active -->
+      <div class="date-circle date-circle-active flex flex-col items-center justify-center">
+        <span class="text-[9px] font-semibold tracking-[0.15em] uppercase" style="color:rgba(255,255,255,0.85)">LUN</span>
+        <span class="text-lg font-light leading-none" style="color:#fff">07</span>
+      </div>
+
+      <!-- MAR 08 -->
+      <div class="date-circle date-circle-inactive flex flex-col items-center justify-center">
+        <span class="text-[9px] font-semibold tracking-[0.15em] uppercase" style="color:rgba(74,55,40,0.40)">MAR</span>
+        <span class="text-lg font-light leading-none" style="color:rgba(74,55,40,0.50)">08</span>
+      </div>
+
+      <!-- MER 09 -->
+      <div class="date-circle date-circle-inactive flex flex-col items-center justify-center">
+        <span class="text-[9px] font-semibold tracking-[0.15em] uppercase" style="color:rgba(74,55,40,0.40)">MER</span>
+        <span class="text-lg font-light leading-none" style="color:rgba(74,55,40,0.50)">09</span>
+      </div>
+
+      <!-- JEU 10 -->
+      <div class="date-circle date-circle-inactive flex flex-col items-center justify-center">
+        <span class="text-[9px] font-semibold tracking-[0.15em] uppercase" style="color:rgba(74,55,40,0.40)">JEU</span>
+        <span class="text-lg font-light leading-none" style="color:rgba(74,55,40,0.50)">10</span>
+      </div>
+
+      <!-- VEN 11 -->
+      <div class="date-circle date-circle-inactive flex flex-col items-center justify-center">
+        <span class="text-[9px] font-semibold tracking-[0.15em] uppercase" style="color:rgba(74,55,40,0.40)">VEN</span>
+        <span class="text-lg font-light leading-none" style="color:rgba(74,55,40,0.50)">11</span>
+      </div>
+
+    </div>
+  </div>
+
+  <main class="px-6 space-y-4 pb-40">
+
+    <!-- Card: J'ai jeûné aujourd'hui -->
+    <section id="fasting-card" class="glass-panel rounded-[2.5rem] p-7 flex items-center justify-between cursor-pointer select-none" onclick="toggleFast()" style="min-height:7rem;">
+      <div>
+        <p class="text-lg font-light" style="color:#4A3728">J&rsquo;ai jeûné aujourd&rsquo;hui</p>
+        <p class="text-sm font-semibold mt-1 tracking-[0.12em] uppercase" style="color:#E69B5F">12 / 30 JOURS</p>
+      </div>
+      <div id="fast-check-btn" class="w-16 h-16 rounded-full flex items-center justify-center shrink-0 transition-all duration-300" style="background:#E69B5F; box-shadow: 0 8px 24px -6px rgba(230,155,95,0.55);">
+        <span class="material-symbols-outlined text-white" style="font-size:2rem; font-variation-settings:'FILL' 1,'wght' 200;">check</span>
+      </div>
+    </section>
+
+    <!-- Card: Temps de prière -->
+    <section class="glass-panel rounded-[2.5rem] p-7">
+      <div class="flex items-center space-x-3 mb-6">
+        <h2 class="text-[11px] font-semibold tracking-[0.2em] uppercase" style="color:rgba(74,55,40,0.75)">Temps de Prière</h2>
+        <div class="flex-grow" style="height:0.5px; background:rgba(74,55,40,0.10);"></div>
+      </div>
+      <div class="flex items-stretch">
+        <!-- SUHUR -->
+        <div class="flex-1 text-center">
+          <p class="text-[10px] font-semibold tracking-[0.25em] uppercase mb-2" style="color:rgba(74,55,40,0.45)">SUHUR</p>
+          <p class="text-4xl font-extralight tabular-nums" style="color:#4A3728; letter-spacing:-0.02em;">05:42</p>
+          <p class="text-[11px] font-light italic mt-1" style="color:rgba(74,55,40,0.45)">Fin de repas</p>
+        </div>
+        <!-- Divider -->
+        <div class="w-px mx-4 self-stretch" style="background:rgba(74,55,40,0.10);"></div>
+        <!-- IFTAR -->
+        <div class="flex-1 text-center">
+          <p class="text-[10px] font-semibold tracking-[0.25em] uppercase mb-2" style="color:rgba(74,55,40,0.45)">IFTAR</p>
+          <p class="text-4xl font-extralight tabular-nums" style="color:#4A3728; letter-spacing:-0.02em;">19:14</p>
+          <p class="text-[11px] font-light italic mt-1" style="color:rgba(74,55,40,0.45)">Rupture</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Card: Nafila du Jour -->
+    <section class="glass-panel rounded-[2.5rem] p-7">
+      <div class="flex items-center space-x-3 mb-6">
+        <h2 class="text-[11px] font-semibold tracking-[0.2em] uppercase" style="color:rgba(74,55,40,0.75)">Nafila du Jour</h2>
+        <div class="flex-grow" style="height:0.5px; background:rgba(74,55,40,0.10);"></div>
+        <span id="nafila-badge" class="text-[9px] font-semibold tracking-[0.15em] px-3 py-1 rounded-full uppercase" style="background:rgba(230,155,95,0.12); color:#E69B5F;">3 / 5</span>
+      </div>
+
+      <div class="space-y-0" id="nafila-list">
+
+        <!-- Row 1 — checked -->
+        <div class="nafila-row checked flex items-center gap-4 py-4 border-b" style="border-color:rgba(74,55,40,0.07);" onclick="toggleNafila(this)">
+          <span class="text-[10px] font-light w-5 text-right shrink-0" style="color:rgba(74,55,40,0.30)">01</span>
+          <div class="flex-1">
+            <p class="text-sm font-medium" style="color:#4A3728">2 Rakaats</p>
+            <p class="text-[11px] font-light" style="color:rgba(74,55,40,0.50)">Fatiha + Al-Kafirun</p>
+          </div>
+          <span class="material-symbols-outlined check-icon shrink-0" style="font-size:1.5rem; font-variation-settings:'FILL' 1,'wght' 200; color:#E69B5F;">check_circle</span>
+        </div>
+
+        <!-- Row 2 — checked -->
+        <div class="nafila-row checked flex items-center gap-4 py-4 border-b" style="border-color:rgba(74,55,40,0.07);" onclick="toggleNafila(this)">
+          <span class="text-[10px] font-light w-5 text-right shrink-0" style="color:rgba(74,55,40,0.30)">02</span>
+          <div class="flex-1">
+            <p class="text-sm font-medium" style="color:#4A3728">2 Rakaats</p>
+            <p class="text-[11px] font-light" style="color:rgba(74,55,40,0.50)">Fatiha + Al-Ikhlas</p>
+          </div>
+          <span class="material-symbols-outlined check-icon shrink-0" style="font-size:1.5rem; font-variation-settings:'FILL' 1,'wght' 200; color:#E69B5F;">check_circle</span>
+        </div>
+
+        <!-- Row 3 — checked -->
+        <div class="nafila-row checked flex items-center gap-4 py-4 border-b" style="border-color:rgba(74,55,40,0.07);" onclick="toggleNafila(this)">
+          <span class="text-[10px] font-light w-5 text-right shrink-0" style="color:rgba(74,55,40,0.30)">03</span>
+          <div class="flex-1">
+            <p class="text-sm font-medium" style="color:#4A3728">2 Rakaats</p>
+            <p class="text-[11px] font-light" style="color:rgba(74,55,40,0.50)">Fatiha + Al-Qadr</p>
+          </div>
+          <span class="material-symbols-outlined check-icon shrink-0" style="font-size:1.5rem; font-variation-settings:'FILL' 1,'wght' 200; color:#E69B5F;">check_circle</span>
+        </div>
+
+        <!-- Row 4 — unchecked -->
+        <div class="nafila-row flex items-center gap-4 py-4 border-b" style="border-color:rgba(74,55,40,0.07);" onclick="toggleNafila(this)">
+          <span class="text-[10px] font-light w-5 text-right shrink-0" style="color:rgba(74,55,40,0.30)">04</span>
+          <div class="flex-1">
+            <p class="text-sm font-medium" style="color:rgba(74,55,40,0.65)">2 Rakaats</p>
+            <p class="text-[11px] font-light" style="color:rgba(74,55,40,0.40)">Fatiha + Al-Falaq</p>
+          </div>
+          <span class="material-symbols-outlined check-icon shrink-0" style="font-size:1.5rem; font-variation-settings:'wght' 200; color:rgba(74,55,40,0.30);">radio_button_unchecked</span>
+        </div>
+
+        <!-- Row 5 — unchecked -->
+        <div class="nafila-row flex items-center gap-4 py-4" onclick="toggleNafila(this)">
+          <span class="text-[10px] font-light w-5 text-right shrink-0" style="color:rgba(74,55,40,0.30)">05</span>
+          <div class="flex-1">
+            <p class="text-sm font-medium" style="color:rgba(74,55,40,0.65)">2 Rakaats</p>
+            <p class="text-[11px] font-light" style="color:rgba(74,55,40,0.40)">Fatiha + An-Nas</p>
+          </div>
+          <span class="material-symbols-outlined check-icon shrink-0" style="font-size:1.5rem; font-variation-settings:'wght' 200; color:rgba(74,55,40,0.30);">radio_button_unchecked</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Hadith -->
+    <section class="py-8 px-4 text-center">
+      <div class="flex justify-center mb-4">
+        <span class="material-symbols-outlined" style="color:rgba(230,155,95,0.35); font-size:1rem;">format_quote</span>
+      </div>
+      <p class="font-serif italic text-lg leading-relaxed" style="color:rgba(74,55,40,0.80); font-family:'Amiri', serif;">
+        &laquo;&nbsp;Le jeûne est un bouclier&nbsp;; que celui qui jeûne ne dise pas de paroles obscènes et ne se comporte pas en ignorant.&nbsp;&raquo;
+      </p>
+      <p class="mt-4 text-[10px] uppercase tracking-[0.3em] font-medium" style="color:rgba(74,55,40,0.30)">Hadith Bukhari</p>
+    </section>
+
+  </main>
+</div>
+
+<script>
+  // Toggle fasting card
+  function toggleFast() {
+    const card = document.getElementById('fasting-card');
+    const btn = document.getElementById('fast-check-btn');
+    const icon = btn.querySelector('.material-symbols-outlined');
+    const isFasted = btn.dataset.fasted !== 'false';
+
+    if (isFasted) {
+      // Uncheck state
+      btn.style.background = 'rgba(255,255,255,0.50)';
+      btn.style.boxShadow = 'none';
+      icon.textContent = 'circle';
+      icon.style.color = 'rgba(74,55,40,0.25)';
+      icon.style.fontVariationSettings = "'FILL' 0,'wght' 200";
+      btn.dataset.fasted = 'false';
+    } else {
+      // Checked state
+      btn.style.background = '#E69B5F';
+      btn.style.boxShadow = '0 8px 24px -6px rgba(230,155,95,0.55)';
+      icon.textContent = 'check';
+      icon.style.color = '#fff';
+      icon.style.fontVariationSettings = "'FILL' 1,'wght' 200";
+      btn.dataset.fasted = 'true';
+    }
+  }
+
+  // Toggle individual nafila rows
+  function toggleNafila(row) {
+    const icon = row.querySelector('.check-icon');
+    const isChecked = row.classList.contains('checked');
+
+    if (isChecked) {
+      row.classList.remove('checked');
+      icon.textContent = 'radio_button_unchecked';
+      icon.style.fontVariationSettings = "'wght' 200";
+      icon.style.color = 'rgba(74,55,40,0.30)';
+      // dim the text
+      row.querySelectorAll('p').forEach(p => {
+        p.style.color = p.style.color.includes('4A3728') && !p.style.color.includes('0.') ? 'rgba(74,55,40,0.65)' : 'rgba(74,55,40,0.40)';
+      });
+    } else {
+      row.classList.add('checked');
+      icon.textContent = 'check_circle';
+      icon.style.fontVariationSettings = "'FILL' 1,'wght' 200";
+      icon.style.color = '#E69B5F';
+    }
+
+    // Update badge count
+    const total = document.querySelectorAll('.nafila-row').length;
+    const done = document.querySelectorAll('.nafila-row.checked').length;
+    document.getElementById('nafila-badge').textContent = done + ' / ' + total;
+  }
+</script>
+
+<script type="module">
+  import { injectNav } from './assets/js/nav.js';
+  injectNav('jour');
+</script>
+</body>
+</html>
