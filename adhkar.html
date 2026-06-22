@@ -145,7 +145,8 @@
 <div id="activeView" class="w-full flex flex-col items-center">
 
 <div class="relative flex items-center justify-center" style="width: 340px; height: 340px;">
-<div id="beadsRing" class="absolute inset-0 pointer-events-none"></div>
+<div id="beadsRing" class="absolute inset-0 pointer-events-none" style="display:none;"></div>
+<canvas id="tasbihCanvas" class="absolute inset-0 pointer-events-none" style="width:340px;height:340px;z-index:0;"></canvas>
 <button id="counterBtn" class="relative w-56 h-56 rounded-full glass-panel border border-white/40 flex items-center justify-center overflow-hidden shadow-[0_8px_40px_-12px_rgba(230,155,95,0.22)] active:scale-[0.985] transition-all duration-300">
 <div id="counterContent" class="relative z-10 flex flex-col items-center pointer-events-none">
 <p class="text-[8.5px] uppercase tracking-[0.4em] text-deep-brown/35 mb-3 font-light">Appuyez</p>
@@ -246,6 +247,8 @@ function renderDots() {
       state.idx = i;
       state.lastTappedBead = -1;
       renderAll(true);
+      mountTasbih3D();
+      syncTasbih3D();
     });
     dotsEl.appendChild(dot);
   });
@@ -379,6 +382,7 @@ counterBtn.addEventListener('click', (e) => {
   renderCurrent(false);
   renderDots();
   renderGlobal();
+  syncTasbih3D();
   if (isDone(state.idx)) {
     state.advancing = true;
     setTimeout(() => {
@@ -394,6 +398,8 @@ counterBtn.addEventListener('click', (e) => {
         state.idx = target;
         state.lastTappedBead = -1;
         renderAll(true);
+        mountTasbih3D();
+        syncTasbih3D();
       }
     }, 900);
   }
@@ -406,6 +412,8 @@ restartBtn.addEventListener('click', () => {
   state.advancing = false;
   hideCompletion();
   renderAll(true);
+  mountTasbih3D();
+  syncTasbih3D();
 });
 
 state.counts[0] = 1;
@@ -413,6 +421,26 @@ state.counts[1] = 3;
 state.counts[2] = 3;
 state.idx = 3;
 renderAll(true);
+</script>
+
+<script type="module">
+  import { mountTasbih } from './assets/js/three/tasbih-beads.js';
+
+  const tasbihCanvas = document.getElementById('tasbihCanvas');
+  let tasbih = null;
+
+  window.mountTasbih3D = function() {
+    tasbih = mountTasbih(tasbihCanvas, adhkar[state.idx].target);
+    tasbih.onTap(() => counterBtn.click());
+  };
+
+  window.syncTasbih3D = function() {
+    if (tasbih) tasbih.setCount(state.counts[state.idx]);
+  };
+
+  // Initial mount and sync on page load
+  mountTasbih3D();
+  syncTasbih3D();
 </script>
 
 <script type="module">
