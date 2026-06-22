@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lecteur · Al-Qur'an</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&amp;family=Epilogue:wght@100;200;300;400&amp;family=Amiri:ital@0;1&amp;family=Scheherazade+New:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'soft-beige': '#F9F4F0',
+          'warm-orange': '#F3D5B5',
+          'deep-brown': '#4A3728',
+          'accent-orange': '#E69B5F',
+          'medium-grey': '#71717A',
+        },
+        fontFamily: {
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+          thin: ['Epilogue', 'sans-serif'],
+          serif: ['Amiri', 'serif'],
+          uthmani: ['"Scheherazade New"', 'serif'],
+        },
+      },
+    },
+  };
+</script>
+<style type="text/tailwindcss">
+  @layer base {
+    body { @apply bg-soft-beige text-deep-brown font-sans antialiased; }
+  }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; }
+  .bg-main-gradient { background: linear-gradient(180deg, #F3D5B5 0%, #F9F4F0 35%); }
+  .glass-panel { background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+  .glass-floating { background: rgba(255, 255, 255, 0.55); backdrop-filter: blur(22px) saturate(140%); -webkit-backdrop-filter: blur(22px) saturate(140%); }
+  .mosque-silhouette {
+    mask-image: linear-gradient(to bottom, black 20%, transparent 90%);
+    -webkit-mask-image: linear-gradient(to bottom, black 20%, transparent 90%);
+    opacity: 0.22;
+  }
+  .thin-line { height: 0.5px; background-color: rgba(74, 55, 40, 0.07); }
+  .custom-scrollbar::-webkit-scrollbar { display: none; }
+  .custom-scrollbar { scrollbar-width: none; }
+  .verse { transition: background-color 400ms ease; }
+  .verse-playing { background: rgba(230, 155, 95, 0.05); }
+  .chip { transition: all 300ms ease; }
+  .chip-active { background: #E69B5F; color: white; }
+  @keyframes info-down {
+    from { opacity: 0; transform: translateY(-6px); max-height: 0; }
+    to { opacity: 1; transform: translateY(0); max-height: 400px; }
+  }
+  .info-open { animation: info-down 400ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+</style>
+<style>
+  body { min-height: max(884px, 100dvh); }
+</style>
+</head>
+<body class="min-h-screen">
+
+<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+<div class="fixed top-0 left-0 right-0 h-96 overflow-hidden pointer-events-none z-0 mosque-silhouette">
+<svg class="absolute inset-x-0 top-0 w-full h-full" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+<path d="M 0 220 Q 120 170 240 210 Q 360 260 490 200 Q 620 140 760 200 Q 880 250 1000 210 L 1000 500 L 0 500 Z" fill="#4A3728" opacity="0.55"></path>
+<path d="M 0 300 Q 140 240 300 290 Q 460 350 600 290 Q 740 240 880 300 Q 940 330 1000 310 L 1000 500 L 0 500 Z" fill="#4A3728" opacity="0.75"></path>
+<path d="M 0 380 Q 180 330 360 370 Q 540 420 720 370 Q 860 335 1000 385 L 1000 500 L 0 500 Z" fill="#4A3728"></path>
+<circle cx="760" cy="130" r="34" fill="none" stroke="#4A3728" stroke-width="1.2" opacity="0.35"></circle>
+<path d="M 774 112 A 22 22 0 1 0 774 150 A 18 18 0 1 1 774 112 Z" fill="#4A3728" opacity="0.45"></path>
+<circle cx="680" cy="80" r="1.4" fill="#4A3728" opacity="0.4"></circle>
+<circle cx="830" cy="100" r="1.1" fill="#4A3728" opacity="0.3"></circle>
+<circle cx="720" cy="180" r="0.9" fill="#4A3728" opacity="0.28"></circle>
+</svg>
+</div>
+
+<div class="relative z-10 pb-44">
+
+<header class="px-5 pt-12 pb-6 flex items-center justify-between gap-3">
+<button aria-label="Retour" onclick="history.back()" class="w-10 h-10 flex items-center justify-center shrink-0 -ml-2 text-deep-brown/70 active:scale-95 transition">
+<span class="material-symbols-outlined text-[22px]">arrow_back_ios_new</span>
+</button>
+<div class="flex-1 text-center min-w-0">
+<h1 id="surahName" class="text-[19px] font-light text-deep-brown/90 tracking-tight truncate" style="font-family: 'Epilogue', sans-serif; font-weight: 300;">Al-Fatiha</h1>
+<p id="surahMeta" class="text-[9.5px] uppercase tracking-[0.35em] font-light text-deep-brown/45 mt-1">Sourate 01 · 7 versets</p>
+</div>
+<button id="infoBtn" aria-label="Info" class="w-10 h-10 flex items-center justify-center shrink-0 -mr-2 text-deep-brown/60 active:scale-95 transition">
+<span class="material-symbols-outlined text-[20px]">info</span>
+</button>
+</header>
+
+<section id="infoPanel" class="hidden overflow-hidden">
+<div class="mx-5 mt-2 mb-6 px-5 py-4 border-y border-deep-brown/[0.08]">
+<p class="text-[9px] uppercase tracking-[0.35em] font-semibold text-accent-orange mb-3">Résumé</p>
+<p id="infoSummary" class="text-[12px] font-light text-deep-brown/75 leading-relaxed mb-4"></p>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<p class="text-[9px] uppercase tracking-[0.3em] font-light text-deep-brown/45 mb-1">Révélation</p>
+<p id="infoRevelation" class="text-[11px] font-light text-deep-brown/75"></p>
+</div>
+<div>
+<p class="text-[9px] uppercase tracking-[0.3em] font-light text-deep-brown/45 mb-1">Thèmes</p>
+<p id="infoThemes" class="text-[11px] font-light text-deep-brown/75"></p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="px-5 mb-2">
+<div class="flex overflow-x-auto custom-scrollbar gap-5 -mx-5 px-5 pb-1" id="reciters">
+</div>
+</section>
+
+<main id="versesList" class="px-5"></main>
+
+</div>
+
+<div class="fixed bottom-5 left-4 right-4 z-40 glass-floating rounded-[2rem] border border-white/40">
+<div class="px-5 pt-4 pb-4">
+<div class="flex items-center justify-between mb-2">
+<p class="text-[9px] uppercase tracking-[0.3em] font-light text-deep-brown/55">
+Verset <span id="playerCurrent" class="font-semibold text-accent-orange tabular-nums">1</span> <span class="text-deep-brown/30">/ <span id="playerTotal" class="tabular-nums">7</span></span>
+</p>
+<p class="text-[10px] font-light text-deep-brown/55 tabular-nums tracking-wider">
+<span id="playerElapsed">0:12</span> <span class="text-deep-brown/30">/ <span id="playerDuration">2:14</span></span>
+</p>
+</div>
+<div class="relative h-[3px] bg-deep-brown/10 rounded-full overflow-hidden mb-4">
+<div id="playerProgress" class="absolute inset-y-0 left-0 bg-accent-orange rounded-full" style="width: 9%"></div>
+</div>
+<div class="flex items-center justify-between">
+<button id="speedBtn" aria-label="Vitesse" class="shrink-0 h-9 px-3 rounded-full bg-white/50 border border-white/25 flex items-center justify-center">
+<span id="speedLabel" class="text-[10px] font-semibold tabular-nums text-deep-brown/75 tracking-wider">1×</span>
+</button>
+<div class="flex items-center gap-5">
+<button id="prevBtn" aria-label="Verset précédent" class="w-10 h-10 rounded-full flex items-center justify-center text-deep-brown/70 active:scale-95 transition">
+<span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 1, 'wght' 200;">skip_previous</span>
+</button>
+<button id="playBtn" aria-label="Lecture" class="w-14 h-14 rounded-full bg-accent-orange flex items-center justify-center text-white active:scale-95 transition">
+<span id="playIcon" class="material-symbols-outlined text-[30px]" style="font-variation-settings: 'FILL' 1, 'wght' 200;">play_arrow</span>
+</button>
+<button id="nextBtn" aria-label="Verset suivant" class="w-10 h-10 rounded-full flex items-center justify-center text-deep-brown/70 active:scale-95 transition">
+<span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 1, 'wght' 200;">skip_next</span>
+</button>
+</div>
+<button id="repeatBtn" aria-label="Répétition" class="shrink-0 w-9 h-9 rounded-full bg-white/50 border border-white/25 flex items-center justify-center relative">
+<span class="material-symbols-outlined text-[18px] text-deep-brown/75" style="font-variation-settings: 'wght' 200;">repeat</span>
+<span id="repeatBadge" class="hidden absolute -top-1 -right-1 px-1 min-w-[16px] h-4 rounded-full bg-accent-orange text-white text-[8px] font-bold flex items-center justify-center tabular-nums">1</span>
+</button>
+</div>
+</div>
+</div>
+
+<script>
+const surahMeta = {
+  1: { name: "Al-Fatiha", arabic: "الفاتحة", translation: "L'Ouverture", type: "M", total: 7, revelation: "Mecque, première sourate complète révélée", themes: "Louange, guidance, supplication", summary: "Appelée « la Mère du Livre », Al-Fatiha ouvre le Coran et structure la prière. Sept versets qui résument la relation entre le serviteur et son Seigneur : louange, reconnaissance de Sa souveraineté, et demande de guidance sur le droit chemin." },
+  2: { name: "Al-Baqara", arabic: "البقرة", translation: "La Vache", type: "D", total: 286, revelation: "Médine, sur plusieurs années après l'Hégire", themes: "Foi, législation, histoire des Prophètes", summary: "Plus longue sourate du Coran. Elle établit les fondements de la communauté musulmane à Médine : piliers de la foi, rites de l'adoration, règles financières et sociales, rappels des récits bibliques relus dans la perspective coranique." },
+  108: { name: "Al-Kawthar", arabic: "الكوثر", translation: "L'Abondance", type: "M", total: 3, revelation: "Mecque, période de difficulté", themes: "Consolation prophétique, abondance", summary: "La plus courte sourate du Coran. Révélée en consolation au Prophète ﷺ face aux moqueurs, elle annonce le don de l'abondance et rappelle l'importance de la prière et du sacrifice." },
+  112: { name: "Al-Ikhlas", arabic: "الإخلاص", translation: "Le Monothéisme Pur", type: "M", total: 4, revelation: "Mecque", themes: "Unicité d'Allah, Tawhid", summary: "Sourate fondamentale du monothéisme. Elle énonce en quatre versets l'unicité absolue d'Allah : Il est Unique, Absolu, n'a pas engendré et n'a pas été engendré, et rien ne Lui ressemble. Équivaut en récompense au tiers du Coran." },
+  113: { name: "Al-Falaq", arabic: "الفلق", translation: "L'Aube Naissante", type: "M", total: 5, revelation: "Mecque", themes: "Protection, invocations", summary: "Première des deux « Mu'awwidhatayn ». Sourate de protection contre les maux extérieurs : l'obscurité, les influences malveillantes, l'envie. À réciter matin et soir." },
+  114: { name: "An-Nas", arabic: "الناس", translation: "Les Hommes", type: "M", total: 6, revelation: "Mecque", themes: "Protection intérieure", summary: "Seconde des « Mu'awwidhatayn ». Sourate de protection contre les chuchotements qui viennent du cœur et des âmes. Complémentaire à Al-Falaq, elle clôt le Coran." },
+};
+
+const surahVerses = {
+  1: [
+    { n: 1, ar: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ", tr: "Bismillāhi r-raḥmāni r-raḥīm", fr: "Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux." },
+    { n: 2, ar: "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ", tr: "Al-ḥamdu lillāhi rabbi l-ʿālamīn", fr: "Louange à Allah, Seigneur de l'univers." },
+    { n: 3, ar: "الرَّحْمَٰنِ الرَّحِيمِ", tr: "Ar-raḥmāni r-raḥīm", fr: "Le Tout Miséricordieux, le Très Miséricordieux," },
+    { n: 4, ar: "مَالِكِ يَوْمِ الدِّينِ", tr: "Māliki yawmi d-dīn", fr: "Maître du Jour de la rétribution." },
+    { n: 5, ar: "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", tr: "Iyyāka naʿbudu wa iyyāka nastaʿīn", fr: "C'est Toi [Seul] que nous adorons, et c'est Toi [Seul] dont nous implorons secours." },
+    { n: 6, ar: "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ", tr: "Ihdinā ṣ-ṣirāṭa l-mustaqīm", fr: "Guide-nous dans le droit chemin," },
+    { n: 7, ar: "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ", tr: "Ṣirāṭa lladhīna anʿamta ʿalayhim ghayri l-maghḍūbi ʿalayhim wa lā ḍ-ḍāllīn", fr: "le chemin de ceux que Tu as comblés de faveurs, non pas de ceux qui ont encouru Ta colère, ni des égarés." },
+  ],
+  108: [
+    { n: 1, ar: "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ", tr: "Innā aʿṭaynāka l-kawthar", fr: "Nous t'avons certes accordé l'Abondance." },
+    { n: 2, ar: "فَصَلِّ لِرَبِّكَ وَانْحَرْ", tr: "Fa-ṣalli li-rabbika wa-nḥar", fr: "Accomplis la prière pour ton Seigneur et sacrifie." },
+    { n: 3, ar: "إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ", tr: "Inna shāniʾaka huwa l-abtar", fr: "Celui qui te hait sera certes sans postérité." },
+  ],
+  112: [
+    { n: 1, ar: "قُلْ هُوَ اللَّهُ أَحَدٌ", tr: "Qul huwa Llāhu aḥad", fr: "Dis : « Il est Allah, Unique." },
+    { n: 2, ar: "اللَّهُ الصَّمَدُ", tr: "Allāhu ṣ-ṣamad", fr: "Allah, Le Seul à être imploré pour ce que nous désirons." },
+    { n: 3, ar: "لَمْ يَلِدْ وَلَمْ يُولَدْ", tr: "Lam yalid wa lam yūlad", fr: "Il n'a jamais engendré, n'a pas été engendré non plus." },
+    { n: 4, ar: "وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ", tr: "Wa lam yakun lahu kufuwan aḥad", fr: "Et nul n'est égal à Lui. »" },
+  ],
+  113: [
+    { n: 1, ar: "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ", tr: "Qul aʿūdhu bi-rabbi l-falaq", fr: "Dis : « Je cherche protection auprès du Seigneur de l'aube naissante," },
+    { n: 2, ar: "مِن شَرِّ مَا خَلَقَ", tr: "Min sharri mā khalaq", fr: "contre le mal des êtres qu'Il a créés," },
+    { n: 3, ar: "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ", tr: "Wa min sharri ghāsiqin idhā waqab", fr: "contre le mal de l'obscurité quand elle s'approfondit," },
+    { n: 4, ar: "وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ", tr: "Wa min sharri n-naffāthāti fī l-ʿuqad", fr: "contre le mal de celles qui soufflent sur les nœuds," },
+    { n: 5, ar: "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ", tr: "Wa min sharri ḥāsidin idhā ḥasad", fr: "et contre le mal de l'envieux quand il envie. »" },
+  ],
+  114: [
+    { n: 1, ar: "قُلْ أَعُوذُ بِرَبِّ النَّاسِ", tr: "Qul aʿūdhu bi-rabbi n-nās", fr: "Dis : « Je cherche protection auprès du Seigneur des hommes," },
+    { n: 2, ar: "مَلِكِ النَّاسِ", tr: "Maliki n-nās", fr: "le Roi des hommes," },
+    { n: 3, ar: "إِلَٰهِ النَّاسِ", tr: "Ilāhi n-nās", fr: "le Dieu des hommes," },
+    { n: 4, ar: "مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ", tr: "Min sharri l-waswāsi l-khannās", fr: "contre le mal du mauvais conseiller, furtif," },
+    { n: 5, ar: "الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ", tr: "Alladhī yuwaswisu fī ṣudūri n-nās", fr: "qui souffle le mal dans les poitrines des hommes," },
+    { n: 6, ar: "مِنَ الْجِنَّةِ وَالنَّاسِ", tr: "Mina l-jinnati wa n-nās", fr: "qu'il soit du nombre des djinns ou des hommes. »" },
+  ],
+};
+
+const reciters = [
+  { id: 'mishary', name: 'Mishary Rashid' },
+  { id: 'sudais', name: 'Al-Sudais' },
+  { id: 'ghamidi', name: 'Al-Ghamidi' },
+  { id: 'muaiqly', name: 'Maher Al-Muaiqly' },
+  { id: 'shatri', name: 'Al-Shatri' },
+  { id: 'husary', name: 'Al-Husary' },
+];
+
+const params = new URLSearchParams(location.search);
+const requestedSurah = parseInt(params.get('surah') || '1', 10);
+const hasVerses = !!surahVerses[requestedSurah];
+const activeSurahId = requestedSurah;
+const verseSourceId = hasVerses ? requestedSurah : 1;
+
+const meta = surahMeta[activeSurahId] || surahMeta[1];
+const verses = surahVerses[verseSourceId];
+
+const state = {
+  reciter: 'mishary',
+  playing: false,
+  currentVerse: 1,
+  speeds: ['0.75×', '1×', '1.25×'],
+  speedIdx: 1,
+  repeatModes: [
+    { label: 'off', badge: null, icon: 'repeat' },
+    { label: '1×',  badge: '1',  icon: 'repeat_one' },
+    { label: '3×',  badge: '3',  icon: 'repeat' },
+    { label: '∞',   badge: '∞',  icon: 'all_inclusive' },
+  ],
+  repeatIdx: 0,
+  bookmarks: new Set(),
+  infoOpen: false,
+};
+
+const $ = (id) => document.getElementById(id);
+const surahName = $('surahName');
+const surahMetaEl = $('surahMeta');
+const infoPanel = $('infoPanel');
+const infoSummary = $('infoSummary');
+const infoRevelation = $('infoRevelation');
+const infoThemes = $('infoThemes');
+const reciterContainer = $('reciters');
+const versesList = $('versesList');
+const playerCurrent = $('playerCurrent');
+const playerTotal = $('playerTotal');
+const playIcon = $('playIcon');
+const speedLabel = $('speedLabel');
+const repeatBadge = $('repeatBadge');
+const repeatBtn = $('repeatBtn');
+
+function renderHeader() {
+  surahName.textContent = meta.name;
+  surahMetaEl.textContent = `Sourate ${String(activeSurahId).padStart(2, '0')} · ${meta.total} versets · ${meta.type === 'M' ? 'Mecquoise' : 'Médinoise'}`;
+  infoSummary.textContent = meta.summary;
+  infoRevelation.textContent = meta.revelation;
+  infoThemes.textContent = meta.themes;
+  playerTotal.textContent = verses.length;
+}
+
+function renderReciters() {
+  reciterContainer.innerHTML = reciters.map(r => `
+    <button data-reciter="${r.id}" class="chip shrink-0 text-[10px] uppercase tracking-[0.2em] pb-1.5 border-b ${r.id === state.reciter ? 'border-accent-orange text-deep-brown/85 font-medium' : 'border-transparent text-deep-brown/45 font-light'}">${r.name}</button>
+  `).join('');
+  reciterContainer.querySelectorAll('button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.reciter = btn.dataset.reciter;
+      renderReciters();
+    });
+  });
+}
+
+function renderVerses() {
+  versesList.innerHTML = verses.map((v, i) => `
+    <article data-verse="${v.n}" class="verse py-10 text-center ${i < verses.length - 1 ? 'border-b border-deep-brown/[0.06]' : ''} ${v.n === state.currentVerse && state.playing ? 'verse-playing' : ''}">
+      <div class="relative w-10 h-10 flex items-center justify-center mx-auto mb-5">
+        <svg class="absolute inset-0 w-full h-full" viewBox="0 0 40 40" fill="none">
+          <g stroke="rgba(74,55,40,0.25)" stroke-width="0.8">
+            <rect x="5" y="5" width="30" height="30"/>
+            <rect x="5" y="5" width="30" height="30" transform="rotate(45 20 20)"/>
+          </g>
+        </svg>
+        <span class="text-[11px] font-light text-deep-brown/75 tabular-nums relative">${String(v.n).padStart(2, '0')}</span>
+      </div>
+      <p class="font-serif text-deep-brown/90 leading-[1.9] mb-5" style="font-size: 26px;" dir="rtl">${v.ar}</p>
+      <p class="uppercase tracking-[0.2em] text-[10.5px] font-normal text-deep-brown/55 mb-3 px-6">${v.tr}</p>
+      <p class="italic font-light text-deep-brown/70 text-[13px] leading-relaxed max-w-[320px] mx-auto">${v.fr}</p>
+      <div class="flex items-center justify-center gap-6 mt-6">
+        <button data-action="bookmark" data-verse="${v.n}" aria-label="Favori" class="w-10 h-10 flex items-center justify-center ${state.bookmarks.has(v.n) ? 'text-accent-orange' : 'text-deep-brown/35'} hover:text-accent-orange active:scale-95 transition">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' ${state.bookmarks.has(v.n) ? 1 : 0}, 'wght' 300;">bookmark</span>
+        </button>
+        <button data-action="play" data-verse="${v.n}" aria-label="Écouter" class="w-10 h-10 flex items-center justify-center text-deep-brown/50 hover:text-accent-orange active:scale-95 transition">
+          <span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1, 'wght' 300;">play_arrow</span>
+        </button>
+        <button data-action="share" data-verse="${v.n}" aria-label="Partager" class="w-10 h-10 flex items-center justify-center text-deep-brown/35 hover:text-accent-orange active:scale-95 transition">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'wght' 300;">ios_share</span>
+        </button>
+      </div>
+    </article>
+  `).join('');
+
+  versesList.querySelectorAll('[data-action]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const action = btn.dataset.action;
+      const n = parseInt(btn.dataset.verse, 10);
+      if (action === 'play') {
+        state.currentVerse = n;
+        state.playing = true;
+        renderPlayer();
+        renderVerses();
+      } else if (action === 'bookmark') {
+        if (state.bookmarks.has(n)) state.bookmarks.delete(n);
+        else state.bookmarks.add(n);
+        renderVerses();
+      } else if (action === 'share') {
+        const v = verses.find(x => x.n === n);
+        const text = `${v.ar}\n\n${v.fr}\n\n— ${meta.name} ${activeSurahId}:${n}`;
+        if (navigator.share) navigator.share({ text });
+        else navigator.clipboard?.writeText(text);
+      }
+    });
+  });
+}
+
+function renderPlayer() {
+  playerCurrent.textContent = state.currentVerse;
+  playIcon.textContent = state.playing ? 'pause' : 'play_arrow';
+  speedLabel.textContent = state.speeds[state.speedIdx];
+  const repeat = state.repeatModes[state.repeatIdx];
+  repeatBtn.querySelector('span.material-symbols-outlined').textContent = repeat.icon;
+  if (repeat.badge) {
+    repeatBadge.textContent = repeat.badge;
+    repeatBadge.classList.remove('hidden');
+    repeatBadge.classList.add('flex');
+  } else {
+    repeatBadge.classList.add('hidden');
+    repeatBadge.classList.remove('flex');
+  }
+}
+
+$('playBtn').addEventListener('click', () => {
+  state.playing = !state.playing;
+  renderPlayer();
+  renderVerses();
+});
+
+$('prevBtn').addEventListener('click', () => {
+  if (state.currentVerse > 1) {
+    state.currentVerse--;
+    renderPlayer();
+    renderVerses();
+  }
+});
+
+$('nextBtn').addEventListener('click', () => {
+  if (state.currentVerse < verses.length) {
+    state.currentVerse++;
+    renderPlayer();
+    renderVerses();
+  }
+});
+
+$('speedBtn').addEventListener('click', () => {
+  state.speedIdx = (state.speedIdx + 1) % state.speeds.length;
+  renderPlayer();
+});
+
+repeatBtn.addEventListener('click', () => {
+  state.repeatIdx = (state.repeatIdx + 1) % state.repeatModes.length;
+  renderPlayer();
+});
+
+$('infoBtn').addEventListener('click', () => {
+  state.infoOpen = !state.infoOpen;
+  if (state.infoOpen) {
+    infoPanel.classList.remove('hidden');
+    infoPanel.classList.add('info-open');
+  } else {
+    infoPanel.classList.add('hidden');
+    infoPanel.classList.remove('info-open');
+  }
+});
+
+renderHeader();
+renderReciters();
+renderVerses();
+renderPlayer();
+</script>
+
+</body>
+</html>

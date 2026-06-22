@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Suivi Journée avec Navigation Dua</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&amp;family=Amiri:ital@0;1&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'soft-beige': '#F9F4F0',
+                        'warm-orange': '#F3D5B5',
+                        'deep-brown': '#4A3728',
+                        'accent-orange': '#E69B5F',
+                        'medium-grey': '#71717A',
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Amiri', 'serif'],
+                    },
+                },
+            },
+        };
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-soft-beige text-deep-brown font-sans antialiased;
+            }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-main-gradient {
+            background: linear-gradient(180deg, #F3D5B5 0%, #F9F4F0 45%);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .glass-floating {
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: blur(24px) saturate(150%);
+            -webkit-backdrop-filter: blur(24px) saturate(150%);
+        }
+        .mosque-silhouette {
+            mask-image: linear-gradient(to bottom, black 20%, transparent 90%);
+            -webkit-mask-image: linear-gradient(to bottom, black 20%, transparent 90%);
+            opacity: 0.25;
+        }
+        .thin-line {
+            height: 0.5px;
+            background-color: rgba(74, 55, 40, 0.05);
+        }
+        .date-circle {
+            @apply flex flex-col items-center justify-center w-14 h-14 rounded-full transition-all duration-300 border-0;
+        }
+        .date-circle-inactive {
+            @apply bg-white/20;
+        }
+        .date-circle-active {
+            @apply bg-accent-orange;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen">
+<div class="fixed top-0 left-0 right-0 h-80 overflow-hidden pointer-events-none z-0 mosque-silhouette">
+<svg class="w-full h-full fill-deep-brown translate-y-4" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,400 L0,300 L50,300 C70,300 80,260 100,260 C120,260 130,300 150,300 L200,300 L200,220 C220,220 230,160 250,160 C270,160 280,220 300,220 L300,300 L350,300 C370,300 380,240 400,240 C420,240 430,300 450,300 L500,300 L500,100 C525,100 535,20 550,20 C565,20 575,100 600,100 L600,300 L650,300 C670,300 680,250 700,250 C720,250 730,300 750,300 L800,300 L800,200 C820,200 830,140 850,140 C870,140 880,200 900,200 L900,300 L1000,300 L1000,400 Z"></path>
+</svg>
+</div>
+<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+<div class="relative z-10">
+<header class="px-8 pt-14 pb-4">
+<div class="flex justify-between items-start">
+<div class="flex-1">
+<p class="text-[10px] uppercase tracking-[0.3em] font-light text-deep-brown/50 mb-1">Dakar, Sénégal</p>
+<h1 class="text-3xl font-extralight tracking-tight text-deep-brown">Bonjour Abdoulaye</h1>
+<div class="flex items-center space-x-2 mt-3">
+<svg class="w-[11px] h-[14px]" viewBox="0 0 14 16" fill="none">
+<path d="M 7 1.5 C 5 4 4 5.8 4 9 C 4 11.8 5.3 14 7 14 C 8.7 14 10 11.8 10 9 C 10 7.5 9.3 6.3 8.5 5.5 C 9 4.5 8.3 3 7 1.5 Z" fill="#E69B5F"></path>
+</svg>
+<span class="text-[12px] font-light tabular-nums text-accent-orange leading-none">35</span>
+<span class="text-[9px] font-light uppercase tracking-[0.28em] text-deep-brown/55 pl-0.5">prières d'affilée</span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-white/30 backdrop-blur-md border border-white/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-deep-brown/60 text-xl">notifications</span>
+</button>
+</div>
+</header>
+<main class="px-6 mt-6 space-y-4 pb-36">
+<section class="px-2 pt-2 pb-2">
+<div class="flex items-start justify-between gap-5">
+<div class="flex-1 min-w-0 pt-0.5">
+<div class="flex justify-between items-baseline mb-2.5">
+<div class="flex items-baseline space-x-2.5">
+<p class="text-[10px] font-semibold text-deep-brown/85 uppercase tracking-[0.3em]">Niveau 3</p>
+<span class="text-[11px] font-light text-deep-brown/55 italic">Murid</span>
+</div>
+<p class="text-[11px] font-medium text-deep-brown/75 tabular-nums tracking-wider">320<span class="text-deep-brown/30 font-light"> / 500</span></p>
+</div>
+<div class="relative h-[3px] bg-deep-brown/10 rounded-full overflow-hidden">
+<div class="absolute inset-y-0 left-0 bg-accent-orange rounded-full" style="width: 64%"></div>
+<div class="absolute top-1/2 -translate-y-1/2 w-1.5 h-1.5 rounded-full bg-accent-orange ring-2 ring-soft-beige" style="left: calc(64% - 3px)"></div>
+</div>
+<p class="text-[10px] font-light text-deep-brown/60 mt-2.5 tracking-wider">180 XP avant <span class="font-semibold text-deep-brown/80">Niveau 4</span></p>
+</div>
+<div class="shrink-0 flex flex-col items-center">
+<div class="relative w-[52px] h-[52px] flex items-center justify-center">
+<svg class="absolute inset-0 w-full h-full" viewBox="0 0 52 52" fill="none">
+<circle cx="26" cy="26" r="24" stroke="#E69B5F" stroke-width="0.6" opacity="0.3" stroke-dasharray="2 3"></circle>
+<g stroke="#E69B5F" stroke-width="1" stroke-linejoin="round" fill="none" opacity="0.75">
+<rect x="11" y="11" width="30" height="30" rx="1"></rect>
+<rect x="11" y="11" width="30" height="30" rx="1" transform="rotate(45 26 26)"></rect>
+</g>
+<circle cx="26" cy="26" r="8" fill="#E69B5F" opacity="0.12"></circle>
+</svg>
+<span class="relative text-[11px] font-medium text-accent-orange tracking-wider">IV</span>
+</div>
+<p class="text-[8px] font-semibold text-accent-orange/80 uppercase tracking-[0.25em] mt-2">Suivant</p>
+</div>
+</div>
+</section>
+<section class="glass-panel rounded-[2.5rem] p-8">
+<div class="flex items-center space-x-3 mb-6">
+<h2 class="text-[11px] font-semibold tracking-[0.2em] uppercase text-deep-brown/75">Prières du Jour</h2>
+<div class="flex-grow h-[0.5px] bg-deep-brown/10"></div>
+<span class="text-[9px] font-semibold text-accent-orange tracking-[0.15em] px-3 py-1 bg-accent-orange/10 rounded-full uppercase">2 / 5</span>
+</div>
+<div class="space-y-0">
+
+<div class="flex gap-5 items-stretch">
+<div class="flex flex-col items-center w-14 shrink-0">
+<div class="w-14 h-14 rounded-full bg-accent-orange/10 border border-accent-orange/30 flex items-center justify-center shadow-sm shadow-accent-orange/5">
+<svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+<path d="M 8 20 A 8 8 0 0 1 24 20" fill="#E69B5F"></path>
+<line x1="16" y1="4" x2="16" y2="7" stroke="#E69B5F" stroke-width="1.4" stroke-linecap="round"></line>
+<line x1="7" y1="10" x2="9" y2="12" stroke="#E69B5F" stroke-width="1.4" stroke-linecap="round"></line>
+<line x1="25" y1="10" x2="23" y2="12" stroke="#E69B5F" stroke-width="1.4" stroke-linecap="round"></line>
+<line x1="4" y1="20" x2="28" y2="20" stroke="#4A3728" stroke-width="0.8" stroke-linecap="round" opacity="0.3"></line>
+</svg>
+</div>
+<div class="relative flex-1 w-[2px] min-h-[36px] my-1.5 bg-deep-brown/10 rounded-full overflow-hidden">
+<div class="absolute inset-x-0 top-0 bg-accent-orange rounded-full" style="height: 100%"></div>
+</div>
+</div>
+<div class="flex-1 flex items-center justify-between pt-3">
+<div>
+<p class="text-[15px] font-normal leading-tight text-deep-brown">Fajr</p>
+<p class="text-[11px] font-extralight text-deep-brown/45 mt-1 tabular-nums tracking-[0.15em]">05:42</p>
+</div>
+<button aria-label="Cocher Fajr" class="shrink-0 p-1">
+<span class="material-symbols-outlined text-accent-orange text-[34px]" style="font-variation-settings: 'FILL' 1, 'wght' 200;">check_circle</span>
+</button>
+</div>
+</div>
+
+<div class="flex gap-5 items-stretch">
+<div class="flex flex-col items-center w-14 shrink-0">
+<div class="w-14 h-14 rounded-full bg-accent-orange/10 border border-accent-orange/30 flex items-center justify-center shadow-sm shadow-accent-orange/5">
+<svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+<circle cx="16" cy="16" r="5" fill="#E69B5F"></circle>
+<g stroke="#E69B5F" stroke-width="1.4" stroke-linecap="round">
+<line x1="16" y1="4" x2="16" y2="7"></line>
+<line x1="16" y1="25" x2="16" y2="28"></line>
+<line x1="4" y1="16" x2="7" y2="16"></line>
+<line x1="25" y1="16" x2="28" y2="16"></line>
+<line x1="7.5" y1="7.5" x2="9.5" y2="9.5"></line>
+<line x1="22.5" y1="22.5" x2="24.5" y2="24.5"></line>
+<line x1="7.5" y1="24.5" x2="9.5" y2="22.5"></line>
+<line x1="22.5" y1="9.5" x2="24.5" y2="7.5"></line>
+</g>
+</svg>
+</div>
+<div class="relative flex-1 w-[2px] min-h-[52px] my-1.5">
+<div class="absolute inset-0 bg-deep-brown/10 rounded-full"></div>
+<div class="absolute inset-x-0 top-0 bg-accent-orange rounded-full" style="height: 65%"></div>
+<span class="absolute left-1/2 -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-accent-orange ring-[3px] ring-soft-beige" style="top: 65%"></span>
+<span class="absolute left-5 -translate-y-1/2 text-[9px] font-light text-accent-orange/90 tracking-[0.22em] uppercase whitespace-nowrap tabular-nums" style="top: 65%">Dans 2h 34m</span>
+</div>
+</div>
+<div class="flex-1 flex items-center justify-between pt-3">
+<div>
+<p class="text-[15px] font-normal leading-tight text-deep-brown">Dhuhr</p>
+<p class="text-[11px] font-extralight text-deep-brown/45 mt-1 tabular-nums tracking-[0.15em]">13:27</p>
+</div>
+<button aria-label="Cocher Dhuhr" class="shrink-0 p-1">
+<span class="material-symbols-outlined text-accent-orange text-[34px]" style="font-variation-settings: 'FILL' 1, 'wght' 200;">check_circle</span>
+</button>
+</div>
+</div>
+
+<div class="flex gap-5 items-stretch">
+<div class="flex flex-col items-center w-14 shrink-0">
+<div class="w-14 h-14 rounded-full bg-white/60 border border-deep-brown/10 flex items-center justify-center">
+<svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+<circle cx="14" cy="16" r="5" stroke="#4A3728" stroke-width="1.3" fill="none" opacity="0.55"></circle>
+<g stroke="#4A3728" stroke-width="1.3" stroke-linecap="round" opacity="0.55">
+<line x1="14" y1="6" x2="14" y2="8.5"></line>
+<line x1="4" y1="16" x2="6.5" y2="16"></line>
+<line x1="21.5" y1="16" x2="24" y2="16"></line>
+<line x1="7" y1="9" x2="8.5" y2="10.5"></line>
+<line x1="7" y1="23" x2="8.5" y2="21.5"></line>
+<line x1="14" y1="23.5" x2="14" y2="26"></line>
+</g>
+<path d="M 20 22 L 27 26" stroke="#4A3728" stroke-width="1.3" stroke-linecap="round" opacity="0.35"></path>
+</svg>
+</div>
+<div class="relative flex-1 w-[2px] min-h-[36px] my-1.5 bg-deep-brown/10 rounded-full overflow-hidden"></div>
+</div>
+<div class="flex-1 flex items-center justify-between pt-3">
+<div>
+<p class="text-[15px] font-normal leading-tight text-deep-brown/70">Asr</p>
+<p class="text-[11px] font-extralight text-deep-brown/40 mt-1 tabular-nums tracking-[0.15em]">16:47</p>
+</div>
+<button aria-label="Cocher Asr" class="shrink-0 p-1">
+<span class="material-symbols-outlined text-deep-brown/35 text-[34px]" style="font-variation-settings: 'wght' 200;">radio_button_unchecked</span>
+</button>
+</div>
+</div>
+
+<div class="flex gap-5 items-stretch">
+<div class="flex flex-col items-center w-14 shrink-0">
+<div class="w-14 h-14 rounded-full bg-white/60 border border-deep-brown/10 flex items-center justify-center">
+<svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+<path d="M 7 19 A 9 9 0 0 1 25 19" stroke="#4A3728" stroke-width="1.3" stroke-linecap="round" fill="none" opacity="0.55"></path>
+<line x1="3" y1="22" x2="29" y2="22" stroke="#4A3728" stroke-width="1" stroke-linecap="round" opacity="0.35"></line>
+<line x1="6" y1="26" x2="10" y2="26" stroke="#4A3728" stroke-width="1" stroke-linecap="round" opacity="0.25"></line>
+<line x1="14" y1="26" x2="18" y2="26" stroke="#4A3728" stroke-width="1" stroke-linecap="round" opacity="0.25"></line>
+<line x1="22" y1="26" x2="26" y2="26" stroke="#4A3728" stroke-width="1" stroke-linecap="round" opacity="0.25"></line>
+<line x1="16" y1="8" x2="16" y2="5" stroke="#4A3728" stroke-width="1.3" stroke-linecap="round" opacity="0.55"></line>
+</svg>
+</div>
+<div class="relative flex-1 w-[2px] min-h-[36px] my-1.5 bg-deep-brown/10 rounded-full overflow-hidden"></div>
+</div>
+<div class="flex-1 flex items-center justify-between pt-3">
+<div>
+<p class="text-[15px] font-normal leading-tight text-deep-brown/70">Maghrib</p>
+<p class="text-[11px] font-extralight text-deep-brown/40 mt-1 tabular-nums tracking-[0.15em]">19:14</p>
+</div>
+<button aria-label="Cocher Maghrib" class="shrink-0 p-1">
+<span class="material-symbols-outlined text-deep-brown/35 text-[34px]" style="font-variation-settings: 'wght' 200;">radio_button_unchecked</span>
+</button>
+</div>
+</div>
+
+<div class="flex gap-5 items-stretch">
+<div class="flex flex-col items-center w-14 shrink-0">
+<div class="w-14 h-14 rounded-full bg-white/60 border border-deep-brown/10 flex items-center justify-center">
+<svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+<path d="M 22 7 A 10 10 0 1 0 22 25 A 8 8 0 1 1 22 7 Z" fill="#4A3728" opacity="0.55"></path>
+<circle cx="9" cy="9" r="0.9" fill="#4A3728" opacity="0.45"></circle>
+<circle cx="7" cy="22" r="0.7" fill="#4A3728" opacity="0.35"></circle>
+<circle cx="12" cy="16" r="0.5" fill="#4A3728" opacity="0.3"></circle>
+</svg>
+</div>
+</div>
+<div class="flex-1 flex items-center justify-between pt-3">
+<div>
+<p class="text-[15px] font-normal leading-tight text-deep-brown/70">Isha</p>
+<p class="text-[11px] font-extralight text-deep-brown/40 mt-1 tabular-nums tracking-[0.15em]">20:28</p>
+</div>
+<button aria-label="Cocher Isha" class="shrink-0 p-1">
+<span class="material-symbols-outlined text-deep-brown/35 text-[34px]" style="font-variation-settings: 'wght' 200;">radio_button_unchecked</span>
+</button>
+</div>
+</div>
+
+</div>
+</section>
+<section class="grid grid-cols-2 gap-3">
+<div class="glass-panel rounded-[2rem] p-6 flex flex-col items-center justify-center">
+<div class="relative w-24 h-24 flex items-center justify-center">
+<svg class="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 96 96">
+<circle cx="48" cy="48" r="42" stroke="rgba(74,55,40,0.08)" stroke-width="2" fill="none"></circle>
+<circle cx="48" cy="48" r="42" stroke="#E69B5F" stroke-width="2" fill="none" stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="80"></circle>
+</svg>
+<div class="text-center">
+<p class="text-2xl font-extralight text-deep-brown tabular-nums leading-none">23</p>
+<p class="text-[9px] font-light text-deep-brown/40 tracking-widest mt-1">/ 33</p>
+</div>
+</div>
+<p class="text-[10px] font-semibold text-deep-brown/60 uppercase tracking-[0.25em] mt-4">Adkar</p>
+</div>
+<div class="glass-panel rounded-[2rem] p-6 flex flex-col items-center justify-center">
+<div class="relative w-24 h-24 flex items-center justify-center">
+<div class="absolute inset-0 rounded-full border border-deep-brown/10"></div>
+<div class="absolute inset-[10px] rounded-full border border-deep-brown/5"></div>
+<span class="absolute top-1 text-[7px] font-semibold text-deep-brown/30 tracking-widest">N</span>
+<span class="absolute bottom-1 text-[7px] font-light text-deep-brown/20 tracking-widest">S</span>
+<svg class="w-12 h-12 -rotate-45" viewBox="0 0 48 48" fill="none">
+<path d="M24 8 L29 26 L24 22 L19 26 Z" fill="#E69B5F"></path>
+<circle cx="24" cy="24" r="1.5" fill="#4A3728"></circle>
+</svg>
+</div>
+<p class="text-[10px] font-semibold text-deep-brown/60 uppercase tracking-[0.25em] mt-4">Qibla · 67°</p>
+</div>
+</section>
+<section class="py-10 px-4 text-center">
+<div class="flex justify-center mb-5">
+<span class="material-symbols-outlined text-accent-orange/30 text-base">format_quote</span>
+</div>
+<p class="font-serif italic text-lg leading-relaxed text-deep-brown/80 px-4">
+                    "Le jeûne est un bouclier ; que celui qui jeûne ne dise pas de paroles obscènes et ne se comporte pas en ignorant."
+                </p>
+<p class="mt-5 text-[10px] uppercase tracking-[0.3em] font-medium text-deep-brown/30">Hadith Bukhari</p>
+</section>
+</main>
+<nav class="fixed bottom-5 left-4 right-4 glass-floating rounded-full border border-white/40 px-6 py-3.5 z-50">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<a class="flex flex-col items-center" href="#">
+<span class="material-symbols-outlined text-accent-orange text-xl" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-accent-orange">Jour</span>
+</a>
+<a class="flex flex-col items-center" href="coran.html">
+<span class="material-symbols-outlined text-xl text-deep-brown/70">auto_stories</span>
+<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-deep-brown/70">Coran</span>
+</a>
+<a class="flex flex-col items-center" href="dua.html">
+<span class="material-symbols-outlined text-xl text-deep-brown/70">front_hand</span>
+<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-deep-brown/70">Dua</span>
+</a>
+<a class="flex flex-col items-center" href="#">
+<span class="material-symbols-outlined text-xl text-deep-brown/70">settings</span>
+<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-deep-brown/70">Infos</span>
+</a>
+</div>
+</nav>
+</div>
+
+</body></html>

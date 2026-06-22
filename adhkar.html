@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Adhkar du Matin</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&amp;family=Epilogue:wght@100;200;300;400&amp;family=Amiri:ital@0;1&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'soft-beige': '#F9F4F0',
+          'warm-orange': '#F3D5B5',
+          'deep-brown': '#4A3728',
+          'accent-orange': '#E69B5F',
+          'medium-grey': '#71717A',
+        },
+        fontFamily: {
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+          thin: ['Epilogue', 'sans-serif'],
+          serif: ['Amiri', 'serif'],
+        },
+      },
+    },
+  };
+</script>
+<style type="text/tailwindcss">
+  @layer base {
+    body { @apply bg-soft-beige text-deep-brown font-sans antialiased; }
+  }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; }
+  .bg-main-gradient { background: linear-gradient(180deg, #F3D5B5 0%, #F9F4F0 45%); }
+  .glass-panel { background: rgba(255, 255, 255, 0.35); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+  .mosque-silhouette {
+    mask-image: linear-gradient(to bottom, black 20%, transparent 90%);
+    -webkit-mask-image: linear-gradient(to bottom, black 20%, transparent 90%);
+    opacity: 0.22;
+  }
+  .dhikr-dot { transition: all 500ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .bead {
+    position: absolute;
+    border-radius: 9999px;
+    transition:
+      background-color 450ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 450ms cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 450ms ease;
+    will-change: transform, background-color;
+  }
+  .bead-empty { background: rgba(74, 55, 40, 0.12); }
+  .bead-filled { background: #E69B5F; }
+  @keyframes bead-pop {
+    0%   { transform: translate(-50%, -50%) scale(0.4); }
+    55%  { transform: translate(-50%, -50%) scale(1.7); box-shadow: 0 0 14px rgba(230, 155, 95, 0.55); }
+    100% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 0 0 rgba(230, 155, 95, 0); }
+  }
+  .bead-pop { animation: bead-pop 600ms cubic-bezier(0.34, 1.56, 0.64, 1); }
+  .ripple {
+    position: absolute;
+    border-radius: 9999px;
+    transform: scale(0);
+    animation: ripple 750ms ease-out;
+    background: rgba(230, 155, 95, 0.18);
+    pointer-events: none;
+  }
+  @keyframes ripple { to { transform: scale(2.4); opacity: 0; } }
+  @keyframes check-pop {
+    0%   { transform: scale(0.5); opacity: 0; }
+    55%  { transform: scale(1.12); opacity: 1; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  .check-anim { animation: check-pop 550ms cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+  @keyframes text-fade {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .fade-in { animation: text-fade 500ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .counter-complete { background: rgba(230, 155, 95, 0.1); border-color: rgba(230, 155, 95, 0.35); }
+  @keyframes completion-pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.08); opacity: 0.6; }
+  }
+  .completion-pulse { animation: completion-pulse 2.4s ease-in-out infinite; }
+  @keyframes completion-rise {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .completion-rise > * { animation: completion-rise 700ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .completion-rise > *:nth-child(1) { animation-delay: 0ms; }
+  .completion-rise > *:nth-child(2) { animation-delay: 120ms; }
+  .completion-rise > *:nth-child(3) { animation-delay: 220ms; }
+  .completion-rise > *:nth-child(4) { animation-delay: 320ms; }
+  .completion-rise > *:nth-child(5) { animation-delay: 420ms; }
+  .completion-rise > *:nth-child(6) { animation-delay: 520ms; }
+  .completion-rise > *:nth-child(7) { animation-delay: 620ms; }
+  .completion-rise > *:nth-child(8) { animation-delay: 720ms; }
+</style>
+<style>
+  body { min-height: max(884px, 100dvh); }
+</style>
+</head>
+<body class="min-h-screen">
+
+<div class="fixed top-0 left-0 right-0 h-96 overflow-hidden pointer-events-none z-0 mosque-silhouette">
+<svg class="absolute inset-x-0 top-0 w-full h-full" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+<path d="M 0 220 Q 120 170 240 210 Q 360 260 490 200 Q 620 140 760 200 Q 880 250 1000 210 L 1000 500 L 0 500 Z" fill="#4A3728" opacity="0.55"></path>
+<path d="M 0 300 Q 140 240 300 290 Q 460 350 600 290 Q 740 240 880 300 Q 940 330 1000 310 L 1000 500 L 0 500 Z" fill="#4A3728" opacity="0.75"></path>
+<path d="M 0 380 Q 180 330 360 370 Q 540 420 720 370 Q 860 335 1000 385 L 1000 500 L 0 500 Z" fill="#4A3728"></path>
+<circle cx="760" cy="130" r="34" fill="none" stroke="#4A3728" stroke-width="1.2" opacity="0.35"></circle>
+<path d="M 774 112 A 22 22 0 1 0 774 150 A 18 18 0 1 1 774 112 Z" fill="#4A3728" opacity="0.45"></path>
+<circle cx="680" cy="80" r="1.4" fill="#4A3728" opacity="0.4"></circle>
+<circle cx="830" cy="100" r="1.1" fill="#4A3728" opacity="0.3"></circle>
+<circle cx="720" cy="180" r="0.9" fill="#4A3728" opacity="0.28"></circle>
+</svg>
+</div>
+<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+
+<div class="relative z-10 min-h-screen flex flex-col">
+
+<header class="px-6 pt-14 pb-4 flex items-center justify-between">
+<button aria-label="Retour" class="w-10 h-10 rounded-full bg-white/30 backdrop-blur-md border border-white/10 flex items-center justify-center hover:bg-white/50 transition">
+<span class="material-symbols-outlined text-deep-brown/70 text-xl">arrow_back</span>
+</button>
+<div class="text-center">
+<p class="text-[9px] uppercase tracking-[0.35em] font-light text-deep-brown/45 mb-1">Du Matin</p>
+<h1 class="text-[18px] font-light tracking-tight text-deep-brown/90">Adhkar</h1>
+</div>
+<div class="h-10 px-3 rounded-full bg-white/30 backdrop-blur-md border border-white/10 flex items-center justify-center">
+<span id="globalCounter" class="text-[11px] font-light text-deep-brown/75 tabular-nums tracking-wider"></span>
+</div>
+</header>
+
+<div class="px-8 mt-3">
+<div id="progressDots" class="flex items-center justify-center gap-[7px]"></div>
+</div>
+
+<div class="flex justify-center mt-6">
+<span id="typeBadge" class="text-[9px] font-light tracking-[0.4em] uppercase text-accent-orange/90"></span>
+</div>
+
+<main class="flex-1 flex flex-col items-center px-6 pt-10 pb-16">
+
+<div id="activeView" class="w-full flex flex-col items-center">
+
+<div class="relative flex items-center justify-center" style="width: 340px; height: 340px;">
+<div id="beadsRing" class="absolute inset-0 pointer-events-none"></div>
+<button id="counterBtn" class="relative w-56 h-56 rounded-full glass-panel border border-white/40 flex items-center justify-center overflow-hidden shadow-[0_8px_40px_-12px_rgba(230,155,95,0.22)] active:scale-[0.985] transition-all duration-300">
+<div id="counterContent" class="relative z-10 flex flex-col items-center pointer-events-none">
+<p class="text-[8.5px] uppercase tracking-[0.4em] text-deep-brown/35 mb-3 font-light">Appuyez</p>
+<p id="currentCount" class="tabular-nums text-deep-brown leading-none" style="font-family: 'Epilogue', sans-serif; font-size: 52px; font-weight: 100;">0</p>
+<p id="targetCount" class="text-[10px] text-deep-brown/40 mt-3 tracking-[0.2em] tabular-nums font-light"></p>
+</div>
+<div id="checkContent" class="hidden relative z-10 flex-col items-center pointer-events-none">
+<span class="material-symbols-outlined text-accent-orange" style="font-size: 72px; font-variation-settings: 'FILL' 1, 'wght' 200;">check</span>
+<p class="text-[9px] uppercase tracking-[0.35em] text-accent-orange/85 mt-1 font-light">Terminé</p>
+</div>
+</button>
+</div>
+
+<div id="textZone" class="w-full max-w-sm mt-12 flex flex-col items-center text-center space-y-4">
+<p id="arabicText" class="font-serif text-deep-brown/90 leading-[1.7]" dir="rtl" style="font-weight: 400;"></p>
+<div class="w-8 h-px bg-deep-brown/15"></div>
+<p id="translit" class="italic font-extralight text-accent-orange/80 tracking-[0.01em] leading-snug"></p>
+<p id="translation" class="font-extralight text-deep-brown/45 leading-relaxed max-w-[280px]"></p>
+</div>
+
+</div>
+
+<div id="completionView" class="hidden flex-col items-center pt-6">
+<div class="relative w-36 h-36 mb-10 flex items-center justify-center">
+<div class="absolute inset-0 rounded-full bg-accent-orange/10 completion-pulse"></div>
+<div class="absolute inset-3 rounded-full bg-accent-orange/15"></div>
+<div class="absolute inset-6 rounded-full bg-accent-orange/25 border border-accent-orange/30"></div>
+<span id="completionCheck" class="material-symbols-outlined text-accent-orange relative z-10" style="font-size: 68px; font-variation-settings: 'FILL' 1, 'wght' 200;">check</span>
+</div>
+<h2 class="text-[28px] font-extralight tracking-tight text-deep-brown/90 mb-2">Adhkar Complétés</h2>
+<p class="text-[9px] uppercase tracking-[0.45em] font-light text-accent-orange/85 mb-10">Barakallahu fik</p>
+<div class="w-10 h-px bg-deep-brown/15 mb-10"></div>
+<p class="font-serif text-deep-brown/90 leading-[1.7] text-center mb-4" style="font-size: 32px; font-weight: 400;" dir="rtl">تَقَبَّلَ اللَّهُ مِنْكَ</p>
+<p class="italic font-extralight text-accent-orange/80 tracking-[0.01em] text-[12px] mb-2">Taqabbala Allahu minka</p>
+<p class="font-extralight text-deep-brown/45 leading-relaxed text-[11px] max-w-[240px] text-center mb-14">Qu'Allah accepte de toi ces invocations</p>
+<button id="restartBtn" class="px-9 py-3.5 rounded-full bg-accent-orange text-white text-[10px] font-semibold uppercase tracking-[0.4em] shadow-[0_10px_32px_-10px_rgba(230,155,95,0.5)] hover:bg-accent-orange/90 active:scale-[0.98] transition-all">Recommencer</button>
+</div>
+
+</main>
+
+</div>
+
+<script>
+const adhkar = [
+  { type: 'Ayah', arabic: 'اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ', translit: 'Allahu la ilaha illa huwa, al-Hayyul-Qayyum', translation: 'Allah ! Point de divinité à part Lui, le Vivant, Celui qui subsiste par Lui-même.', target: 1, arSize: '22px', trSize: '11px', tlSize: '10.5px' },
+  { type: 'Sourate', arabic: 'قُلْ هُوَ اللَّهُ أَحَدٌ', translit: 'Qul huwa Allahu ahad', translation: 'Dis : « Il est Allah, Unique. »', target: 3, arSize: '32px', trSize: '12px', tlSize: '11px' },
+  { type: 'Sourate', arabic: 'قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ', translit: "Qul a'udhu bi Rabbil-falaq", translation: "Dis : « Je cherche protection auprès du Seigneur de l'aube »", target: 3, arSize: '30px', trSize: '12px', tlSize: '11px' },
+  { type: 'Sourate', arabic: 'قُلْ أَعُوذُ بِرَبِّ النَّاسِ', translit: "Qul a'udhu bi Rabbin-nas", translation: 'Dis : « Je cherche protection auprès du Seigneur des hommes »', target: 3, arSize: '30px', trSize: '12px', tlSize: '11px' },
+  { type: 'Tasbih', arabic: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ', translit: 'SubhanAllahi wa bihamdih', translation: 'Gloire et louange à Allah', target: 100, arSize: '36px', trSize: '13px', tlSize: '11.5px' },
+  { type: 'Dhikr', arabic: 'لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ', translit: 'La ilaha illa Allah wahdahu la sharika lah', translation: "Il n'y a de divinité qu'Allah, Seul, sans associé", target: 10, arSize: '26px', trSize: '11.5px', tlSize: '11px' },
+  { type: 'Dhikr', arabic: 'أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ', translit: 'Astaghfirullaha wa atubu ilayh', translation: 'Je demande pardon à Allah et je reviens à Lui', target: 100, arSize: '30px', trSize: '12px', tlSize: '11px' },
+  { type: 'Salawat', arabic: 'اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ', translit: "Allahumma salli 'ala Muhammad", translation: 'Ô Allah, prie sur Mouhammad', target: 10, arSize: '32px', trSize: '12px', tlSize: '11px' },
+  { type: 'Protection', arabic: 'أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ', translit: "A'udhu bi kalimatillahit-tammat", translation: "Je cherche refuge dans les paroles parfaites d'Allah contre le mal de ce qu'Il a créé", target: 3, arSize: '26px', trSize: '11.5px', tlSize: '11px' },
+  { type: 'Protection', arabic: 'بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ', translit: "Bismillahilladhi la yadurru ma'asmihi shay'", translation: "Au nom d'Allah avec le nom duquel rien ne peut nuire", target: 3, arSize: '22px', trSize: '11px', tlSize: '10.5px' },
+  { type: 'Dua', arabic: 'رَضِيتُ بِاللَّهِ رَبًّا', translit: 'Radeetu billahi Rabba', translation: "Je suis satisfait d'Allah comme Seigneur", target: 3, arSize: '34px', trSize: '12px', tlSize: '11px' },
+  { type: 'Dua', arabic: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ', translit: "Allahumma inni as'aluka al-'afwa wal-'afiyah", translation: 'Ô Allah, je Te demande le pardon et la bonne santé', target: 1, arSize: '24px', trSize: '11.5px', tlSize: '11px' },
+];
+
+const state = {
+  idx: 0,
+  counts: new Array(adhkar.length).fill(0),
+  advancing: false,
+  lastTappedBead: -1,
+};
+
+const $ = (id) => document.getElementById(id);
+const dotsEl = $('progressDots');
+const typeBadge = $('typeBadge');
+const arabicText = $('arabicText');
+const translit = $('translit');
+const translation = $('translation');
+const currentCount = $('currentCount');
+const targetCount = $('targetCount');
+const beadsRing = $('beadsRing');
+const counterBtn = $('counterBtn');
+const counterContent = $('counterContent');
+const checkContent = $('checkContent');
+const globalCounter = $('globalCounter');
+const textZone = $('textZone');
+
+function isDone(i) { return state.counts[i] >= adhkar[i].target; }
+
+function renderDots() {
+  dotsEl.innerHTML = '';
+  adhkar.forEach((_, i) => {
+    const dot = document.createElement('button');
+    const done = isDone(i);
+    const active = i === state.idx;
+    dot.setAttribute('aria-label', `Dhikr ${i + 1}`);
+    dot.className = 'dhikr-dot rounded-full cursor-pointer ' +
+      (active
+        ? 'w-7 h-[6px] bg-accent-orange'
+        : done
+          ? 'w-[6px] h-[6px] bg-accent-orange/75'
+          : 'w-[6px] h-[6px] bg-deep-brown/15');
+    dot.addEventListener('click', () => {
+      if (i === state.idx) return;
+      state.idx = i;
+      state.lastTappedBead = -1;
+      renderAll(true);
+    });
+    dotsEl.appendChild(dot);
+  });
+}
+
+function renderGlobal() {
+  const done = state.counts.filter((_, i) => isDone(i)).length;
+  globalCounter.innerHTML = `${done}<span class="text-deep-brown/30"> / ${adhkar.length}</span>`;
+}
+
+function renderBeads() {
+  const d = adhkar[state.idx];
+  const target = d.target;
+  const count = state.counts[state.idx];
+  const size = target <= 10 ? 11 : target <= 33 ? 7 : 4.5;
+  const radius = target === 1 ? 130 : target <= 3 ? 115 : target <= 10 ? 135 : 142;
+
+  beadsRing.innerHTML = '';
+  for (let i = 0; i < target; i++) {
+    const bead = document.createElement('span');
+    const angle = target === 1
+      ? -Math.PI / 2
+      : (i / target) * 2 * Math.PI - Math.PI / 2;
+    const x = Math.cos(angle) * radius;
+    const y = Math.sin(angle) * radius;
+    const filled = i < count;
+    bead.className = 'bead ' + (filled ? 'bead-filled' : 'bead-empty');
+    bead.style.width = size + 'px';
+    bead.style.height = size + 'px';
+    bead.style.left = `calc(50% + ${x}px)`;
+    bead.style.top = `calc(50% + ${y}px)`;
+    bead.style.transform = 'translate(-50%, -50%)';
+    if (filled && i === count - 1 && i === state.lastTappedBead) {
+      bead.classList.add('bead-pop');
+    }
+    beadsRing.appendChild(bead);
+  }
+}
+
+function renderCurrent(animate) {
+  const d = adhkar[state.idx];
+  typeBadge.textContent = d.type;
+  arabicText.style.fontSize = d.arSize;
+  arabicText.textContent = d.arabic;
+  translit.style.fontSize = d.trSize;
+  translit.textContent = d.translit;
+  translation.style.fontSize = d.tlSize;
+  translation.textContent = d.translation;
+
+  const c = state.counts[state.idx];
+  currentCount.textContent = c;
+  targetCount.textContent = `/ ${d.target}`;
+
+  const done = isDone(state.idx);
+  if (done) {
+    counterContent.classList.add('hidden');
+    counterContent.classList.remove('flex');
+    checkContent.classList.remove('hidden');
+    checkContent.classList.add('flex', 'check-anim');
+    counterBtn.classList.add('counter-complete');
+  } else {
+    counterContent.classList.remove('hidden');
+    counterContent.classList.add('flex');
+    checkContent.classList.add('hidden');
+    checkContent.classList.remove('flex', 'check-anim');
+    counterBtn.classList.remove('counter-complete');
+  }
+
+  renderBeads();
+
+  if (animate) {
+    textZone.classList.remove('fade-in');
+    void textZone.offsetWidth;
+    textZone.classList.add('fade-in');
+  }
+}
+
+function renderAll(animate) {
+  renderDots();
+  renderGlobal();
+  renderCurrent(animate);
+}
+
+function createRipple(e) {
+  const rect = counterBtn.getBoundingClientRect();
+  const cx = (e.clientX ?? (e.touches && e.touches[0]?.clientX) ?? (rect.left + rect.width / 2)) - rect.left;
+  const cy = (e.clientY ?? (e.touches && e.touches[0]?.clientY) ?? (rect.top + rect.height / 2)) - rect.top;
+  const size = Math.max(rect.width, rect.height);
+  const ripple = document.createElement('span');
+  ripple.className = 'ripple';
+  ripple.style.left = (cx - size / 2) + 'px';
+  ripple.style.top = (cy - size / 2) + 'px';
+  ripple.style.width = ripple.style.height = size + 'px';
+  counterBtn.appendChild(ripple);
+  setTimeout(() => ripple.remove(), 800);
+}
+
+const activeView = $('activeView');
+const completionView = $('completionView');
+const restartBtn = $('restartBtn');
+const completionCheck = $('completionCheck');
+
+function showCompletion() {
+  activeView.classList.add('hidden');
+  completionView.classList.remove('hidden');
+  completionView.classList.add('flex');
+  completionView.classList.remove('completion-rise');
+  void completionView.offsetWidth;
+  completionView.classList.add('completion-rise');
+  completionCheck.classList.remove('check-anim');
+  void completionCheck.offsetWidth;
+  completionCheck.classList.add('check-anim');
+}
+
+function hideCompletion() {
+  completionView.classList.add('hidden');
+  completionView.classList.remove('flex', 'completion-rise');
+  activeView.classList.remove('hidden');
+}
+
+function allDone() {
+  return state.counts.every((_, i) => isDone(i));
+}
+
+counterBtn.addEventListener('click', (e) => {
+  if (state.advancing) return;
+  if (isDone(state.idx)) return;
+  createRipple(e);
+  state.counts[state.idx]++;
+  state.lastTappedBead = state.counts[state.idx] - 1;
+  renderCurrent(false);
+  renderDots();
+  renderGlobal();
+  if (isDone(state.idx)) {
+    state.advancing = true;
+    setTimeout(() => {
+      state.advancing = false;
+      if (allDone()) {
+        showCompletion();
+        return;
+      }
+      const next = adhkar.findIndex((_, i) => !isDone(i) && i > state.idx);
+      const fallback = adhkar.findIndex((_, i) => !isDone(i));
+      const target = next !== -1 ? next : fallback;
+      if (target !== -1) {
+        state.idx = target;
+        state.lastTappedBead = -1;
+        renderAll(true);
+      }
+    }, 900);
+  }
+});
+
+restartBtn.addEventListener('click', () => {
+  state.counts = new Array(adhkar.length).fill(0);
+  state.idx = 0;
+  state.lastTappedBead = -1;
+  state.advancing = false;
+  hideCompletion();
+  renderAll(true);
+});
+
+state.counts[0] = 1;
+state.counts[1] = 3;
+state.counts[2] = 3;
+state.idx = 3;
+renderAll(true);
+</script>
+
+</body>
+</html>

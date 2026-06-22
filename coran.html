@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Al-Qur'an</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&amp;family=Epilogue:wght@100;200;300;400&amp;family=Amiri:ital@0;1&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'soft-beige': '#F9F4F0',
+          'warm-orange': '#F3D5B5',
+          'deep-brown': '#4A3728',
+          'accent-orange': '#E69B5F',
+          'medium-grey': '#71717A',
+        },
+        fontFamily: {
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+          thin: ['Epilogue', 'sans-serif'],
+          serif: ['Amiri', 'serif'],
+        },
+      },
+    },
+  };
+</script>
+<style type="text/tailwindcss">
+  @layer base {
+    body { @apply bg-soft-beige text-deep-brown font-sans antialiased; }
+  }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; }
+  .bg-main-gradient { background: linear-gradient(180deg, #F3D5B5 0%, #F9F4F0 45%); }
+  .glass-panel { background: rgba(255,255,255,0.35); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+  .pattern-fade {
+    mask-image: linear-gradient(to bottom, black 10%, transparent 95%);
+    -webkit-mask-image: linear-gradient(to bottom, black 10%, transparent 95%);
+    opacity: 0.18;
+  }
+  .thin-line { height: 0.5px; background-color: rgba(74, 55, 40, 0.07); }
+  .tab-underline { transition: all 400ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .surah-item { transition: background-color 200ms ease; }
+  .surah-item:hover { background-color: rgba(255,255,255,0.35); }
+  .mosque-silhouette {
+    mask-image: linear-gradient(to bottom, black 20%, transparent 90%);
+    -webkit-mask-image: linear-gradient(to bottom, black 20%, transparent 90%);
+    opacity: 0.25;
+  }
+  .glass-floating {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(24px) saturate(150%);
+    -webkit-backdrop-filter: blur(24px) saturate(150%);
+  }
+  @keyframes slide-in {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .slide-in { animation: slide-in 400ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; }
+</style>
+<style>
+  body { min-height: max(884px, 100dvh); }
+</style>
+</head>
+<body class="min-h-screen">
+
+<div class="fixed top-0 left-0 right-0 h-80 overflow-hidden pointer-events-none z-0 mosque-silhouette">
+<svg class="w-full h-full fill-deep-brown translate-y-4" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,400 L0,300 L50,300 C70,300 80,260 100,260 C120,260 130,300 150,300 L200,300 L200,220 C220,220 230,160 250,160 C270,160 280,220 300,220 L300,300 L350,300 C370,300 380,240 400,240 C420,240 430,300 450,300 L500,300 L500,100 C525,100 535,20 550,20 C565,20 575,100 600,100 L600,300 L650,300 C670,300 680,250 700,250 C720,250 730,300 750,300 L800,300 L800,200 C820,200 830,140 850,140 C870,140 880,200 900,200 L900,300 L1000,300 L1000,400 Z"></path>
+</svg>
+</div>
+<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+
+<div class="relative z-10">
+
+<header class="px-6 pt-14 pb-6 text-center">
+<p class="text-[9px] uppercase tracking-[0.4em] font-light text-deep-brown/45 mb-1">Lecture du Saint Coran</p>
+<h1 class="text-[22px] font-extralight tracking-tight text-deep-brown/90" style="font-family: 'Epilogue', sans-serif; font-weight: 200;">Al-Qur'an</h1>
+</header>
+
+<main class="px-5 pb-36 space-y-5">
+
+<section class="glass-panel rounded-[1.75rem] px-5 py-4 border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.15)]">
+<div class="flex items-center gap-4">
+<div class="flex-1 min-w-0">
+<p class="text-[8.5px] font-semibold uppercase tracking-[0.35em] text-accent-orange mb-1">Reprendre</p>
+<div class="flex items-baseline gap-2.5">
+<h3 class="text-[17px] font-light text-deep-brown tracking-tight truncate">Al-Baqara</h3>
+<span class="font-serif text-[15px] text-deep-brown/65" dir="rtl">البقرة</span>
+</div>
+<p class="text-[10.5px] font-light text-deep-brown/55 mt-0.5">Verset <span class="font-medium text-deep-brown/75 tabular-nums">145</span> · <span class="tabular-nums">51%</span></p>
+</div>
+<button onclick="openReader(2)" aria-label="Continuer la lecture" class="shrink-0 w-11 h-11 rounded-full bg-accent-orange text-white flex items-center justify-center shadow-[0_8px_20px_-6px_rgba(230,155,95,0.45)] active:scale-[0.98] transition">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1, 'wght' 400;">play_arrow</span>
+</button>
+</div>
+</section>
+
+<section class="px-2 flex items-center gap-4">
+<div class="flex items-center gap-1.5 shrink-0">
+<svg class="w-[11px] h-[14px]" viewBox="0 0 14 16"><path d="M 7 1.5 C 5 4 4 5.8 4 9 C 4 11.8 5.3 14 7 14 C 8.7 14 10 11.8 10 9 C 10 7.5 9.3 6.3 8.5 5.5 C 9 4.5 8.3 3 7 1.5 Z" fill="#E69B5F"></path></svg>
+<span class="text-[11px] font-light text-deep-brown/70"><span class="font-semibold text-accent-orange tabular-nums">12</span> jours</span>
+</div>
+<div class="flex-1 flex items-center gap-2.5 min-w-0">
+<div class="relative flex-1 h-[3px] bg-deep-brown/[0.08] rounded-full overflow-hidden">
+<div class="absolute inset-y-0 left-0 bg-accent-orange rounded-full" style="width: 7%"></div>
+</div>
+<span class="text-[10px] font-light text-deep-brown/55 tabular-nums shrink-0"><span class="font-semibold text-deep-brown/80">8</span> / 114</span>
+</div>
+</section>
+
+<section>
+<div class="relative flex items-center border-b border-deep-brown/10">
+<button data-tab="surahs" class="tab-btn flex-1 py-3.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-deep-brown relative">Sourates</button>
+<button data-tab="juz" class="tab-btn flex-1 py-3.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-deep-brown/40 relative">Juz</button>
+<button data-tab="favorites" class="tab-btn flex-1 py-3.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-deep-brown/40 relative">Favoris</button>
+<div id="tabUnderline" class="absolute bottom-0 h-[2px] bg-accent-orange tab-underline rounded-full" style="width: 33.333%; left: 0;"></div>
+</div>
+</section>
+
+<section id="listContainer" class="space-y-0">
+</section>
+
+</main>
+
+</div>
+
+<nav class="fixed bottom-5 left-4 right-4 glass-floating rounded-full border border-white/40 px-6 py-3.5 z-50">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<a class="flex flex-col items-center" href="code.html">
+<span class="material-symbols-outlined text-xl text-deep-brown/70">home</span>
+<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-deep-brown/70">Jour</span>
+</a>
+<a class="flex flex-col items-center" href="#">
+<span class="material-symbols-outlined text-accent-orange text-xl" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-accent-orange">Coran</span>
+</a>
+<a class="flex flex-col items-center" href="dua.html">
+<span class="material-symbols-outlined text-xl text-deep-brown/70">front_hand</span>
+<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-deep-brown/70">Dua</span>
+</a>
+<a class="flex flex-col items-center" href="#">
+<span class="material-symbols-outlined text-xl text-deep-brown/70">settings</span>
+<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-deep-brown/70">Infos</span>
+</a>
+</div>
+</nav>
+
+<script>
+const surahs = [
+[1,"Al-Fatiha","الفاتحة","L'Ouverture",7,"M"],
+[2,"Al-Baqara","البقرة","La Vache",286,"D"],
+[3,"Aal-E-Imran","آل عمران","La Famille d'Imran",200,"D"],
+[4,"An-Nisa","النساء","Les Femmes",176,"D"],
+[5,"Al-Ma'ida","المائدة","La Table Servie",120,"D"],
+[6,"Al-An'am","الأنعام","Les Bestiaux",165,"M"],
+[7,"Al-A'raf","الأعراف","Les Murailles",206,"M"],
+[8,"Al-Anfal","الأنفال","Le Butin",75,"D"],
+[9,"At-Tawba","التوبة","Le Repentir",129,"D"],
+[10,"Yunus","يونس","Jonas",109,"M"],
+[11,"Hud","هود","Hud",123,"M"],
+[12,"Yusuf","يوسف","Joseph",111,"M"],
+[13,"Ar-Ra'd","الرعد","Le Tonnerre",43,"M"],
+[14,"Ibrahim","إبراهيم","Abraham",52,"M"],
+[15,"Al-Hijr","الحجر","Al-Hijr",99,"M"],
+[16,"An-Nahl","النحل","Les Abeilles",128,"M"],
+[17,"Al-Isra","الإسراء","Le Voyage Nocturne",111,"M"],
+[18,"Al-Kahf","الكهف","La Caverne",110,"M"],
+[19,"Maryam","مريم","Marie",98,"M"],
+[20,"Ta-Ha","طه","Ta-Ha",135,"M"],
+[21,"Al-Anbiya","الأنبياء","Les Prophètes",112,"M"],
+[22,"Al-Hajj","الحج","Le Pèlerinage",78,"D"],
+[23,"Al-Mu'minun","المؤمنون","Les Croyants",118,"M"],
+[24,"An-Nur","النور","La Lumière",64,"D"],
+[25,"Al-Furqan","الفرقان","Le Discernement",77,"M"],
+[26,"Ash-Shu'ara","الشعراء","Les Poètes",227,"M"],
+[27,"An-Naml","النمل","Les Fourmis",93,"M"],
+[28,"Al-Qasas","القصص","Le Récit",88,"M"],
+[29,"Al-'Ankabut","العنكبوت","L'Araignée",69,"M"],
+[30,"Ar-Rum","الروم","Les Romains",60,"M"],
+[31,"Luqman","لقمان","Luqman",34,"M"],
+[32,"As-Sajda","السجدة","La Prosternation",30,"M"],
+[33,"Al-Ahzab","الأحزاب","Les Coalisés",73,"D"],
+[34,"Saba","سبأ","Saba",54,"M"],
+[35,"Fatir","فاطر","Le Créateur",45,"M"],
+[36,"Ya-Sin","يس","Ya-Sin",83,"M"],
+[37,"As-Saffat","الصافات","Les Rangés",182,"M"],
+[38,"Sad","ص","Sad",88,"M"],
+[39,"Az-Zumar","الزمر","Les Groupes",75,"M"],
+[40,"Ghafir","غافر","Le Pardonneur",85,"M"],
+[41,"Fussilat","فصلت","Les Versets Détaillés",54,"M"],
+[42,"Ash-Shura","الشورى","La Consultation",53,"M"],
+[43,"Az-Zukhruf","الزخرف","L'Ornement",89,"M"],
+[44,"Ad-Dukhan","الدخان","La Fumée",59,"M"],
+[45,"Al-Jathiya","الجاثية","L'Agenouillée",37,"M"],
+[46,"Al-Ahqaf","الأحقاف","Al-Ahqaf",35,"M"],
+[47,"Muhammad","محمد","Muhammad",38,"D"],
+[48,"Al-Fath","الفتح","La Victoire",29,"D"],
+[49,"Al-Hujurat","الحجرات","Les Appartements",18,"D"],
+[50,"Qaf","ق","Qaf",45,"M"],
+[51,"Adh-Dhariyat","الذاريات","Qui Éparpillent",60,"M"],
+[52,"At-Tur","الطور","Le Mont",49,"M"],
+[53,"An-Najm","النجم","L'Étoile",62,"M"],
+[54,"Al-Qamar","القمر","La Lune",55,"M"],
+[55,"Ar-Rahman","الرحمن","Le Tout Miséricordieux",78,"D"],
+[56,"Al-Waqi'a","الواقعة","L'Événement",96,"M"],
+[57,"Al-Hadid","الحديد","Le Fer",29,"D"],
+[58,"Al-Mujadila","المجادلة","La Discussion",22,"D"],
+[59,"Al-Hashr","الحشر","Le Rassemblement",24,"D"],
+[60,"Al-Mumtahana","الممتحنة","L'Éprouvée",13,"D"],
+[61,"As-Saff","الصف","Le Rang",14,"D"],
+[62,"Al-Jumu'a","الجمعة","Le Vendredi",11,"D"],
+[63,"Al-Munafiqun","المنافقون","Les Hypocrites",11,"D"],
+[64,"At-Taghabun","التغابن","La Grande Perte",18,"D"],
+[65,"At-Talaq","الطلاق","Le Divorce",12,"D"],
+[66,"At-Tahrim","التحريم","L'Interdiction",12,"D"],
+[67,"Al-Mulk","الملك","La Royauté",30,"M"],
+[68,"Al-Qalam","القلم","La Plume",52,"M"],
+[69,"Al-Haqqa","الحاقة","L'Inéluctable",52,"M"],
+[70,"Al-Ma'arij","المعارج","Les Voies d'Ascension",44,"M"],
+[71,"Nuh","نوح","Noé",28,"M"],
+[72,"Al-Jinn","الجن","Les Djinns",28,"M"],
+[73,"Al-Muzzammil","المزمل","L'Enveloppé",20,"M"],
+[74,"Al-Muddaththir","المدثر","Le Revêtu d'un Manteau",56,"M"],
+[75,"Al-Qiyama","القيامة","La Résurrection",40,"M"],
+[76,"Al-Insan","الإنسان","L'Homme",31,"D"],
+[77,"Al-Mursalat","المرسلات","Les Envoyés",50,"M"],
+[78,"An-Naba","النبأ","La Nouvelle",40,"M"],
+[79,"An-Nazi'at","النازعات","Ceux qui Arrachent",46,"M"],
+[80,"'Abasa","عبس","Il s'est Renfrogné",42,"M"],
+[81,"At-Takwir","التكوير","L'Obscurcissement",29,"M"],
+[82,"Al-Infitar","الانفطار","La Rupture",19,"M"],
+[83,"Al-Mutaffifin","المطففين","Les Fraudeurs",36,"M"],
+[84,"Al-Inshiqaq","الانشقاق","La Déchirure",25,"M"],
+[85,"Al-Buruj","البروج","Les Constellations",22,"M"],
+[86,"At-Tariq","الطارق","L'Astre Nocturne",17,"M"],
+[87,"Al-A'la","الأعلى","Le Très-Haut",19,"M"],
+[88,"Al-Ghashiya","الغاشية","L'Enveloppante",26,"M"],
+[89,"Al-Fajr","الفجر","L'Aube",30,"M"],
+[90,"Al-Balad","البلد","La Cité",20,"M"],
+[91,"Ash-Shams","الشمس","Le Soleil",15,"M"],
+[92,"Al-Layl","الليل","La Nuit",21,"M"],
+[93,"Ad-Duha","الضحى","Le Jour Montant",11,"M"],
+[94,"Ash-Sharh","الشرح","L'Ouverture",8,"M"],
+[95,"At-Tin","التين","Le Figuier",8,"M"],
+[96,"Al-'Alaq","العلق","L'Adhérence",19,"M"],
+[97,"Al-Qadr","القدر","La Destinée",5,"M"],
+[98,"Al-Bayyina","البينة","La Preuve",8,"D"],
+[99,"Az-Zalzala","الزلزلة","La Secousse",8,"D"],
+[100,"Al-'Adiyat","العاديات","Les Coursiers",11,"M"],
+[101,"Al-Qari'a","القارعة","Le Fracas",11,"M"],
+[102,"At-Takathur","التكاثر","La Course aux Richesses",8,"M"],
+[103,"Al-'Asr","العصر","Le Temps",3,"M"],
+[104,"Al-Humaza","الهمزة","Les Calomniateurs",9,"M"],
+[105,"Al-Fil","الفيل","L'Éléphant",5,"M"],
+[106,"Quraysh","قريش","Quraysh",4,"M"],
+[107,"Al-Ma'un","الماعون","L'Ustensile",7,"M"],
+[108,"Al-Kawthar","الكوثر","L'Abondance",3,"M"],
+[109,"Al-Kafirun","الكافرون","Les Mécréants",6,"M"],
+[110,"An-Nasr","النصر","Les Secours",3,"D"],
+[111,"Al-Masad","المسد","Les Fibres",5,"M"],
+[112,"Al-Ikhlas","الإخلاص","Le Monothéisme Pur",4,"M"],
+[113,"Al-Falaq","الفلق","L'Aube Naissante",5,"M"],
+[114,"An-Nas","الناس","Les Hommes",6,"M"],
+];
+
+const progress = {
+  1: 1, 2: 0.51, 4: 0.15, 12: 0.30, 36: 0.62,
+  55: 0.20, 67: 1, 78: 0.45, 108: 1, 109: 1, 110: 1, 111: 1, 112: 1, 113: 1, 114: 1
+};
+
+const favorites = [1, 2, 18, 36, 55, 67, 112];
+
+const juz = [
+  [1,"Alif Lam Meem","الف لم ميم",1,"Al-Fatiha → Al-Baqara"],
+  [2,"Sayaqul","سيقول",2,"Al-Baqara"],
+  [3,"Tilka r-rusul","تلك الرسل",2,"Al-Baqara → Aal-E-Imran"],
+  [4,"Lan tanalu","لن تنالوا",3,"Aal-E-Imran → An-Nisa"],
+  [5,"Wal muhsanat","والمحصنات",4,"An-Nisa"],
+  [6,"La yuhibbullah","لا يحب الله",4,"An-Nisa → Al-Ma'ida"],
+  [7,"Wa idha sami'u","وإذا سمعوا",5,"Al-Ma'ida → Al-An'am"],
+  [8,"Wa law annana","ولو أننا",6,"Al-An'am → Al-A'raf"],
+  [9,"Qalal mala'u","قال الملأ",7,"Al-A'raf → Al-Anfal"],
+  [10,"Wa'lamu","واعلموا",8,"Al-Anfal → At-Tawba"],
+  [11,"Ya'tadhirun","يعتذرون",9,"At-Tawba → Hud"],
+  [12,"Wa ma min dabbatin","وما من دابة",11,"Hud → Yusuf"],
+  [13,"Wa ma ubarri'u","وما أبرئ",12,"Yusuf → Ibrahim"],
+  [14,"Rubama","ربما",15,"Al-Hijr → An-Nahl"],
+  [15,"Subhana lladhi","سبحان الذي",17,"Al-Isra → Al-Kahf"],
+  [16,"Qal alam","قال ألم",18,"Al-Kahf → Ta-Ha"],
+  [17,"Aqtaraba","اقترب",21,"Al-Anbiya → Al-Hajj"],
+  [18,"Qad aflaha","قد أفلح",23,"Al-Mu'minun → Al-Furqan"],
+  [19,"Wa qala lladhina","وقال الذين",25,"Al-Furqan → An-Naml"],
+  [20,"A'man khalaqa","أمن خلق",27,"An-Naml → Al-'Ankabut"],
+  [21,"Utlu ma uhiya","اتل ما أوحي",29,"Al-'Ankabut → Al-Ahzab"],
+  [22,"Wa man yaqnut","ومن يقنت",33,"Al-Ahzab → Ya-Sin"],
+  [23,"Wa ma liya","وما لي",36,"Ya-Sin → Az-Zumar"],
+  [24,"Faman azlamu","فمن أظلم",39,"Az-Zumar → Fussilat"],
+  [25,"Ilayhi yuradd","إليه يرد",41,"Fussilat → Al-Jathiya"],
+  [26,"Ha Mim","حم",46,"Al-Ahqaf → Adh-Dhariyat"],
+  [27,"Qala fa ma khatbukum","قال فما خطبكم",51,"Adh-Dhariyat → Al-Hadid"],
+  [28,"Qad sami'a llah","قد سمع الله",58,"Al-Mujadila → At-Tahrim"],
+  [29,"Tabaraka","تبارك",67,"Al-Mulk → Al-Mursalat"],
+  [30,"'Amma","عم",78,"An-Naba → An-Nas"],
+];
+
+let currentTab = 'surahs';
+
+const listContainer = document.getElementById('listContainer');
+
+function progressFor(n) { return progress[n] || 0; }
+
+function renderSurahItem(s) {
+  const [n, name, arabic, translation, verses, type] = s;
+  const p = progressFor(n);
+  const complete = p >= 1;
+  const inProgress = p > 0 && p < 1;
+  return `
+  <button onclick="openReader(${n})" class="surah-item w-full text-left px-3 py-4 rounded-2xl flex items-center gap-4">
+    <div class="relative w-11 h-11 shrink-0 flex items-center justify-center">
+      <svg class="absolute inset-0 w-full h-full" viewBox="0 0 44 44" fill="none">
+        <g stroke="${complete ? '#E69B5F' : 'rgba(74,55,40,0.15)'}" stroke-width="0.8" fill="none">
+          <rect x="7" y="7" width="30" height="30"/>
+          <rect x="7" y="7" width="30" height="30" transform="rotate(45 22 22)"/>
+        </g>
+      </svg>
+      <span class="text-[11px] font-light ${complete ? 'text-accent-orange' : 'text-deep-brown/70'} tabular-nums">${String(n).padStart(2, '0')}</span>
+    </div>
+    <div class="flex-1 min-w-0">
+      <div class="flex items-baseline justify-between gap-3 mb-0.5">
+        <p class="text-[14px] font-normal text-deep-brown/90 truncate">${name}</p>
+        <p class="font-serif text-[16px] text-deep-brown/80 shrink-0" dir="rtl">${arabic}</p>
+      </div>
+      <p class="text-[10.5px] font-extralight text-deep-brown/50 truncate">${translation}</p>
+      <div class="flex items-center gap-2 mt-1.5">
+        <span class="text-[9px] font-light uppercase tracking-[0.2em] text-deep-brown/40 tabular-nums">${verses} versets</span>
+        <span class="w-[3px] h-[3px] rounded-full bg-deep-brown/20"></span>
+        <span class="text-[9px] font-light uppercase tracking-[0.2em] text-deep-brown/40">${type === 'M' ? 'Mecquoise' : 'Médinoise'}</span>
+      </div>
+      ${inProgress ? `
+      <div class="relative h-[2px] bg-deep-brown/[0.08] rounded-full overflow-hidden mt-2.5">
+        <div class="absolute inset-y-0 left-0 bg-accent-orange rounded-full" style="width: ${(p*100).toFixed(0)}%"></div>
+      </div>` : ''}
+    </div>
+    <div class="shrink-0 w-6 flex items-center justify-center">
+      ${complete
+        ? `<span class="material-symbols-outlined text-accent-orange text-xl" style="font-variation-settings: 'FILL' 1, 'wght' 200;">check_circle</span>`
+        : `<span class="material-symbols-outlined text-deep-brown/25 text-lg" style="font-variation-settings: 'wght' 200;">chevron_right</span>`}
+    </div>
+  </button>
+  <div class="thin-line mx-3"></div>
+  `;
+}
+
+function renderJuzItem(j) {
+  const [n, name, arabic, startSurah, range] = j;
+  return `
+  <button onclick="openReader(${startSurah})" class="surah-item w-full text-left px-3 py-4 rounded-2xl flex items-center gap-4">
+    <div class="relative w-11 h-11 shrink-0 flex items-center justify-center">
+      <div class="w-9 h-9 rounded-full border border-deep-brown/15 flex items-center justify-center">
+        <span class="text-[11px] font-light text-deep-brown/70 tabular-nums">${String(n).padStart(2, '0')}</span>
+      </div>
+    </div>
+    <div class="flex-1 min-w-0">
+      <div class="flex items-baseline justify-between gap-3 mb-0.5">
+        <p class="text-[14px] font-normal text-deep-brown/90 truncate">Juz ${n} · ${name}</p>
+        <p class="font-serif text-[15px] text-deep-brown/80 shrink-0" dir="rtl">${arabic}</p>
+      </div>
+      <p class="text-[10.5px] font-extralight text-deep-brown/50 truncate">${range}</p>
+    </div>
+    <span class="material-symbols-outlined text-deep-brown/25 text-lg" style="font-variation-settings: 'wght' 200;">chevron_right</span>
+  </button>
+  <div class="thin-line mx-3"></div>
+  `;
+}
+
+function renderEmpty(icon, title, subtitle) {
+  return `
+  <div class="flex flex-col items-center justify-center py-16 px-6 text-center">
+    <span class="material-symbols-outlined text-deep-brown/25 mb-4" style="font-size: 44px; font-variation-settings: 'wght' 150;">${icon}</span>
+    <p class="text-[14px] font-light text-deep-brown/70 mb-1">${title}</p>
+    <p class="text-[11px] font-extralight text-deep-brown/45 max-w-xs">${subtitle}</p>
+  </div>`;
+}
+
+function normalize(s) {
+  return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['`]/g, '');
+}
+
+function renderList() {
+  listContainer.classList.remove('slide-in');
+  void listContainer.offsetWidth;
+  listContainer.classList.add('slide-in');
+
+  if (currentTab === 'surahs') {
+    listContainer.innerHTML = surahs.map(renderSurahItem).join('');
+  } else if (currentTab === 'juz') {
+    listContainer.innerHTML = juz.map(renderJuzItem).join('');
+  } else if (currentTab === 'favorites') {
+    if (!favorites.length) {
+      listContainer.innerHTML = renderEmpty('bookmark_border', 'Aucun favori', 'Marquez une sourate ou un verset pour le retrouver ici.');
+    } else {
+      const items = surahs.filter(s => favorites.includes(s[0]));
+      listContainer.innerHTML = items.map(renderSurahItem).join('');
+    }
+  }
+}
+
+document.querySelectorAll('.tab-btn').forEach((btn, idx) => {
+  btn.addEventListener('click', () => {
+    currentTab = btn.dataset.tab;
+    document.querySelectorAll('.tab-btn').forEach(b => {
+      b.classList.toggle('text-deep-brown', b === btn);
+      b.classList.toggle('text-deep-brown/40', b !== btn);
+    });
+    const u = document.getElementById('tabUnderline');
+    u.style.left = `${idx * 33.333}%`;
+    renderList();
+  });
+});
+
+function openReader(surahNum) {
+  window.location.href = `reader.html?surah=${surahNum}`;
+}
+
+renderList();
+</script>
+
+</body>
+</html>
