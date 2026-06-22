@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Refuge — Respiration</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&family=Epilogue:wght@100;200;300;400&family=Amiri:ital@0;1&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/app.css"/>
+<style>
+  body {
+    min-height: 100dvh;
+    overflow: hidden;
+  }
+  #refuge-bg {
+    background: radial-gradient(ellipse at 50% 30%, rgba(74,55,40,0.55) 0%, rgba(36,22,14,0.92) 60%, rgba(20,11,6,0.98) 100%);
+  }
+  #phase-label {
+    transition: opacity 0.6s ease;
+  }
+  #dhikr-label {
+    transition: opacity 0.6s ease;
+  }
+  canvas#orb {
+    display: block;
+    width: 300px;
+    height: 300px;
+  }
+  @media (max-height: 640px) {
+    canvas#orb { width: 220px; height: 220px; }
+  }
+</style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center relative">
+
+<!-- Dark calm background -->
+<div id="refuge-bg" class="fixed inset-0 z-[-1]"></div>
+
+<!-- Back button — discreet, top-left -->
+<button
+  onclick="history.back()"
+  class="fixed top-6 left-5 z-20 flex items-center justify-center w-10 h-10 rounded-full"
+  style="background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);"
+  aria-label="Retour"
+>
+  <span class="material-symbols-outlined text-white/50 text-[22px]" style="font-variation-settings: 'wght' 200;">arrow_back</span>
+</button>
+
+<!-- Main content — centered column -->
+<div class="flex flex-col items-center justify-center gap-8 w-full px-6 py-16">
+
+  <!-- Breathing sphere canvas -->
+  <div class="flex items-center justify-center">
+    <canvas id="orb" width="300" height="300" style="border-radius: 50%;"></canvas>
+  </div>
+
+  <!-- Phase instruction word -->
+  <div class="text-center">
+    <p id="phase-label"
+      class="text-[32px] font-extralight tracking-[0.18em] text-white/80"
+      style="font-family: 'Epilogue', sans-serif; font-weight: 200; letter-spacing: 0.2em;"
+    >Inspire</p>
+  </div>
+
+  <!-- Dhikr — discreet, bottom area -->
+  <div class="fixed bottom-12 left-0 right-0 text-center px-6">
+    <p id="dhikr-label"
+      class="text-[13px] font-light tracking-[0.12em] text-white/30"
+      style="font-family: 'Amiri', serif;"
+    >SubḥânAllâh</p>
+  </div>
+
+</div>
+
+<script type="module">
+  import { startRefuge } from './assets/js/three/refuge-sphere.js';
+
+  const DHIKR_BY_PHASE = {
+    'Inspire':  'SubḥânAllâh',
+    'Retiens':  'Allâh',
+    'Expire':   'Al-ḥamdu lillâh',
+  };
+
+  const phaseLabel = document.getElementById('phase-label');
+  const dhikrLabel = document.getElementById('dhikr-label');
+
+  const r = startRefuge(document.getElementById('orb'), phase => {
+    phaseLabel.textContent = phase;
+    dhikrLabel.textContent = DHIKR_BY_PHASE[phase];
+  });
+</script>
+
+</body>
+</html>
