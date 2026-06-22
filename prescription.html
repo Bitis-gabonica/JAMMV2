@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Prescription</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&family=Epilogue:wght@100;200;300;400&family=Amiri:ital@0;1&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/app.css"/>
+</head>
+<body class="min-h-screen">
+
+<!-- Fixed gradient background -->
+<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+
+<!-- Mosque silhouette overlay -->
+<div class="fixed top-0 left-0 right-0 h-80 overflow-hidden pointer-events-none z-0 mosque-silhouette">
+  <svg class="w-full h-full fill-deep-brown translate-y-4" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,400 L0,300 L50,300 C70,300 80,260 100,260 C120,260 130,300 150,300 L200,300 L200,220 C220,220 230,160 250,160 C270,160 280,220 300,220 L300,300 L350,300 C370,300 380,240 400,240 C420,240 430,300 450,300 L500,300 L500,100 C525,100 535,20 550,20 C565,20 575,100 600,100 L600,300 L650,300 C670,300 680,250 700,250 C720,250 730,300 750,300 L800,300 L800,200 C820,200 830,140 850,140 C870,140 880,200 900,200 L900,300 L1000,300 L1000,400 Z"></path>
+  </svg>
+</div>
+
+<div class="relative z-10">
+
+  <!-- Header -->
+  <header class="px-5 pt-14 pb-4 flex items-center gap-3">
+    <button
+      onclick="history.back()"
+      class="w-9 h-9 rounded-full glass-panel border border-white/30 flex items-center justify-center text-deep-brown/70 active:scale-95 transition shrink-0"
+      aria-label="Retour"
+    >
+      <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'wght' 300;">arrow_back</span>
+    </button>
+    <div class="flex-1 min-w-0">
+      <p class="text-[9px] uppercase tracking-[0.4em] font-light text-deep-brown/45 mb-0.5">LE CŒUR</p>
+      <h1 id="titre" class="text-[20px] font-extralight tracking-tight text-deep-brown/90 truncate" style="font-family: 'Epilogue', sans-serif; font-weight: 200;"></h1>
+    </div>
+  </header>
+
+  <main class="px-5 pb-40 space-y-5">
+
+    <!-- Verset card -->
+    <section>
+      <div class="glass-panel rounded-[1.75rem] px-6 py-5 border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.15)]">
+        <p class="text-[9px] uppercase tracking-[0.35em] font-light text-accent-orange mb-4">Verset</p>
+        <p id="verset" class="font-serif text-deep-brown/90 leading-[1.8] text-[18px]"></p>
+        <p id="source" class="text-[9px] uppercase tracking-[0.25em] font-light text-deep-brown/40 mt-4"></p>
+      </div>
+    </section>
+
+    <!-- Le sens (pont psycho-spirituel) -->
+    <section>
+      <div class="rounded-[1.5rem] px-5 py-4 border-l-4 border-accent-orange bg-accent-orange/[0.07]">
+        <p class="text-[9px] uppercase tracking-[0.35em] font-light text-accent-orange mb-2">Le sens</p>
+        <p id="sens" class="text-[13.5px] font-light text-deep-brown/80 leading-relaxed italic"></p>
+      </div>
+    </section>
+
+    <!-- Dhikr card -->
+    <section>
+      <div class="glass-panel rounded-[1.75rem] px-6 py-5 border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.15)]">
+        <p class="text-[9px] uppercase tracking-[0.35em] font-light text-deep-brown/40 mb-3">Dhikr</p>
+        <p id="dhikr" class="font-serif text-deep-brown/90 leading-relaxed text-[17px] mb-5"></p>
+        <div class="flex items-center gap-4">
+          <button
+            id="dhikr-btn"
+            aria-label="Compter dhikr"
+            class="w-14 h-14 rounded-full bg-accent-orange/15 border border-accent-orange/25 flex items-center justify-center active:scale-95 transition"
+          >
+            <span class="material-symbols-outlined text-accent-orange text-[26px]" style="font-variation-settings: 'wght' 300;">touch_app</span>
+          </button>
+          <div>
+            <p id="dhikr-count" class="text-[32px] font-extralight text-deep-brown/90 leading-none tabular-nums" style="font-family: 'Epilogue', sans-serif;">0</p>
+            <p class="text-[9.5px] font-light text-deep-brown/40 mt-0.5">fois</p>
+          </div>
+          <button
+            id="dhikr-reset"
+            aria-label="Réinitialiser"
+            class="ml-auto text-[10px] font-light text-deep-brown/35 underline underline-offset-2 active:opacity-70 transition"
+          >Réinit.</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bouton Refuge (conditionnel) -->
+    <section id="refuge-section" class="hidden">
+      <a
+        href="refuge.html"
+        class="block glass-panel rounded-[1.75rem] px-5 py-4 border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.15)] flex items-center gap-4 active:scale-[0.99] transition"
+      >
+        <div class="w-10 h-10 rounded-2xl bg-accent-orange/15 flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-accent-orange text-[22px]">self_improvement</span>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="text-[8.5px] font-semibold uppercase tracking-[0.35em] text-accent-orange mb-0.5">Respiration guidée</p>
+          <h3 class="text-[15px] font-light text-deep-brown/90 tracking-tight">Aller au Refuge</h3>
+        </div>
+        <span class="material-symbols-outlined text-deep-brown/25 text-lg shrink-0" style="font-variation-settings: 'wght' 200;">chevron_right</span>
+      </a>
+    </section>
+
+    <!-- Bouton journal -->
+    <section>
+      <button
+        id="journal-btn"
+        class="w-full glass-panel rounded-[1.75rem] px-5 py-4 border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.15)] flex items-center gap-4 active:scale-[0.99] transition"
+      >
+        <div class="w-10 h-10 rounded-2xl bg-deep-brown/8 flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-deep-brown/60 text-[22px]">book_2</span>
+        </div>
+        <div class="flex-1 min-w-0 text-left">
+          <p class="text-[8.5px] font-semibold uppercase tracking-[0.35em] text-deep-brown/40 mb-0.5">Journal</p>
+          <h3 class="text-[15px] font-light text-deep-brown/90 tracking-tight">Noter dans mon journal</h3>
+        </div>
+        <span class="material-symbols-outlined text-deep-brown/25 text-lg shrink-0" style="font-variation-settings: 'wght' 200;">chevron_right</span>
+      </button>
+    </section>
+
+  </main>
+</div>
+
+<script type="module">
+  import { PRESCRIPTIONS } from './assets/data/prescriptions.js';
+  import { HEART_STATES } from './assets/data/coeur.js';
+  import { injectNav } from './assets/js/nav.js';
+
+  // Read state from URL
+  const params = new URLSearchParams(location.search);
+  const stateId = params.get('state') || 'serein';
+  const p = PRESCRIPTIONS[stateId] || PRESCRIPTIONS['serein'];
+
+  // Populate static fields
+  document.getElementById('titre').textContent = p.titre;
+  document.getElementById('verset').textContent = p.verset;
+  document.getElementById('source').textContent = p.source;
+  document.getElementById('sens').textContent = p.sens;
+  document.getElementById('dhikr').textContent = p.dhikr;
+
+  // Conditional Refuge button
+  if (p.respiration === true) {
+    document.getElementById('refuge-section').classList.remove('hidden');
+  }
+
+  // Dhikr tap counter (lightweight, no persistence)
+  let count = 0;
+  const countEl = document.getElementById('dhikr-count');
+  document.getElementById('dhikr-btn').addEventListener('click', () => {
+    count++;
+    countEl.textContent = count;
+  });
+  document.getElementById('dhikr-reset').addEventListener('click', () => {
+    count = 0;
+    countEl.textContent = 0;
+  });
+
+  // Journal button — save to localStorage then navigate
+  document.getElementById('journal-btn').addEventListener('click', () => {
+    const key = 'coeur_journal_v1';
+    let journal = [];
+    try {
+      const raw = localStorage.getItem(key);
+      if (raw) journal = JSON.parse(raw);
+      if (!Array.isArray(journal)) journal = [];
+    } catch { journal = []; }
+    journal.push({ date: new Date().toISOString().slice(0, 10), state: stateId });
+    localStorage.setItem(key, JSON.stringify(journal));
+    location.href = 'journal.html';
+  });
+
+  injectNav('coeur');
+</script>
+
+</body>
+</html>
