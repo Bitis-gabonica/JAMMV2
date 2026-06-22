@@ -93,7 +93,6 @@ export function illustrationSVG(id) {
         <circle cx="18" cy="32" r="7" stroke="#4A3728" stroke-width="1.5"/>
         <circle cx="32" cy="32" r="7" stroke="#4A3728" stroke-width="1.5"/>
         <circle cx="46" cy="32" r="7" stroke="#4A3728" stroke-width="1.5"/>
-        <line x1="25" y1="32" x2="25" y2="32" stroke="#4A3728" stroke-width="1.5"/>
         <path d="M25 28 Q28 24 25 36" stroke="#E69B5F" stroke-width="1" opacity="0.5"/>
         <path d="M39 28 Q42 24 39 36" stroke="#E69B5F" stroke-width="1" opacity="0.5"/>
       `);

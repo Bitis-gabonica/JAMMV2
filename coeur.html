@@ -8,15 +8,6 @@
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script src="assets/js/tailwind-config.js"></script>
 <link rel="stylesheet" href="assets/css/app.css"/>
-<style>
-  @keyframes orb-pulse {
-    0%, 100% { transform: scale(1);    opacity: 0.92; }
-    50%       { transform: scale(1.06); opacity: 1;    }
-  }
-  #orb-circle {
-    animation: orb-pulse 6s ease-in-out infinite;
-  }
-</style>
 </head>
 <body class="min-h-screen">
 
@@ -40,7 +31,7 @@
 
   <main class="px-5 pb-40 space-y-6">
 
-    <!-- Orb zone (2D placeholder — remplacé par 3D en Task 6) -->
+    <!-- Orb zone (canvas 3D) -->
     <section class="flex justify-center items-center py-4">
       <div id="orb" class="w-[280px] h-[280px] flex items-center justify-center">
         <canvas id="orbCanvas" class="w-full h-full"></canvas>

@@ -174,7 +174,6 @@
             <span class="text-[8.5px] font-light text-deep-brown/45">${dayAbbr}</span>
           </div>`;
       } else {
-        const isToday = (i === 0); // last in loop was today
         const isActuallyToday = dateStr === toDateStr(today);
         return `
           <div class="flex-1 flex flex-col items-center gap-1">
