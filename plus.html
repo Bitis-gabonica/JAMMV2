@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Plus</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&family=Epilogue:wght@100;200;300;400&family=Amiri:ital@0;1&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/app.css"/>
+</head>
+<body class="min-h-screen">
+
+<!-- Fixed gradient background -->
+<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+
+<!-- Mosque silhouette overlay -->
+<div class="fixed top-0 left-0 right-0 h-80 overflow-hidden pointer-events-none z-0 mosque-silhouette">
+  <svg class="w-full h-full fill-deep-brown translate-y-4" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,400 L0,300 L50,300 C70,300 80,260 100,260 C120,260 130,300 150,300 L200,300 L200,220 C220,220 230,160 250,160 C270,160 280,220 300,220 L300,300 L350,300 C370,300 380,240 400,240 C420,240 430,300 450,300 L500,300 L500,100 C525,100 535,20 550,20 C565,20 575,100 600,100 L600,300 L650,300 C670,300 680,250 700,250 C720,250 730,300 750,300 L800,300 L800,200 C820,200 830,140 850,140 C870,140 880,200 900,200 L900,300 L1000,300 L1000,400 Z"></path>
+  </svg>
+</div>
+
+<div class="relative z-10">
+
+  <!-- Header -->
+  <header class="px-6 pt-14 pb-4 text-center">
+    <p class="text-[9px] uppercase tracking-[0.4em] font-light text-deep-brown/45 mb-1">JAMMM</p>
+    <h1 class="text-[22px] font-extralight tracking-tight text-deep-brown/90" style="font-family: 'Epilogue', sans-serif; font-weight: 200;">Plus</h1>
+  </header>
+
+  <main class="px-5 pb-40 space-y-6">
+
+    <!-- Raccourcis -->
+    <section>
+      <p class="text-[9px] uppercase tracking-[0.35em] font-light text-deep-brown/45 mb-3 px-1">Raccourcis</p>
+      <div class="glass-panel rounded-[1.75rem] border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.15)] overflow-hidden divide-y divide-deep-brown/8">
+
+        <!-- Adhkar -->
+        <a href="adhkar.html" class="flex items-center gap-4 px-5 py-4 active:scale-[0.99] transition">
+          <div class="w-10 h-10 rounded-2xl bg-accent-orange/15 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-accent-orange text-[22px]">self_improvement</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <h3 class="text-[15px] font-light text-deep-brown/90 tracking-tight">Adhkar</h3>
+            <p class="text-[10.5px] font-extralight text-deep-brown/55 mt-0.5">Invocations du matin et du soir</p>
+          </div>
+          <span class="material-symbols-outlined text-deep-brown/25 text-lg shrink-0" style="font-variation-settings: 'wght' 200;">chevron_right</span>
+        </a>
+
+        <!-- Qibla -->
+        <a href="qibla.html" class="flex items-center gap-4 px-5 py-4 active:scale-[0.99] transition">
+          <div class="w-10 h-10 rounded-2xl bg-accent-orange/15 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-accent-orange text-[22px]">explore</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <h3 class="text-[15px] font-light text-deep-brown/90 tracking-tight">Qibla</h3>
+            <p class="text-[10.5px] font-extralight text-deep-brown/55 mt-0.5">Direction de La Mecque</p>
+          </div>
+          <span class="material-symbols-outlined text-deep-brown/25 text-lg shrink-0" style="font-variation-settings: 'wght' 200;">chevron_right</span>
+        </a>
+
+        <!-- Ramadan -->
+        <a href="ramadan.html" class="flex items-center gap-4 px-5 py-4 active:scale-[0.99] transition">
+          <div class="w-10 h-10 rounded-2xl bg-accent-orange/15 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-accent-orange text-[22px]">crescent_moon</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <h3 class="text-[15px] font-light text-deep-brown/90 tracking-tight">Ramadan</h3>
+            <p class="text-[10.5px] font-extralight text-deep-brown/55 mt-0.5">Calendrier et suhoor / iftar</p>
+          </div>
+          <span class="material-symbols-outlined text-deep-brown/25 text-lg shrink-0" style="font-variation-settings: 'wght' 200;">chevron_right</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Réglages -->
+    <section>
+      <p class="text-[9px] uppercase tracking-[0.35em] font-light text-deep-brown/45 mb-3 px-1">Réglages</p>
+      <div class="glass-panel rounded-[1.75rem] border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.15)] overflow-hidden divide-y divide-deep-brown/8">
+
+        <!-- Rappels de prière -->
+        <div class="flex items-center gap-4 px-5 py-4">
+          <div class="w-10 h-10 rounded-2xl bg-deep-brown/6 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-deep-brown/50 text-[22px]">notifications</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <h3 class="text-[15px] font-light text-deep-brown/90 tracking-tight">Rappels de prière</h3>
+          </div>
+          <!-- Faux toggle -->
+          <div class="shrink-0">
+            <div class="relative inline-flex h-6 w-11 items-center rounded-full bg-accent-orange/80 cursor-default">
+              <span class="absolute right-1 h-4 w-4 rounded-full bg-white shadow-sm transition"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Récitateur par défaut -->
+        <div class="flex items-center gap-4 px-5 py-4">
+          <div class="w-10 h-10 rounded-2xl bg-deep-brown/6 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-deep-brown/50 text-[22px]">record_voice_over</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <h3 class="text-[15px] font-light text-deep-brown/90 tracking-tight">Récitateur par défaut</h3>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <span class="text-[12px] font-light text-deep-brown/50">Mishary Rashid</span>
+            <span class="material-symbols-outlined text-deep-brown/25 text-lg" style="font-variation-settings: 'wght' 200;">chevron_right</span>
+          </div>
+        </div>
+
+        <!-- Langue -->
+        <div class="flex items-center gap-4 px-5 py-4">
+          <div class="w-10 h-10 rounded-2xl bg-deep-brown/6 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-deep-brown/50 text-[22px]">language</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <h3 class="text-[15px] font-light text-deep-brown/90 tracking-tight">Langue</h3>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <span class="text-[12px] font-light text-deep-brown/50">Français</span>
+            <span class="material-symbols-outlined text-deep-brown/25 text-lg" style="font-variation-settings: 'wght' 200;">chevron_right</span>
+          </div>
+        </div>
+
+        <!-- Thème -->
+        <div class="flex items-center gap-4 px-5 py-4">
+          <div class="w-10 h-10 rounded-2xl bg-deep-brown/6 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-deep-brown/50 text-[22px]">light_mode</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <h3 class="text-[15px] font-light text-deep-brown/90 tracking-tight">Thème</h3>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <span class="text-[12px] font-light text-deep-brown/50">Clair</span>
+            <span class="material-symbols-outlined text-deep-brown/25 text-lg" style="font-variation-settings: 'wght' 200;">chevron_right</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Bloc éthique -->
+    <section>
+      <div class="glass-panel rounded-[1.75rem] border border-accent-orange/25 shadow-[0_8px_28px_-10px_rgba(230,155,95,0.25)] px-5 py-5" style="background: rgba(230,155,95,0.08); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);">
+        <div class="flex items-start gap-3 mb-3">
+          <div class="w-9 h-9 rounded-xl bg-accent-orange/20 flex items-center justify-center shrink-0 mt-0.5">
+            <span class="material-symbols-outlined text-accent-orange text-[20px]">favorite</span>
+          </div>
+          <div>
+            <p class="text-[8.5px] font-semibold uppercase tracking-[0.35em] text-accent-orange mb-1">Un mot important</p>
+            <h3 class="text-[15px] font-light text-deep-brown/90 tracking-tight leading-snug">Cette app t'accompagne</h3>
+          </div>
+        </div>
+        <p class="text-[13px] font-extralight text-deep-brown/75 leading-relaxed">
+          Cette app t'accompagne, elle ne remplace pas un soignant. Si tu traverses une détresse, parle à un proche ou à un professionnel.
+        </p>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section>
+      <div class="glass-panel rounded-[1.75rem] border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.15)] px-5 py-5 text-center">
+        <p class="text-[18px] font-extralight tracking-widest text-deep-brown/70 mb-1" style="font-family: 'Epilogue', sans-serif; font-weight: 200;">JAMMM</p>
+        <p class="text-[11px] font-extralight text-deep-brown/40 tracking-wide">Version 0.1 — prototype</p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script type="module">
+  import { injectNav } from './assets/js/nav.js';
+  injectNav('plus');
+</script>
+
+</body>
+</html>
