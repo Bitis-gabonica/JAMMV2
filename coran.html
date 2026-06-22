@@ -62,6 +62,7 @@
 <style>
   body { min-height: max(884px, 100dvh); }
 </style>
+<link rel="stylesheet" href="assets/css/app.css"/>
 </head>
 <body class="min-h-screen">
 
@@ -126,26 +127,6 @@
 
 </div>
 
-<nav class="fixed bottom-5 left-4 right-4 glass-floating rounded-full border border-white/40 px-6 py-3.5 z-50">
-<div class="flex justify-between items-center max-w-md mx-auto">
-<a class="flex flex-col items-center" href="code.html">
-<span class="material-symbols-outlined text-xl text-deep-brown/70">home</span>
-<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-deep-brown/70">Jour</span>
-</a>
-<a class="flex flex-col items-center" href="#">
-<span class="material-symbols-outlined text-accent-orange text-xl" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
-<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-accent-orange">Coran</span>
-</a>
-<a class="flex flex-col items-center" href="dua.html">
-<span class="material-symbols-outlined text-xl text-deep-brown/70">front_hand</span>
-<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-deep-brown/70">Dua</span>
-</a>
-<a class="flex flex-col items-center" href="#">
-<span class="material-symbols-outlined text-xl text-deep-brown/70">settings</span>
-<span class="text-[9px] font-semibold mt-1 uppercase tracking-widest text-deep-brown/70">Infos</span>
-</a>
-</div>
-</nav>
 
 <script>
 const surahs = [
@@ -427,5 +408,9 @@ function openReader(surahNum) {
 renderList();
 </script>
 
+<script type="module">
+  import { injectNav } from './assets/js/nav.js';
+  injectNav('coran');
+</script>
 </body>
 </html>

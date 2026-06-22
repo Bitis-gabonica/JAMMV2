@@ -56,6 +56,7 @@
 <style>
   body { min-height: max(884px, 100dvh); }
 </style>
+<link rel="stylesheet" href="assets/css/app.css"/>
 </head>
 <body class="min-h-screen">
 
@@ -388,5 +389,9 @@ renderVerses();
 renderPlayer();
 </script>
 
+<script type="module">
+  import { injectNav } from './assets/js/nav.js';
+  injectNav('coran');
+</script>
 </body>
 </html>

@@ -99,6 +99,7 @@
 <style>
   body { min-height: max(884px, 100dvh); }
 </style>
+<link rel="stylesheet" href="assets/css/app.css"/>
 </head>
 <body class="min-h-screen">
 
@@ -414,5 +415,9 @@ state.idx = 3;
 renderAll(true);
 </script>
 
+<script type="module">
+  import { injectNav } from './assets/js/nav.js';
+  injectNav('dua');
+</script>
 </body>
 </html>
