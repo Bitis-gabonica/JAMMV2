@@ -4,127 +4,147 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Qibla</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&family=Epilogue:wght@100;200;300;400&family=Amiri:ital@0;1&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&amp;family=Epilogue:wght@100;200;300;400;500&amp;family=Amiri:ital@0;1&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script src="assets/js/tailwind-config.js"></script>
-<link rel="stylesheet" href="assets/css/app.css"/>
-<style>
-  canvas#qiblaCanvas {
-    display: block;
-    width: 320px;
-    height: 320px;
-  }
-  @media (max-width: 360px) {
-    canvas#qiblaCanvas { width: 260px; height: 260px; }
-  }
-  input[type="range"] {
-    -webkit-appearance: none;
-    appearance: none;
-    width: 100%;
-    height: 4px;
-    border-radius: 2px;
-    background: rgba(74,55,40,0.18);
-    outline: none;
-  }
-  input[type="range"]::-webkit-slider-thumb {
-    -webkit-appearance: none;
-    appearance: none;
-    width: 20px;
-    height: 20px;
-    border-radius: 50%;
-    background: #E69B5F;
-    cursor: pointer;
-    box-shadow: 0 2px 8px rgba(230,155,95,0.35);
-  }
-  input[type="range"]::-moz-range-thumb {
-    width: 20px;
-    height: 20px;
-    border-radius: 50%;
-    background: #E69B5F;
-    cursor: pointer;
-    border: none;
-    box-shadow: 0 2px 8px rgba(230,155,95,0.35);
-  }
-</style>
-</head>
-<body class="min-h-screen">
-
-<!-- Fixed gradient background -->
-<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
-
-<!-- Mosque silhouette overlay -->
-<div class="fixed top-0 left-0 right-0 h-80 overflow-hidden pointer-events-none z-0 mosque-silhouette">
-  <svg class="w-full h-full fill-deep-brown translate-y-4" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0,400 L0,300 L50,300 C70,300 80,260 100,260 C120,260 130,300 150,300 L200,300 L200,220 C220,220 230,160 250,160 C270,160 280,220 300,220 L300,300 L350,300 C370,300 380,240 400,240 C420,240 430,300 450,300 L500,300 L500,100 C525,100 535,20 550,20 C565,20 575,100 600,100 L600,300 L650,300 C670,300 680,250 700,250 C720,250 730,300 750,300 L800,300 L800,200 C820,200 830,140 850,140 C870,140 880,200 900,200 L900,300 L1000,300 L1000,400 Z"></path>
-  </svg>
-</div>
-
-<div class="relative z-10">
-
-  <!-- Header -->
-  <header class="px-6 pt-14 pb-4 text-center">
-    <p class="text-[9px] uppercase tracking-[0.4em] font-light text-deep-brown/45 mb-1">Direction de La Mecque</p>
-    <h1 class="text-[22px] font-extralight tracking-tight text-deep-brown/90" style="font-family: 'Epilogue', sans-serif; font-weight: 200;">Qibla</h1>
-    <p class="text-[48px] font-extralight text-accent-orange/90 leading-none mt-1" style="font-family: 'Epilogue', sans-serif; font-weight: 100;"><span id="headingDeg">67</span>°</p>
-  </header>
-
-  <main class="px-5 pb-40 space-y-6">
-
-    <!-- Compass canvas -->
-    <section class="flex flex-col items-center gap-3 py-2">
-      <div class="flex items-center justify-center">
-        <canvas id="qiblaCanvas" width="320" height="320" style="border-radius: 50%;"></canvas>
-      </div>
-      <p class="text-[12px] font-light tracking-[0.12em] text-deep-brown/55 text-center" style="font-family: 'Amiri', serif;">
-        Oriente-toi vers La Mecque
-      </p>
-    </section>
-
-    <!-- Demo slider -->
-    <section class="glass-panel rounded-[1.75rem] px-5 py-5 border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.15)]">
-      <p class="text-[8.5px] font-semibold uppercase tracking-[0.35em] text-accent-orange mb-3">Simulation</p>
-      <div class="flex items-center gap-3">
-        <span class="text-[10px] font-light text-deep-brown/50 w-6 shrink-0">0°</span>
-        <input
-          type="range"
-          id="headingSlider"
-          min="0"
-          max="360"
-          value="67"
-          class="flex-1"
-          aria-label="Simulation de cap"
-        />
-        <span class="text-[10px] font-light text-deep-brown/50 w-8 shrink-0 text-right">360°</span>
-      </div>
-      <p class="text-[10px] font-light text-deep-brown/45 text-center mt-2">
-        Cap&nbsp;: <span id="headingValue">67</span>°
-      </p>
-    </section>
-
-  </main>
-</div>
-
-<script type="module">
-  import { mountQibla } from './assets/js/three/qibla-compass.js';
-  import { injectNav } from './assets/js/nav.js';
-
-  const q = mountQibla(document.getElementById('qiblaCanvas'));
-
-  // Set initial heading to 67° (Mecca direction from France)
-  q.setHeading(67);
-
-  const slider = document.getElementById('headingSlider');
-  const headingValue = document.getElementById('headingValue');
-
-  slider.addEventListener('input', () => {
-    const val = parseInt(slider.value, 10);
-    headingValue.textContent = val;
-    document.getElementById('headingDeg').textContent = val;
-    q.setHeading(val);
-  });
-
-  injectNav('plus');
+<script>
+  tailwind.config = {
+    theme: { extend: {
+      colors: { 'soft-beige':'#F9F4F0','warm-orange':'#F3D5B5','deep-brown':'#4A3728','accent-orange':'#E69B5F','accent-ink':'#A85F27' },
+      fontFamily: { sans:['Plus Jakarta Sans','sans-serif'], thin:['Epilogue','sans-serif'], serif:['Amiri','serif'] },
+    } },
+  };
 </script>
+<style type="text/tailwindcss">
+  @layer base { body { @apply bg-soft-beige text-deep-brown font-sans antialiased; } }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; }
+  .kaaba-halo { opacity: 0; transition: opacity 500ms ease; }
+  .aligned .kaaba-halo { opacity: 1; }
+  .aligned #kaaba { color: #A85F27; }
+  .aligned #finialHost { color: #A85F27; }
+  input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 4px; border-radius: 2px; background: rgba(74,55,40,0.18); outline: none; }
+  input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 20px; height: 20px; border-radius: 50%; background: #E69B5F; cursor: pointer; box-shadow: 0 2px 8px rgba(230,155,95,0.4); }
+  input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: #E69B5F; border: none; box-shadow: 0 2px 8px rgba(230,155,95,0.4); }
+  @keyframes fade-up { from { opacity:0; transform: translateY(10px);} to {opacity:1; transform: translateY(0);} }
+  .fade-up { animation: fade-up 600ms cubic-bezier(0.22,1,0.36,1) both; }
+  @media (prefers-reduced-motion: reduce) { .fade-up { animation: none; } }
+</style>
+<style> body { min-height: max(884px, 100dvh); } </style>
+<link rel="stylesheet" href="assets/css/app.css"/>
+</head>
+<body class="min-h-screen overflow-x-hidden">
 
+<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+<div class="fixed inset-0 pointer-events-none z-[-1] overflow-hidden" aria-hidden="true">
+<div class="absolute left-1/2 -translate-x-1/2 top-[56%] w-[115%] aspect-square text-deep-brown opacity-[0.055] flex items-center justify-center" id="bgHost"></div>
+</div>
+
+<div class="relative z-10 pb-20">
+
+<header class="px-5 pt-11">
+<button aria-label="Retour" onclick="history.length>1?history.back():location.href='jour.html'" class="w-11 h-11 -ml-2 flex items-center justify-center text-deep-brown/70 active:scale-95 transition">
+<span class="material-symbols-outlined text-[22px]">arrow_back_ios_new</span>
+</button>
+</header>
+
+<section class="px-6 pt-2 text-center fade-up">
+<p class="text-[10px] uppercase tracking-[0.32em] font-medium text-deep-brown/70 mb-2">Direction de La Mecque</p>
+<h1 class="text-[26px] tracking-tight text-deep-brown" style="font-family:'Epilogue',sans-serif;font-weight:300;">Qibla</h1>
+<p class="text-[10px] uppercase tracking-[0.28em] font-light text-deep-brown/80 mt-2.5">Dakar · Sénégal</p>
+</section>
+
+<section class="mt-9 flex flex-col items-center fade-up" style="animation-delay:120ms">
+<div id="compass" class="relative w-[300px] h-[300px]">
+  <div class="absolute inset-0 text-deep-brown/38" id="rosetteHost" aria-hidden="true"></div>
+
+  <!-- Cadran tournant : N/E/S/O + aiguille Nord -->
+  <div class="absolute inset-0" id="dial" aria-hidden="true">
+    <svg viewBox="0 0 300 300" class="w-full h-full">
+      <g id="cards" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;">
+        <text class="card" x="150" y="30" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#A85F27">N</text>
+        <text class="card" x="270" y="151" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#4A3728" opacity="0.7">E</text>
+        <text class="card" x="150" y="272" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#4A3728" opacity="0.7">S</text>
+        <text class="card" x="30" y="151" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#4A3728" opacity="0.7">O</text>
+      </g>
+      <!-- aiguille Nord (fine, secondaire) -->
+      <path d="M150 86 L153 150 L147 150 Z" fill="#A85F27" opacity="0.85"/>
+      <path d="M150 214 L153 150 L147 150 Z" fill="#8E857A" opacity="0.5"/>
+    </svg>
+  </div>
+
+  <!-- Aiguille Qibla (en évidence) + Kaaba -->
+  <div class="absolute inset-0 z-10" id="qibla">
+    <svg viewBox="0 0 300 300" class="w-full h-full">
+      <path d="M150 56 L160 116 L150 150 L140 116 Z" fill="#E69B5F" stroke="#FBF1E6" stroke-width="1.2" stroke-linejoin="round"/>
+      <circle cx="150" cy="150" r="6.5" fill="#E69B5F" stroke="#FBF1E6" stroke-width="1.5"/>
+      <circle cx="150" cy="150" r="1.9" fill="#FBF1E6"/>
+    </svg>
+    <div class="kaaba-halo absolute left-1/2 top-[30px] w-14 h-14 rounded-full" style="transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(230,155,95,0.4),transparent 70%)"></div>
+    <div id="kaaba" class="absolute left-1/2 top-[33px] w-9 h-9 text-accent-orange" style="transform:translate(-50%,-50%)"></div>
+  </div>
+
+  <!-- repère fixe (haut) : la direction que tu regardes -->
+  <div class="absolute left-1/2 -translate-x-1/2 top-[-16px] w-[22px] h-12 text-deep-brown/45 z-20" id="finialHost" aria-hidden="true"></div>
+</div>
+<p id="caption" aria-live="polite" aria-atomic="true" class="font-serif italic text-[13.5px] text-deep-brown/80 text-center mt-8 transition-colors">Oriente-toi vers La Mecque</p>
+</section>
+
+<section class="px-6 mt-8 max-w-[400px] mx-auto fade-up" style="animation-delay:220ms">
+<div class="glass-panel rounded-[1.75rem] px-5 py-5">
+<div class="flex items-center justify-between mb-3.5">
+<p class="text-[8.5px] font-semibold uppercase tracking-[0.32em] text-accent-ink">Simulation</p>
+<p class="text-[10px] font-light text-deep-brown/80">Cap&nbsp;: <span id="capValue" class="font-medium text-deep-brown/90 tabular-nums">110</span>°</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-[10px] font-light text-deep-brown/70 w-6 shrink-0">0°</span>
+<input type="range" id="headingSlider" min="0" max="360" value="110" class="flex-1" aria-label="Simulation du cap (orientation du téléphone)" aria-describedby="capHelp"/>
+<span class="text-[10px] font-light text-deep-brown/70 w-8 shrink-0 text-right">360°</span>
+</div>
+<p id="capHelp" class="text-[10px] font-light text-deep-brown/70 text-center mt-3 leading-relaxed">Fais tourner pour simuler l'orientation du téléphone — aligne la Kaaba avec le repère du haut.</p>
+</div>
+</section>
+
+</div>
+
+<script src="assets/js/qibla-illustrations.js"></script>
+<script>
+const Q = window.QIBLA || {};
+function host(id, svg){ const el=document.getElementById(id); if(el && svg){ el.innerHTML = svg; } }
+host('rosetteHost', Q.rosette);
+host('kaaba', Q.kaaba);
+host('finialHost', Q.finial);
+if(Q.bg) host('bgHost', Q.bg);
+
+const BEARING = 67;
+let heading = 110;
+const dial = document.getElementById('dial');
+const qiblaG = document.getElementById('qibla');
+const cards = [...document.querySelectorAll('.card')];
+const kaaba = document.getElementById('kaaba');
+const kaabaHalo = document.querySelector('.kaaba-halo');
+const compass = document.getElementById('compass');
+const capValue = document.getElementById('capValue');
+const caption = document.getElementById('caption');
+const slider = document.getElementById('headingSlider');
+
+function update(){
+  const dRot = -heading;
+  const qRot = BEARING - heading;
+  dial.style.transform = `rotate(${dRot}deg)`;
+  qiblaG.style.transform = `rotate(${qRot}deg)`;
+  cards.forEach(t => { const x = t.getAttribute('x'), y = t.getAttribute('y'); t.setAttribute('transform', `rotate(${heading} ${x} ${y})`); });
+  kaaba.style.transform = `translate(-50%,-50%) rotate(${-qRot}deg)`;
+  kaabaHalo.style.transform = `translate(-50%,-50%) rotate(${-qRot}deg)`;
+  capValue.textContent = heading;
+  slider.setAttribute('aria-valuetext', heading + ' degrés');
+  let diff = ((BEARING - heading) % 360 + 540) % 360 - 180;
+  const aligned = Math.abs(diff) <= 4;
+  compass.classList.toggle('aligned', aligned);
+  caption.textContent = aligned ? 'Tu fais face à La Mecque' : 'Oriente-toi vers La Mecque';
+  caption.classList.toggle('text-accent-ink', aligned);
+  caption.classList.toggle('text-deep-brown/80', !aligned);
+}
+slider.addEventListener('input', () => { heading = parseInt(slider.value, 10); update(); });
+update();
+</script>
 </body>
 </html>

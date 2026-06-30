@@ -32,7 +32,7 @@
   }
   .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; }
   .bg-main-gradient { background: linear-gradient(180deg, #F3D5B5 0%, #F9F4F0 45%); }
-  .glass-panel { background: rgba(255,255,255,0.35); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+  .glass-panel { background: rgba(255,255,255,0.42); -webkit-backdrop-filter: blur(22px) saturate(145%); backdrop-filter: blur(22px) saturate(145%); border: 1px solid rgba(255,255,255,0.55); box-shadow: 0 10px 34px -14px rgba(74,55,40,0.20), inset 0 1px 1px rgba(255,255,255,0.65); }
   .pattern-fade {
     mask-image: linear-gradient(to bottom, black 10%, transparent 95%);
     -webkit-mask-image: linear-gradient(to bottom, black 10%, transparent 95%);
@@ -66,23 +66,80 @@
 </head>
 <body class="min-h-screen">
 
-<div class="fixed top-0 left-0 right-0 h-80 overflow-hidden pointer-events-none z-0 mosque-silhouette">
+<div class="fixed top-0 left-0 right-0 h-80 overflow-hidden pointer-events-none z-0 mosque-silhouette" style="opacity:.3">
 <svg class="w-full h-full fill-deep-brown translate-y-4" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
-<path d="M0,400 L0,300 L50,300 C70,300 80,260 100,260 C120,260 130,300 150,300 L200,300 L200,220 C220,220 230,160 250,160 C270,160 280,220 300,220 L300,300 L350,300 C370,300 380,240 400,240 C420,240 430,300 450,300 L500,300 L500,100 C525,100 535,20 550,20 C565,20 575,100 600,100 L600,300 L650,300 C670,300 680,250 700,250 C720,250 730,300 750,300 L800,300 L800,200 C820,200 830,140 850,140 C870,140 880,200 900,200 L900,300 L1000,300 L1000,400 Z"></path>
+<g opacity="0.4">
+<path d="M210,330 C210,300 226,272 250,256 C274,272 290,300 290,330 Z"></path>
+<path d="M495,330 C495,295 513,262 540,244 C567,262 585,295 585,330 Z"></path>
+<path d="M735,330 C735,302 749,276 770,260 C791,276 805,302 805,330 Z"></path>
+<rect x="144" y="210" width="12" height="120"></rect>
+<path d="M145,210 C145,203 147,198 150,196 C153,198 155,203 155,210 Z"></path>
+<rect x="614" y="200" width="12" height="130"></rect>
+<path d="M615,200 C615,193 617,188 620,186 C623,188 625,193 625,200 Z"></path>
+<rect x="874" y="215" width="11" height="115"></rect>
+<path d="M875,215 C875,208 877,203 880,201 C883,203 885,208 885,215 Z"></path>
+</g>
+<g>
+<path d="M0,400 L0,342 Q25,320 50,318 Q75,320 100,342 Q125,320 150,318 Q175,320 200,342 Q225,320 250,318 Q275,320 300,342 Q325,320 350,318 Q375,320 400,342 Q425,320 450,318 Q475,320 500,342 Q525,320 550,318 Q575,320 600,342 Q625,320 650,318 Q675,320 700,342 Q725,320 750,318 Q775,320 800,342 Q825,320 850,318 Q875,320 900,342 Q925,320 950,318 Q975,320 1000,342 L1000,400 Z"></path>
+<rect x="296" y="330" width="108" height="12"></rect>
+<path d="M280,336 C280,280 300,235 350,210 C400,235 420,280 420,336 Z"></path>
+<path d="M350,189 A7,7 0 1,0 350,203 A5.46,5.46 0 1,1 350,189 Z"></path>
+<rect x="596" y="330" width="108" height="12"></rect>
+<path d="M580,336 C580,280 600,235 650,210 C700,235 720,280 720,336 Z"></path>
+<path d="M650,189 A7,7 0 1,0 650,203 A5.46,5.46 0 1,1 650,189 Z"></path>
+<rect x="482" y="120" width="36" height="222"></rect>
+<rect x="474" y="176" width="52" height="10"></rect>
+<rect x="476" y="130" width="48" height="9"></rect>
+<path d="M484,120 C484,104 490,92 500,86 C510,92 516,104 516,120 Z"></path>
+<rect x="499" y="66" width="2" height="20"></rect>
+<path d="M500,51 A7,7 0 1,0 500,65 A5.46,5.46 0 1,1 500,51 Z"></path>
+<rect x="190" y="170" width="20" height="172"></rect>
+<rect x="184" y="196" width="32" height="8"></rect>
+<path d="M191,170 C191,159 195,150 200,146 C205,150 209,159 209,170 Z"></path>
+<rect x="199" y="130" width="2" height="16"></rect>
+<path d="M200,118 A5,5 0 1,0 200,128 A3.9,3.9 0 1,1 200,118 Z"></path>
+<rect x="790" y="170" width="20" height="172"></rect>
+<rect x="784" y="196" width="32" height="8"></rect>
+<path d="M791,170 C791,159 795,150 800,146 C805,150 809,159 809,170 Z"></path>
+<rect x="799" y="130" width="2" height="16"></rect>
+<path d="M800,118 A5,5 0 1,0 800,128 A3.9,3.9 0 1,1 800,118 Z"></path>
+<rect x="86" y="332" width="48" height="10"></rect>
+<path d="M70,338 C70,300 86,268 110,250 C134,268 150,300 150,338 Z"></path>
+<circle cx="110" cy="242" r="4"></circle>
+<rect x="866" y="332" width="48" height="10"></rect>
+<path d="M850,338 C850,300 866,268 890,250 C914,268 930,300 930,338 Z"></path>
+<circle cx="890" cy="242" r="4"></circle>
+<rect x="32" y="215" width="16" height="127"></rect>
+<rect x="27" y="236" width="26" height="7"></rect>
+<path d="M33,215 C33,206 36,199 40,196 C44,199 47,206 47,215 Z"></path>
+<rect x="39" y="184" width="2" height="12"></rect>
+<circle cx="40" cy="181" r="3"></circle>
+<rect x="952" y="215" width="16" height="127"></rect>
+<rect x="947" y="236" width="26" height="7"></rect>
+<path d="M953,215 C953,206 956,199 960,196 C964,199 967,206 967,215 Z"></path>
+<rect x="959" y="184" width="2" height="12"></rect>
+<circle cx="960" cy="181" r="3"></circle>
+</g>
 </svg>
 </div>
-<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+<div class="fixed inset-0 pointer-events-none z-[-1] overflow-hidden">
+<div class="absolute inset-0 bg-main-gradient"></div>
+<div class="absolute -left-16 top-[40%] w-72 h-72 rounded-full" style="background:radial-gradient(circle,rgba(230,155,95,0.20) 0%,transparent 66%)"></div>
+<div class="absolute -right-24 top-[58%] w-96 h-96 rounded-full" style="background:radial-gradient(circle,rgba(210,138,102,0.17) 0%,transparent 66%)"></div>
+<div class="absolute left-1/4 bottom-[-6%] w-80 h-80 rounded-full" style="background:radial-gradient(circle,rgba(243,213,181,0.55) 0%,transparent 70%)"></div>
+<div class="absolute -left-10 top-[12%] w-64 h-64 rounded-full" style="background:radial-gradient(circle,rgba(233,155,95,0.12) 0%,transparent 64%)"></div>
+</div>
 
 <div class="relative z-10">
 
 <header class="px-6 pt-14 pb-6 text-center">
-<p class="text-[9px] uppercase tracking-[0.4em] font-light text-deep-brown/45 mb-1">Lecture du Saint Coran</p>
-<h1 class="text-[22px] font-extralight tracking-tight text-deep-brown/90" style="font-family: 'Epilogue', sans-serif; font-weight: 200;">Al-Qur'an</h1>
+<p class="text-[10px] uppercase tracking-[0.32em] font-medium text-deep-brown/70 mb-2">Lecture du Saint Coran</p>
+<h1 class="text-[24px] tracking-tight text-deep-brown" style="font-family: 'Epilogue', sans-serif; font-weight: 300;">Al-Qur'an</h1>
 </header>
 
 <main class="px-5 pb-36 space-y-5">
 
-<section class="glass-panel rounded-[1.75rem] px-5 py-4 border border-white/30 shadow-[0_8px_28px_-14px_rgba(230,155,95,0.15)]">
+<section class="glass-panel rounded-[1.75rem] px-5 py-4">
 <div class="flex items-center gap-4">
 <div class="flex-1 min-w-0">
 <p class="text-[8.5px] font-semibold uppercase tracking-[0.35em] text-accent-orange mb-1">Reprendre</p>
@@ -100,7 +157,7 @@
 
 <section class="px-2 flex items-center gap-4">
 <div class="flex items-center gap-1.5 shrink-0">
-<svg class="w-[11px] h-[14px]" viewBox="0 0 14 16"><path d="M 7 1.5 C 5 4 4 5.8 4 9 C 4 11.8 5.3 14 7 14 C 8.7 14 10 11.8 10 9 C 10 7.5 9.3 6.3 8.5 5.5 C 9 4.5 8.3 3 7 1.5 Z" fill="#E69B5F"></path></svg>
+<svg class="w-[13px] h-[15px]" viewBox="0 0 16 20"><path d="M8 1 C 9 5 11.5 6 11.5 9.5 C 11.5 12.5 10 15 8 15 C 6 15 4.5 12.5 4.5 9.5 C 4.5 7.5 6 7 6.5 5 C 7 6.2 7.5 6.8 8 7.2 C 8 5 7.5 3 8 1 Z" fill="#E69B5F"></path></svg>
 <span class="text-[11px] font-light text-deep-brown/70"><span class="font-semibold text-accent-orange tabular-nums">12</span> jours</span>
 </div>
 <div class="flex-1 flex items-center gap-2.5 min-w-0">
@@ -112,15 +169,22 @@
 </section>
 
 <section>
-<div class="relative flex items-center border-b border-deep-brown/10">
-<button data-tab="surahs" class="tab-btn flex-1 py-3.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-deep-brown relative">Sourates</button>
-<button data-tab="juz" class="tab-btn flex-1 py-3.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-deep-brown/40 relative">Juz</button>
-<button data-tab="favorites" class="tab-btn flex-1 py-3.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-deep-brown/40 relative">Favoris</button>
-<div id="tabUnderline" class="absolute bottom-0 h-[2px] bg-accent-orange tab-underline rounded-full" style="width: 33.333%; left: 0;"></div>
-</div>
+<label class="glass-panel rounded-full flex items-center gap-2.5 pl-5 pr-3 py-2.5 cursor-text">
+<span class="material-symbols-outlined text-deep-brown/45 text-[20px] shrink-0">search</span>
+<input id="searchInput" type="search" autocomplete="off" placeholder="Rechercher une sourate…" aria-label="Rechercher une sourate" aria-controls="listContainer" class="flex-1 bg-transparent text-[13.5px] font-light text-deep-brown placeholder:text-deep-brown/45 border-0 outline-none focus:outline-none focus:ring-0 px-0 py-0 leading-tight"/>
+<button id="searchClear" type="button" aria-label="Effacer la recherche" class="hidden shrink-0 w-6 h-6 rounded-full flex items-center justify-center text-deep-brown/45 active:scale-90 transition">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</label>
 </section>
 
-<section id="listContainer" class="space-y-0">
+<section class="glass-panel rounded-[1.75rem] overflow-hidden">
+<div class="relative flex items-center border-b border-deep-brown/10">
+<button data-tab="surahs" class="tab-btn flex-1 py-3.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-deep-brown relative">Sourates</button>
+<button data-tab="favorites" class="tab-btn flex-1 py-3.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-deep-brown/40 relative">Favoris</button>
+<div id="tabUnderline" class="absolute bottom-0 h-[2px] bg-accent-orange tab-underline rounded-full" style="width: 50%; left: 0;"></div>
+</div>
+<div id="listContainer" class="space-y-0 px-1.5 py-1.5"></div>
 </section>
 
 </main>
@@ -287,6 +351,7 @@ const juz = [
 ];
 
 let currentTab = 'surahs';
+let searchQuery = '';
 
 const listContainer = document.getElementById('listContainer');
 
@@ -301,23 +366,23 @@ function renderSurahItem(s) {
   <button onclick="openReader(${n})" class="surah-item w-full text-left px-3 py-4 rounded-2xl flex items-center gap-4">
     <div class="relative w-11 h-11 shrink-0 flex items-center justify-center">
       <svg class="absolute inset-0 w-full h-full" viewBox="0 0 44 44" fill="none">
-        <g stroke="${complete ? '#E69B5F' : 'rgba(74,55,40,0.15)'}" stroke-width="0.8" fill="none">
-          <rect x="7" y="7" width="30" height="30"/>
-          <rect x="7" y="7" width="30" height="30" transform="rotate(45 22 22)"/>
+        <g stroke="${complete ? '#E69B5F' : inProgress ? 'rgba(230,155,95,0.55)' : 'rgba(74,55,40,0.14)'}" stroke-width="0.9" fill="none">
+          <rect x="8" y="8" width="28" height="28" rx="2"/>
+          <rect x="8" y="8" width="28" height="28" rx="2" transform="rotate(45 22 22)"/>
         </g>
       </svg>
-      <span class="text-[11px] font-light ${complete ? 'text-accent-orange' : 'text-deep-brown/70'} tabular-nums">${String(n).padStart(2, '0')}</span>
+      <span class="text-[11px] font-light ${complete ? 'text-accent-orange' : 'text-deep-brown/60'} tabular-nums">${String(n).padStart(2, '0')}</span>
     </div>
     <div class="flex-1 min-w-0">
       <div class="flex items-baseline justify-between gap-3 mb-0.5">
         <p class="text-[14px] font-normal text-deep-brown/90 truncate">${name}</p>
         <p class="font-serif text-[16px] text-deep-brown/80 shrink-0" dir="rtl">${arabic}</p>
       </div>
-      <p class="text-[10.5px] font-extralight text-deep-brown/50 truncate">${translation}</p>
+      <p class="text-[10.5px] font-light text-deep-brown/65 truncate">${translation}</p>
       <div class="flex items-center gap-2 mt-1.5">
-        <span class="text-[9px] font-light uppercase tracking-[0.2em] text-deep-brown/40 tabular-nums">${verses} versets</span>
-        <span class="w-[3px] h-[3px] rounded-full bg-deep-brown/20"></span>
-        <span class="text-[9px] font-light uppercase tracking-[0.2em] text-deep-brown/40">${type === 'M' ? 'Mecquoise' : 'Médinoise'}</span>
+        <span class="text-[9px] font-normal uppercase tracking-[0.2em] text-deep-brown/55 tabular-nums">${verses} versets</span>
+        <span class="w-[3px] h-[3px] rounded-full bg-deep-brown/30"></span>
+        <span class="text-[9px] font-normal uppercase tracking-[0.2em] text-deep-brown/55">${type === 'M' ? 'Mecquoise' : 'Médinoise'}</span>
       </div>
       ${inProgress ? `
       <div class="relative h-[2px] bg-deep-brown/[0.08] rounded-full overflow-hidden mt-2.5">
@@ -369,23 +434,34 @@ function normalize(s) {
   return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['`]/g, '');
 }
 
+function matchSurah(s, q) {
+  const t = q.trim();
+  if (!t) return true;
+  if (/^\d+$/.test(t)) return String(s[0]) === t || String(s[0]).padStart(2, '0') === t;
+  const nq = normalize(t);
+  return normalize(s[1]).includes(nq) || normalize(s[3]).includes(nq) || s[2].includes(t);
+}
+
 function renderList() {
   listContainer.classList.remove('slide-in');
   void listContainer.offsetWidth;
   listContainer.classList.add('slide-in');
 
-  if (currentTab === 'surahs') {
-    listContainer.innerHTML = surahs.map(renderSurahItem).join('');
-  } else if (currentTab === 'juz') {
-    listContainer.innerHTML = juz.map(renderJuzItem).join('');
-  } else if (currentTab === 'favorites') {
-    if (!favorites.length) {
-      listContainer.innerHTML = renderEmpty('bookmark_border', 'Aucun favori', 'Marquez une sourate ou un verset pour le retrouver ici.');
-    } else {
-      const items = surahs.filter(s => favorites.includes(s[0]));
-      listContainer.innerHTML = items.map(renderSurahItem).join('');
-    }
+  if (currentTab === 'favorites' && !favorites.length) {
+    listContainer.innerHTML = renderEmpty('bookmark_border', 'Aucun favori', 'Marquez une sourate ou un verset pour le retrouver ici.');
+    return;
   }
+
+  let source = currentTab === 'surahs' ? surahs : surahs.filter(s => favorites.includes(s[0]));
+  const q = searchQuery.trim();
+  if (q) source = source.filter(s => matchSurah(s, q));
+
+  if (!source.length) {
+    listContainer.innerHTML = renderEmpty('search_off', 'Aucun r\u00e9sultat', `Rien ne correspond \u00e0 \u00ab ${q} \u00bb.`);
+    return;
+  }
+
+  listContainer.innerHTML = source.map(renderSurahItem).join('');
 }
 
 document.querySelectorAll('.tab-btn').forEach((btn, idx) => {
@@ -396,9 +472,24 @@ document.querySelectorAll('.tab-btn').forEach((btn, idx) => {
       b.classList.toggle('text-deep-brown/40', b !== btn);
     });
     const u = document.getElementById('tabUnderline');
-    u.style.left = `${idx * 33.333}%`;
+    u.style.left = `${idx * 50}%`;
     renderList();
   });
+});
+
+const searchInput = document.getElementById('searchInput');
+const searchClear = document.getElementById('searchClear');
+searchInput.addEventListener('input', () => {
+  searchQuery = searchInput.value;
+  searchClear.classList.toggle('hidden', !searchQuery.trim());
+  renderList();
+});
+searchClear.addEventListener('click', () => {
+  searchQuery = '';
+  searchInput.value = '';
+  searchClear.classList.add('hidden');
+  renderList();
+  searchInput.focus();
 });
 
 function openReader(surahNum) {
@@ -408,9 +499,7 @@ function openReader(surahNum) {
 renderList();
 </script>
 
-<script type="module">
-  import { injectNav } from './assets/js/nav.js';
-  injectNav('coran');
-</script>
+<script src="assets/js/nav.js"></script>
+<script>injectNav('coran');</script>
 </body>
 </html>

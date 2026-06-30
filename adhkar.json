@@ -1,0 +1,158 @@
+{
+  "_doc": {
+    "description": "Plan d'adhkar quotidien, volontairement simple : le même chaque jour. 'matin' et 'soir' partagent les invocations de protection (mêmes textes matin et soir). Compatible avec le compteur tasbih existant.",
+    "champs": "type, arabe, translit, francais, repetitions (target), source.",
+    "avertissement": "Textes arabes et nombres de répétitions à VÉRIFIER avec une référence fiable (ex. Hisn al-Muslim) avant publication. Les sourates et Ayat al-Kursi sont extraites exactement de la base Coran fournie.",
+    "compteur": "Brancher sur le tasbih : repetitions = cible du compteur, passe au dhikr suivant une fois atteinte."
+  },
+  "matin": [
+    {
+      "type": "Ayah - Ayat al-Kursi",
+      "arabe": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ",
+      "translit": "Allahu la ilaha illa huwa, al-Hayyu al-Qayyum...",
+      "francais": "Allah! Point de divinité à part Lui, le Vivant, Celui qui subsiste par lui-même «Al-Qayyûm». Ni somnolence ni sommeil ne Le saisissent. A Lui appartient tout ce qui est dans les cieux et sur la terre. Qui peut intercéder auprès de Lui sans Sa permission? Il connaît leur passé et leur futur. Et, de Sa science, ils n'embrassent que ce qu'Il veut. Son Trône «Kursiy», déborde les cieux et la terre, dont la garde ne Lui coûte aucune peine. Et Il est le Très Haut, le Très Grand",
+      "repetitions": 1,
+      "source": "Coran 2:255",
+      "ref": "2:255"
+    },
+    {
+      "type": "Sourate Al-Ikhlas",
+      "arabe": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ",
+      "translit": "Qul huwa Allahu ahad...",
+      "francais": "Dis: «Il est Allah, Unique Allah, Le Seul à être imploré pour ce que nous désirons Il n'a jamais engendré, n'a pas été engendré non plus Et nul n'est égal à Lui»",
+      "repetitions": 3,
+      "source": "Coran 112"
+    },
+    {
+      "type": "Sourate Al-Falaq",
+      "arabe": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "translit": "Qul a'udhu bi Rabbil-falaq...",
+      "francais": "Dis: «Je cherche protection auprès du Seigneur de l'aube naissante contre le mal des êtres qu'Il a créés contre le mal de l'obscurité quand elle s'approfondit contre le mal de celles qui soufflent [les sorcières] sur les nœuds et contre le mal de l'envieux quand il envie»",
+      "repetitions": 3,
+      "source": "Coran 113"
+    },
+    {
+      "type": "Sourate An-Nas",
+      "arabe": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ مَلِكِ ٱلنَّاسِ إِلَٰهِ ٱلنَّاسِ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
+      "translit": "Qul a'udhu bi Rabbin-nas...",
+      "francais": "Dis: «Je cherche protection auprès du Seigneur des hommes Le Souverain des hommes Dieu des hommes contre le mal du mauvais conseiller, furtif qui souffle le mal dans les poitrines des hommes qu'il (le conseiller) soit un djinn, ou un être humain»",
+      "repetitions": 3,
+      "source": "Coran 114"
+    },
+    {
+      "type": "Tasbih",
+      "arabe": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+      "translit": "SubhanAllahi wa bihamdih",
+      "francais": "Gloire et louange à Allah",
+      "repetitions": 100,
+      "source": "Hadith (à vérifier)"
+    },
+    {
+      "type": "Tahlil",
+      "arabe": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "translit": "La ilaha illa Allah wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli shay'in qadir",
+      "francais": "Il n'y a de divinité qu'Allah, Seul, sans associé ; à Lui la royauté et la louange, et Il est capable de toute chose",
+      "repetitions": 10,
+      "source": "Hadith (à vérifier)"
+    },
+    {
+      "type": "Istighfar",
+      "arabe": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+      "translit": "Astaghfirullaha wa atubu ilayh",
+      "francais": "Je demande pardon à Allah et je reviens à Lui",
+      "repetitions": 100,
+      "source": "Hadith (à vérifier)"
+    },
+    {
+      "type": "Salawat",
+      "arabe": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَىٰ نَبِيِّنَا مُحَمَّدٍ",
+      "translit": "Allahumma salli wa sallim 'ala nabiyyina Muhammad",
+      "francais": "Ô Allah, prie sur notre Prophète Mouhammad et accorde-lui le salut",
+      "repetitions": 10,
+      "source": "Sunna (à vérifier)"
+    },
+    {
+      "type": "Protection",
+      "arabe": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+      "translit": "Bismillahilladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa huwas-Sami'ul-'Alim",
+      "francais": "Au nom d'Allah, avec le nom duquel rien ne peut nuire sur terre ni au ciel, et Il est l'Audient, l'Omniscient",
+      "repetitions": 3,
+      "source": "Hadith (à vérifier)"
+    },
+    {
+      "type": "Dua - agrément",
+      "arabe": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا",
+      "translit": "Radeetu billahi Rabba, wa bil-Islami dina, wa bi Muhammadin nabiyya",
+      "francais": "Je suis satisfait d'Allah comme Seigneur, de l'islam comme religion, et de Mouhammad comme Prophète",
+      "repetitions": 3,
+      "source": "Hadith (à vérifier)"
+    },
+    {
+      "type": "Dua - bien-être",
+      "arabe": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+      "translit": "Allahumma inni as'aluka al-'afwa wal-'afiyata fid-dunya wal-akhirah",
+      "francais": "Ô Allah, je Te demande le pardon et la bonne santé dans cette vie et dans l'au-delà",
+      "repetitions": 1,
+      "source": "Hadith (à vérifier)"
+    }
+  ],
+  "soir": [
+    {
+      "type": "Ayah - Ayat al-Kursi",
+      "arabe": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ",
+      "translit": "Allahu la ilaha illa huwa, al-Hayyu al-Qayyum...",
+      "francais": "Allah! Point de divinité à part Lui, le Vivant, Celui qui subsiste par lui-même «Al-Qayyûm». Ni somnolence ni sommeil ne Le saisissent. A Lui appartient tout ce qui est dans les cieux et sur la terre. Qui peut intercéder auprès de Lui sans Sa permission? Il connaît leur passé et leur futur. Et, de Sa science, ils n'embrassent que ce qu'Il veut. Son Trône «Kursiy», déborde les cieux et la terre, dont la garde ne Lui coûte aucune peine. Et Il est le Très Haut, le Très Grand",
+      "repetitions": 1,
+      "source": "Coran 2:255",
+      "ref": "2:255"
+    },
+    {
+      "type": "Sourate Al-Ikhlas",
+      "arabe": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ",
+      "translit": "Qul huwa Allahu ahad...",
+      "francais": "Dis: «Il est Allah, Unique Allah, Le Seul à être imploré pour ce que nous désirons Il n'a jamais engendré, n'a pas été engendré non plus Et nul n'est égal à Lui»",
+      "repetitions": 3,
+      "source": "Coran 112"
+    },
+    {
+      "type": "Sourate Al-Falaq",
+      "arabe": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "translit": "Qul a'udhu bi Rabbil-falaq...",
+      "francais": "Dis: «Je cherche protection auprès du Seigneur de l'aube naissante contre le mal des êtres qu'Il a créés contre le mal de l'obscurité quand elle s'approfondit contre le mal de celles qui soufflent [les sorcières] sur les nœuds et contre le mal de l'envieux quand il envie»",
+      "repetitions": 3,
+      "source": "Coran 113"
+    },
+    {
+      "type": "Sourate An-Nas",
+      "arabe": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ مَلِكِ ٱلنَّاسِ إِلَٰهِ ٱلنَّاسِ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
+      "translit": "Qul a'udhu bi Rabbin-nas...",
+      "francais": "Dis: «Je cherche protection auprès du Seigneur des hommes Le Souverain des hommes Dieu des hommes contre le mal du mauvais conseiller, furtif qui souffle le mal dans les poitrines des hommes qu'il (le conseiller) soit un djinn, ou un être humain»",
+      "repetitions": 3,
+      "source": "Coran 114"
+    },
+    {
+      "type": "Istighfar",
+      "arabe": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+      "translit": "Astaghfirullaha wa atubu ilayh",
+      "francais": "Je demande pardon à Allah et je reviens à Lui",
+      "repetitions": 100,
+      "source": "Hadith (à vérifier)"
+    },
+    {
+      "type": "Salawat",
+      "arabe": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَىٰ نَبِيِّنَا مُحَمَّدٍ",
+      "translit": "Allahumma salli wa sallim 'ala nabiyyina Muhammad",
+      "francais": "Ô Allah, prie sur notre Prophète Mouhammad et accorde-lui le salut",
+      "repetitions": 10,
+      "source": "Sunna (à vérifier)"
+    },
+    {
+      "type": "Protection",
+      "arabe": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+      "translit": "Bismillahilladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa huwas-Sami'ul-'Alim",
+      "francais": "Au nom d'Allah, avec le nom duquel rien ne peut nuire sur terre ni au ciel, et Il est l'Audient, l'Omniscient",
+      "repetitions": 3,
+      "source": "Hadith (à vérifier)"
+    }
+  ]
+}

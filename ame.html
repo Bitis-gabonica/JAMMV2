@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Âme</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&amp;family=Epilogue:wght@100;200;300;400;500&amp;family=Amiri:ital@0;1&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = { theme: { extend: {
+    colors: { 'soft-beige':'#F9F4F0','warm-orange':'#F3D5B5','deep-brown':'#4A3728','accent-orange':'#E69B5F','accent-ink':'#A85F27' },
+    fontFamily: { sans:['Plus Jakarta Sans','sans-serif'], thin:['Epilogue','sans-serif'], serif:['Amiri','serif'] },
+  } } };
+</script>
+<style type="text/tailwindcss">
+  @layer base { body { @apply bg-soft-beige text-deep-brown font-sans antialiased; } }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; }
+  :root { --c1:#F3C57E; --c2:#E69B5F; --c3:#F0B488; --c4:#D98551; --glow:#EBA968; --bg1:#F8E5CB; }
+  .soul-bg { background: linear-gradient(180deg, var(--bg1) 0%, color-mix(in srgb, var(--bg1) 52%, #F9F4F0) 52%, #F9F4F0 100%); transition: background 1200ms ease; }
+  /* rayons */
+  .rays { background: repeating-conic-gradient(from 0deg at 50% 50%, color-mix(in srgb, var(--glow) 55%, transparent) 0deg 0.5deg, transparent 0.5deg 7deg); -webkit-mask-image: radial-gradient(circle, black 8%, transparent 60%); mask-image: radial-gradient(circle, black 8%, transparent 60%); animation: spin 110s linear infinite; opacity:0.4; will-change: transform; }
+  /* ORBE — verre irisé, couleur pilotée par l'humeur (--c1..--c4 / --glow) */
+  .so-orb { position:relative; width:min(72vw,280px); height:min(72vw,280px); border-radius:50%; animation: so-float 9s ease-in-out infinite; isolation:isolate; will-change: transform; }
+  .so-orb::after { content:""; position:absolute; inset:-24%; border-radius:50%; z-index:-1; background: radial-gradient(closest-side, var(--glow) 0%, color-mix(in srgb, var(--c3) 45%, transparent) 56%, transparent 72%); filter: blur(24px); opacity:.6; animation: so-breathe 9s ease-in-out infinite; transition: background 1000ms ease; will-change: transform, opacity; }
+  .so-glass { position:absolute; inset:0; border-radius:50%; overflow:hidden; background: radial-gradient(120% 120% at 32% 28%, #fffaf2 0%, color-mix(in srgb, var(--glow) 16%, #fbf1e2) 38%, color-mix(in srgb, var(--c2) 24%, #f0e0cb) 100%); transition: background 1000ms ease; contain: paint; }
+  .so-iris { position:absolute; inset:-10%; border-radius:50%; transition: background 1000ms ease; }
+  .so-iris.a { background: radial-gradient(38% 36% at 30% 30%, var(--c1) 0%, transparent 60%), radial-gradient(40% 38% at 74% 36%, var(--c2) 0%, transparent 60%), radial-gradient(46% 44% at 60% 76%, var(--c3) 0%, transparent 62%), radial-gradient(44% 42% at 26% 70%, var(--c4) 0%, transparent 60%); filter: blur(16px) saturate(1.35); opacity:.95; animation: so-drift 16s ease-in-out infinite; will-change: transform; }
+  .so-iris.b { background: conic-gradient(from 40deg at 50% 50%, var(--c4), var(--c1), var(--c2), var(--c3), var(--c4)); filter: blur(22px) saturate(1.4); opacity:.66; mix-blend-mode: multiply; animation: spin 40s linear infinite; will-change: transform; }
+  .so-core { position:absolute; inset:0; border-radius:50%; background: radial-gradient(30% 30% at 47% 41%, rgba(255,255,255,.95), rgba(255,255,255,.4) 40%, transparent 66%); animation: so-breathe 9s ease-in-out infinite; will-change: transform, opacity; }
+  .so-shade { position:absolute; inset:0; border-radius:50%; pointer-events:none; background: radial-gradient(120% 120% at 70% 78%, color-mix(in srgb, var(--c2) 58%, #4A3728) 0%, transparent 56%); opacity:.32; mix-blend-mode: multiply; transition: background 1000ms ease; }
+  .so-shine { position:absolute; inset:0; border-radius:50%; pointer-events:none; background: radial-gradient(22% 26% at 36% 22%, rgba(255,255,255,.9), rgba(255,255,255,0) 72%), radial-gradient(7% 6% at 30% 19%, rgba(255,255,255,1), rgba(255,255,255,0) 70%); }
+  .so-rim { position:absolute; inset:0; border-radius:50%; pointer-events:none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.55), inset 7px 9px 24px rgba(255,255,255,.6), inset -12px -16px 38px color-mix(in srgb, var(--c2) 32%, transparent), inset 0 -4px 16px color-mix(in srgb, var(--c3) 30%, transparent); }
+  @keyframes so-float { 0%,100%{ transform: translateY(0) scale(1);} 50%{ transform: translateY(-10px) scale(1.012);} }
+  @keyframes so-breathe { 0%,100%{ opacity:.82; transform: scale(1);} 50%{ opacity:1; transform: scale(1.05);} }
+  @keyframes so-drift { 0%,100%{ transform: translate(0,0) rotate(0deg) scale(1);} 33%{ transform: translate(6%,-5%) rotate(10deg) scale(1.08);} 66%{ transform: translate(-6%,5%) rotate(-8deg) scale(1.05);} }
+  @keyframes spin { to { transform: rotate(360deg);} }
+  .glass-soft { background: rgba(255,255,255,0.42); -webkit-backdrop-filter: blur(16px) saturate(140%); backdrop-filter: blur(16px) saturate(140%); }
+  .msg { animation: msg-in 420ms cubic-bezier(0.22,1,0.36,1) both; }
+  @keyframes msg-in { from{ opacity:0; transform: translateY(8px);} to{ opacity:1; transform:none;} }
+  .custom-scrollbar::-webkit-scrollbar { display:none; } .custom-scrollbar { scrollbar-width:none; }
+  .caret::after { content:'▍'; margin-left:1px; opacity:0.5; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50%{ opacity:0; } }
+  input:focus { outline:none; }
+  @media (prefers-reduced-motion: reduce) {
+    .so-orb,.so-orb *,.so-orb::after,.rays,.msg { animation: none !important; }
+  }
+</style>
+<style> body { height: 100dvh !important; min-height: 0 !important; } </style>
+<link rel="stylesheet" href="assets/css/app.css"/>
+</head>
+<body class="min-h-screen overflow-hidden">
+
+<div class="soul-bg fixed inset-0 pointer-events-none z-[-1]" id="soulBg"></div>
+<div class="rays fixed left-1/2 top-[22%] -translate-x-1/2 -translate-y-1/2 w-[560px] h-[560px] pointer-events-none z-[-1]" aria-hidden="true"></div>
+
+<div class="relative z-10 flex flex-col" style="height:100dvh">
+
+<header class="px-5 pt-12 flex items-center justify-between shrink-0">
+<button aria-label="Retour" onclick="history.length>1?history.back():location.href='jour.html'" class="w-10 h-10 -ml-1 flex items-center justify-center text-deep-brown/65 active:scale-95 transition">
+<span class="material-symbols-outlined text-[22px]">arrow_back_ios_new</span>
+</button>
+<p class="text-[10px] uppercase tracking-[0.4em] font-medium text-deep-brown/65">Ton âme</p>
+<button id="histBtn" aria-label="Historique" class="w-10 h-10 -mr-1 flex items-center justify-center text-deep-brown/65 active:scale-95 transition">
+<span class="material-symbols-outlined text-[23px]">history</span>
+</button>
+</header>
+
+<section class="shrink-0 flex flex-col items-center pt-4 pb-1">
+<div class="flex items-center justify-center" aria-hidden="true">
+<div class="so-orb">
+<div class="so-glass">
+<div class="so-iris b"></div>
+<div class="so-iris a"></div>
+<div class="so-core"></div>
+<div class="so-shade"></div>
+</div>
+<div class="so-shine"></div>
+<div class="so-rim"></div>
+</div>
+</div>
+<h1 aria-label="Bonjour Abdoulaye" class="text-[27px] font-light tracking-tight text-deep-brown/90 mt-6 min-h-[34px]" style="font-family:'Epilogue',sans-serif;font-weight:300;"><span id="greet" class="caret" aria-hidden="true"></span></h1>
+<p id="sub" class="text-[12.5px] font-light text-deep-brown/70 mt-1.5 opacity-0 transition-opacity duration-700">Je suis là. Dis-moi ce que tu portes.</p>
+</section>
+
+<div id="messages" role="log" aria-live="polite" aria-label="Conversation avec ton âme" class="flex-1 overflow-y-auto custom-scrollbar px-5 pt-4 pb-2 space-y-2.5 flex flex-col"></div>
+
+<div class="shrink-0 px-4 pb-7 pt-2">
+<div class="glass-soft rounded-full border border-white/50 flex items-center gap-2 pl-5 pr-2 py-2">
+<input id="chatInput" type="text" autocomplete="off" aria-label="Écris à ton âme" placeholder="Écris à ton âme…" class="flex-1 bg-transparent text-[14px] text-deep-brown placeholder:text-deep-brown/45 py-1.5"/>
+<button id="sendBtn" aria-label="Envoyer" class="shrink-0 w-9 h-9 rounded-full bg-accent-orange text-white flex items-center justify-center active:scale-95 transition">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings:'FILL' 1;">arrow_upward</span>
+</button>
+</div>
+</div>
+
+</div>
+
+<script>
+// — État de l'âme : couleur pilotée par un score interne (0 = voilé/gris, 100 = lumineux) —
+const MOODS = {
+  voile:   { c1:'#CDC4B9', c2:'#B7AEA2', c3:'#D4CCC1', c4:'#C0B6AA', glow:'#C3BAAE', bg1:'#ECE8E1' },
+  apaise:  { c1:'#EAD0AC', c2:'#E0B189', c3:'#ECD8BE', c4:'#D8BE9A', glow:'#E6C39C', bg1:'#F6EBDB' },
+  lumineux:{ c1:'#F3C57E', c2:'#E69B5F', c3:'#F0B488', c4:'#D98551', glow:'#EBA968', bg1:'#F8E5CB' },
+};
+function moodFromScore(s){ return s < 35 ? 'voile' : s < 70 ? 'apaise' : 'lumineux'; }
+// Score de l'âme : viendra du score interne réel. ?score=N permet de prévisualiser un état.
+let soulScore = parseInt(new URLSearchParams(location.search).get('score'), 10);
+if (isNaN(soulScore)) soulScore = 80;
+function applyMood(name){
+  const m = MOODS[name]; const r = document.documentElement.style;
+  r.setProperty('--c1', m.c1); r.setProperty('--c2', m.c2); r.setProperty('--c3', m.c3);
+  r.setProperty('--c4', m.c4); r.setProperty('--glow', m.glow); r.setProperty('--bg1', m.bg1);
+}
+applyMood(moodFromScore(soulScore));
+// La couleur de l'âme respire avec ce qui est confié (esquisse de sentiment — le vrai score viendra du backend).
+const NEG = /(perdu|perdue|triste|mal\b|angoiss|peur|seul|fatigu|col[èe]re|vide|d[ée]prim|stress|anxieu|pleur|[ée]puis|honte|culpab|d[ée]sesp|souffr|inquiet|down|nul\b)/i;
+const POS = /(bien|mieux|heureux|joie|merci|gratitude|paix|serein|calme|content|espoir|aime|lumi[èe]r|fort|reconnaiss|apais|gr[âa]ce|hamdou)/i;
+function nudgeScore(t){
+  if (NEG.test(t)) soulScore = Math.max(8, soulScore - 30);
+  else if (POS.test(t)) soulScore = Math.min(100, soulScore + 18);
+  applyMood(moodFromScore(soulScore));
+}
+
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const greet = document.getElementById('greet');
+const sub = document.getElementById('sub');
+const messages = document.getElementById('messages');
+const input = document.getElementById('chatInput');
+const sendBtn = document.getElementById('sendBtn');
+
+function typeWriter(el, text, speed, done){
+  if(reduce){ el.textContent = text; el.classList.remove('caret'); if(done) done(); return; }
+  let i = 0; el.textContent = '';
+  (function tick(){ if(i < text.length){ el.textContent += text[i++]; setTimeout(tick, speed); } else { el.classList.remove('caret'); if(done) done(); } })();
+}
+
+function addMessage(text, who){
+  const row = document.createElement('div');
+  row.className = 'msg max-w-[80%] ' + (who === 'me' ? 'self-end' : 'self-start');
+  const bubble = document.createElement('div');
+  bubble.className = who === 'me'
+    ? 'rounded-[1.3rem] rounded-br-md px-4 py-2.5 text-[13.5px] leading-relaxed text-white break-words'
+    : 'glass-soft rounded-[1.3rem] rounded-bl-md border border-white/50 px-4 py-2.5 text-[13.5px] leading-relaxed text-deep-brown/85 break-words';
+  if(who === 'me') bubble.style.background = 'rgba(230,155,95,0.92)';
+  bubble.textContent = text;
+  row.appendChild(bubble);
+  messages.appendChild(row);
+  messages.scrollTop = messages.scrollHeight;
+  return bubble;
+}
+
+const REPLIES = [
+  "Je t'écoute. Prends ton temps pour mettre des mots dessus.",
+  "Merci de me confier ça. Qu'est-ce qui pèse le plus, là, maintenant ?",
+  "Respire un instant. Rien ne presse entre nous.",
+  "Ce que tu ressens est légitime. On peut le regarder ensemble, doucement.",
+  "Et si tu n'avais qu'un petit pas à faire aujourd'hui, lequel serait-il ?",
+];
+let ri = 0;
+let awaiting = false;
+function soulReply(){
+  const bubble = addMessage('', 'ame');
+  const text = REPLIES[ri++ % REPLIES.length];
+  bubble.classList.add('caret');
+  typeWriter(bubble, text, 22, () => { bubble.classList.remove('caret'); awaiting = false; sendBtn.disabled = false; });
+}
+
+function send(){
+  const v = input.value.trim();
+  if(!v || awaiting) return;
+  addMessage(v, 'me');
+  nudgeScore(v);
+  input.value = '';
+  awaiting = true;
+  sendBtn.disabled = true;
+  setTimeout(soulReply, 520);
+}
+sendBtn.addEventListener('click', send);
+input.addEventListener('keydown', e => { if(e.key === 'Enter') send(); });
+
+// — Accueil en live —
+setTimeout(() => {
+  typeWriter(greet, 'Bonjour Abdoulaye', 60, () => {
+    sub.classList.remove('opacity-0');
+    setTimeout(() => addMessage('Comment se porte ton cœur aujourd’hui ?', 'ame'), 500);
+  });
+}, 450);
+</script>
+</body>
+</html>

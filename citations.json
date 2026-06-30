@@ -1,0 +1,2392 @@
+{
+  "_doc": {
+    "description": "Citation du jour, une par jour sur 365 jours. Mélange : versets du Coran (texte EXACT depuis la base), hadiths célèbres, et réflexions dans l'esprit de l'app (compréhension, pas peur).",
+    "usage": "jour = 1..365 (jour de l'année). citations[jour-1] donne la citation du jour.",
+    "composition": {
+      "versets_coran": 60,
+      "hadiths": 35,
+      "reflexions": 30,
+      "taille_du_pool": 125
+    },
+    "avertissement": "Les versets sont extraits exactement de la base Coran. Les hadiths (type 'hadith') sont à AUTHENTIFIER et à faire relire par une référence religieuse avant publication. Les 'reflexions' sont des formulations libres dans l'esprit de l'app, sans attribution religieuse. Le pool comptant ~125 entrées, certaines reviennent une 2e/3e fois sur l'année : ajoute des entrées au pool pour réduire les répétitions."
+  },
+  "citations": [
+    {
+      "jour": 1,
+      "type": "reflexion",
+      "texte": "Le regard des gens est une prison ; vivre pour Allah seul est une liberté."
+    },
+    {
+      "jour": 2,
+      "type": "hadith",
+      "texte": "Le fort n'est pas celui qui terrasse les gens ; le fort est celui qui se maîtrise dans la colère.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 3,
+      "type": "coran",
+      "ref": "94:6",
+      "arabe": "إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا",
+      "francais": "A côté de la difficulté est, certes, une facilité"
+    },
+    {
+      "jour": 4,
+      "type": "coran",
+      "ref": "64:11",
+      "arabe": "مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذۡنِ ٱللَّهِۗ وَمَن يُؤۡمِنۢ بِٱللَّهِ يَهۡدِ قَلۡبَهُۥۚ وَٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+      "francais": "Nul malheur n'atteint [l'homme] que par la permission d'Allah. Et quiconque croit en Allah, [Allah] guide son cœur. Allah est Omniscient"
+    },
+    {
+      "jour": 5,
+      "type": "reflexion",
+      "texte": "Un cœur reconnaissant ne manque de rien."
+    },
+    {
+      "jour": 6,
+      "type": "coran",
+      "ref": "28:77",
+      "arabe": "وَٱبۡتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلۡأٓخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنۡيَاۖ وَأَحۡسِن كَمَآ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُفۡسِدِينَ",
+      "francais": "Et recherche à travers ce qu'Allah t'a donné, la Demeure dernière. Et n'oublie pas ta part en cette vie. Et sois bienfaisant comme Allah a été bienfaisant envers toi. Et ne recherche pas la corruption sur terre. Car Allah n'aime point les corrupteurs»"
+    },
+    {
+      "jour": 7,
+      "type": "reflexion",
+      "texte": "Un petit acte constant vaut mieux qu'un grand élan sans lendemain."
+    },
+    {
+      "jour": 8,
+      "type": "hadith",
+      "texte": "N'est pas croyant celui qui se rassasie pendant que son voisin a faim à ses côtés.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 9,
+      "type": "coran",
+      "ref": "93:5",
+      "arabe": "وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ",
+      "francais": "Ton Seigneur t'accordera certes [Ses faveurs], et alors tu seras satisfait"
+    },
+    {
+      "jour": 10,
+      "type": "hadith",
+      "texte": "Les meilleurs d'entre vous sont les meilleurs envers leur famille.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 11,
+      "type": "coran",
+      "ref": "55:60",
+      "arabe": "هَلۡ جَزَآءُ ٱلۡإِحۡسَٰنِ إِلَّا ٱلۡإِحۡسَٰنُ",
+      "francais": "Y a-t-il d'autre récompense pour le bien, que le bien"
+    },
+    {
+      "jour": 12,
+      "type": "coran",
+      "ref": "53:39",
+      "arabe": "وَأَن لَّيۡسَ لِلۡإِنسَٰنِ إِلَّا مَا سَعَىٰ",
+      "francais": "et qu'en vérité, l'homme n'obtient que [le fruit] de ses efforts"
+    },
+    {
+      "jour": 13,
+      "type": "hadith",
+      "texte": "Crains l'invocation de l'opprimé, car il n'y a pas de voile entre elle et Allah.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 14,
+      "type": "coran",
+      "ref": "31:17",
+      "arabe": "يَٰبُنَيَّ أَقِمِ ٱلصَّلَوٰةَ وَأۡمُرۡ بِٱلۡمَعۡرُوفِ وَٱنۡهَ عَنِ ٱلۡمُنكَرِ وَٱصۡبِرۡ عَلَىٰ مَآ أَصَابَكَۖ إِنَّ ذَٰلِكَ مِنۡ عَزۡمِ ٱلۡأُمُورِ",
+      "francais": "O mon enfant accomplis la Salât, commande le convenable, interdis le blâmable et endure ce qui t'arrive avec patience. Telle est la résolution à prendre dans toute entreprise"
+    },
+    {
+      "jour": 15,
+      "type": "coran",
+      "ref": "2:286",
+      "arabe": "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+      "francais": "Allah n'impose à aucune âme une charge supérieure à sa capacité. Elle sera récompensée du bien qu'elle aura fait, punie du mal qu'elle aura fait. Seigneur, ne nous châtie pas s'il nous arrive d'oublier ou de commettre une erreur. Seigneur! Ne nous charge pas d'un fardeau lourd comme Tu as chargé ceux qui vécurent avant nous. Seigneur! Ne nous impose pas ce que nous ne pouvons supporter, efface nos fautes, pardonne-nous et fais nous miséricorde. Tu es Notre Maître, accorde-nous donc la victoire sur les peuples infidèles"
+    },
+    {
+      "jour": 16,
+      "type": "reflexion",
+      "texte": "Aujourd'hui suffit à aujourd'hui ; ne porte pas d'avance le poids de demain."
+    },
+    {
+      "jour": 17,
+      "type": "reflexion",
+      "texte": "Avant de parler, demande-toi : est-ce vrai, utile, bienveillant ?"
+    },
+    {
+      "jour": 18,
+      "type": "reflexion",
+      "texte": "La gratitude transforme ce que tu as en « assez »."
+    },
+    {
+      "jour": 19,
+      "type": "coran",
+      "ref": "87:14",
+      "arabe": "قَدۡ أَفۡلَحَ مَن تَزَكَّىٰ",
+      "francais": "Réussit, certes, celui qui se purifie"
+    },
+    {
+      "jour": 20,
+      "type": "coran",
+      "ref": "103:3",
+      "arabe": "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ",
+      "francais": "sauf ceux qui croient et accomplissent les bonnes œuvres, s'enjoignent mutuellement la vérité et s'enjoignent mutuellement l'endurance"
+    },
+    {
+      "jour": 21,
+      "type": "reflexion",
+      "texte": "La vraie force, c'est de se maîtriser quand on a le pouvoir de blesser."
+    },
+    {
+      "jour": 22,
+      "type": "coran",
+      "ref": "16:128",
+      "arabe": "إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَواْ وَّٱلَّذِينَ هُم مُّحۡسِنُونَ",
+      "francais": "Certes, Allah est avec ceux qui [L'] ont craint avec piété et ceux qui sont bienfaisants"
+    },
+    {
+      "jour": 23,
+      "type": "coran",
+      "ref": "41:34",
+      "arabe": "وَلَا تَسۡتَوِي ٱلۡحَسَنَةُ وَلَا ٱلسَّيِّئَةُۚ ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ",
+      "francais": "La bonne action et la mauvaise ne sont pas pareilles. Repousse (le mal) par ce qui est meilleur; et voilà que celui avec qui tu avais une animosité devient tel un ami chaleureux"
+    },
+    {
+      "jour": 24,
+      "type": "reflexion",
+      "texte": "Tends la main aux tiens avant que l'orgueil ne ferme la porte."
+    },
+    {
+      "jour": 25,
+      "type": "reflexion",
+      "texte": "La paix ne vient pas d'avoir plus, mais de désirer moins."
+    },
+    {
+      "jour": 26,
+      "type": "reflexion",
+      "texte": "Compare-toi à celui que tu étais hier, pas aux autres aujourd'hui."
+    },
+    {
+      "jour": 27,
+      "type": "reflexion",
+      "texte": "Reviens, encore et encore : la porte du retour ne se ferme jamais."
+    },
+    {
+      "jour": 28,
+      "type": "hadith",
+      "texte": "Facilitez et ne rendez pas les choses difficiles ; annoncez la bonne nouvelle et ne repoussez pas les gens.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 29,
+      "type": "hadith",
+      "texte": "Personne ne mange de meilleure nourriture que celle qu'il gagne du travail de ses mains.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 30,
+      "type": "coran",
+      "ref": "3:173",
+      "arabe": "ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ",
+      "francais": "Certes ceux auxquels l'on disait: «Les gens se sont rassemblés contre vous; craignez-les» - cela accrut leur foi - et ils dirent: «Allah nous suffit; Il est notre meilleur garant»"
+    },
+    {
+      "jour": 31,
+      "type": "reflexion",
+      "texte": "Donne, et tu sentiras que c'est toi qui te libères."
+    },
+    {
+      "jour": 32,
+      "type": "hadith",
+      "texte": "Quiconque soulage un croyant d'une détresse, Allah le soulagera d'une détresse au Jour de la résurrection.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 33,
+      "type": "reflexion",
+      "texte": "Ce que tu poursuis sans fin ne te remplira jamais ; ce qui comble le cœur est ailleurs."
+    },
+    {
+      "jour": 34,
+      "type": "coran",
+      "ref": "2:186",
+      "arabe": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ",
+      "francais": "Et quand Mes serviteurs t'interrogent sur Moi.. alors Je suis tout proche: Je réponds à l'appel de celui qui Me prie quand il Me prie. Qu'ils répondent à Mon appel, et qu'ils croient en Moi, afin qu'ils soient bien guidés"
+    },
+    {
+      "jour": 35,
+      "type": "coran",
+      "ref": "31:18",
+      "arabe": "وَلَا تُصَعِّرۡ خَدَّكَ لِلنَّاسِ وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٖ",
+      "francais": "Et ne détourne pas ton visage des hommes, et ne foule pas la terre avec arrogance: car Allah n'aime pas le présomptueux plein de gloriole"
+    },
+    {
+      "jour": 36,
+      "type": "coran",
+      "ref": "89:28",
+      "arabe": "ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةٗ مَّرۡضِيَّةٗ",
+      "francais": "retourne vers ton Seigneur, satisfaite et agréée"
+    },
+    {
+      "jour": 37,
+      "type": "hadith",
+      "texte": "Crains Allah où que tu sois, fais suivre la mauvaise action d'une bonne qui l'effacera, et traite les gens avec un bon caractère.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 38,
+      "type": "coran",
+      "ref": "25:74",
+      "arabe": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبۡ لَنَا مِنۡ أَزۡوَٰجِنَا وَذُرِّيَّـٰتِنَا قُرَّةَ أَعۡيُنٖ وَٱجۡعَلۡنَا لِلۡمُتَّقِينَ إِمَامًا",
+      "francais": "et qui disent: «Seigneur, donne-nous, en nos épouses et nos descendants, la joie des yeux, et fais de nous un guide pour les pieux»"
+    },
+    {
+      "jour": 39,
+      "type": "coran",
+      "ref": "3:134",
+      "arabe": "ٱلَّذِينَ يُنفِقُونَ فِي ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلۡكَٰظِمِينَ ٱلۡغَيۡظَ وَٱلۡعَافِينَ عَنِ ٱلنَّاسِۗ وَٱللَّهُ يُحِبُّ ٱلۡمُحۡسِنِينَ",
+      "francais": "qui dépensent dans l'aisance et dans l'adversité, qui dominent leur rage et pardonnent à autrui - car Allah aime les bienfaisants"
+    },
+    {
+      "jour": 40,
+      "type": "coran",
+      "ref": "18:24",
+      "arabe": "إِلَّآ أَن يَشَآءَ ٱللَّهُۚ وَٱذۡكُر رَّبَّكَ إِذَا نَسِيتَ وَقُلۡ عَسَىٰٓ أَن يَهۡدِيَنِ رَبِّي لِأَقۡرَبَ مِنۡ هَٰذَا رَشَدٗا",
+      "francais": "sans ajouter: «Si Allah le veut», et invoque ton Seigneur quand tu oublies et dis: «Je souhaite que mon Seigneur me guide et me mène plus près de ce qui est correct»"
+    },
+    {
+      "jour": 41,
+      "type": "reflexion",
+      "texte": "Tu es ce que tu répètes ; choisis tes habitudes avec soin."
+    },
+    {
+      "jour": 42,
+      "type": "reflexion",
+      "texte": "Sois doux : la douceur n'enlève jamais sa beauté à une chose."
+    },
+    {
+      "jour": 43,
+      "type": "coran",
+      "ref": "40:60",
+      "arabe": "وَقَالَ رَبُّكُمُ ٱدۡعُونِيٓ أَسۡتَجِبۡ لَكُمۡۚ إِنَّ ٱلَّذِينَ يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِي سَيَدۡخُلُونَ جَهَنَّمَ دَاخِرِينَ",
+      "francais": "Et votre Seigneur dit: «Appelez-Moi, Je vous répondrai. Ceux qui, par orgueil, se refusent à M'adorer entreront bientôt dans l'Enfer, humiliés»"
+    },
+    {
+      "jour": 44,
+      "type": "coran",
+      "ref": "99:8",
+      "arabe": "وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ",
+      "francais": "et quiconque fait un mal fût-ce du poids d'un atome, le verra"
+    },
+    {
+      "jour": 45,
+      "type": "coran",
+      "ref": "99:7",
+      "arabe": "فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ",
+      "francais": "Quiconque fait un bien fût-ce du poids d'un atome, le verra"
+    },
+    {
+      "jour": 46,
+      "type": "hadith",
+      "texte": "Le croyant n'est pas médisant, ni maudisseur, ni grossier, ni obscène.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 47,
+      "type": "reflexion",
+      "texte": "Chaque jour est une page vierge : que vas-tu y écrire ?"
+    },
+    {
+      "jour": 48,
+      "type": "coran",
+      "ref": "29:69",
+      "arabe": "وَٱلَّذِينَ جَٰهَدُواْ فِينَا لَنَهۡدِيَنَّهُمۡ سُبُلَنَاۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلۡمُحۡسِنِينَ",
+      "francais": "Et quant à ceux qui luttent pour Notre cause, Nous les guiderons certes sur Nos sentiers. Allah est en vérité avec les bienfaisants"
+    },
+    {
+      "jour": 49,
+      "type": "hadith",
+      "texte": "La propreté est une moitié de la foi.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 50,
+      "type": "coran",
+      "ref": "2:152",
+      "arabe": "فَٱذۡكُرُونِيٓ أَذۡكُرۡكُمۡ وَٱشۡكُرُواْ لِي وَلَا تَكۡفُرُونِ",
+      "francais": "Souvenez-vous de Moi donc. Je vous récompenserai. Remerciez-Moi et ne soyez pas ingrats envers Moi"
+    },
+    {
+      "jour": 51,
+      "type": "reflexion",
+      "texte": "Le repentir n'assombrit pas le cœur ; c'est l'oubli qui le ternit."
+    },
+    {
+      "jour": 52,
+      "type": "coran",
+      "ref": "3:159",
+      "arabe": "فَبِمَا رَحۡمَةٖ مِّنَ ٱللَّهِ لِنتَ لَهُمۡۖ وَلَوۡ كُنتَ فَظًّا غَلِيظَ ٱلۡقَلۡبِ لَٱنفَضُّواْ مِنۡ حَوۡلِكَۖ فَٱعۡفُ عَنۡهُمۡ وَٱسۡتَغۡفِرۡ لَهُمۡ وَشَاوِرۡهُمۡ فِي ٱلۡأَمۡرِۖ فَإِذَا عَزَمۡتَ فَتَوَكَّلۡ عَلَى ٱللَّهِۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَوَكِّلِينَ",
+      "francais": "C'est par quelque miséricorde de la part d'Allah que tu (Muhammad) as été si doux envers eux! Mais si tu étais rude, au cœur dur, ils se seraient enfuis de ton entourage. Pardonne-leur donc, et implore pour eux le pardon (d'Allah). Et consulte-les à propos des affaires; puis une fois que tu t'es décidé, confie-toi donc à Allah, Allah aime, en vérité, ceux qui Lui font confiance"
+    },
+    {
+      "jour": 53,
+      "type": "reflexion",
+      "texte": "Ce que tu fais en secret façonne qui tu es en public."
+    },
+    {
+      "jour": 54,
+      "type": "reflexion",
+      "texte": "Ton cœur est un miroir : ce que tu nourris s'y reflète."
+    },
+    {
+      "jour": 55,
+      "type": "coran",
+      "ref": "6:162",
+      "arabe": "قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+      "francais": "Dis: «En vérité, ma Salât, mes actes de dévotion, ma vie et ma mort appartiennent à Allah, Seigneur de l'Univers"
+    },
+    {
+      "jour": 56,
+      "type": "hadith",
+      "texte": "Fais partie des gens du milieu : ni excès, ni négligence.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 57,
+      "type": "coran",
+      "ref": "3:139",
+      "arabe": "وَلَا تَهِنُواْ وَلَا تَحۡزَنُواْ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ إِن كُنتُم مُّؤۡمِنِينَ",
+      "francais": "Ne vous laissez pas battre, ne vous affligez pas alors que vous êtes les supérieurs, si vous êtes de vrais croyants"
+    },
+    {
+      "jour": 58,
+      "type": "hadith",
+      "texte": "Allah est doux et aime la douceur en toute chose.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 59,
+      "type": "coran",
+      "ref": "31:19",
+      "arabe": "وَٱقۡصِدۡ فِي مَشۡيِكَ وَٱغۡضُضۡ مِن صَوۡتِكَۚ إِنَّ أَنكَرَ ٱلۡأَصۡوَٰتِ لَصَوۡتُ ٱلۡحَمِيرِ",
+      "francais": "Sois modeste dans ta démarche, et baisse ta voix, car la plus détestée des voix, c'est bien la voix des ânes»"
+    },
+    {
+      "jour": 60,
+      "type": "coran",
+      "ref": "17:24",
+      "arabe": "وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا",
+      "francais": "et par miséricorde, abaisse pour eux l'aile de l'humilité, et dis: «O mon Seigneur, fais-leur, à tous deux, miséricorde comme ils m'ont élevé tout petit»"
+    },
+    {
+      "jour": 61,
+      "type": "hadith",
+      "texte": "Le meilleur d'entre vous est celui dont on espère le bien et dont on est à l'abri du mal.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 62,
+      "type": "coran",
+      "ref": "14:7",
+      "arabe": "وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٞ",
+      "francais": "Et lorsque votre Seigneur proclama: «Si vous êtes reconnaissants, très certainement J'augmenterai [Mes bienfaits] pour vous. Mais si vous êtes ingrats, Mon châtiment sera terrible»"
+    },
+    {
+      "jour": 63,
+      "type": "reflexion",
+      "texte": "Ton temps est ta vie : à quoi le donnes-tu ?"
+    },
+    {
+      "jour": 64,
+      "type": "coran",
+      "ref": "2:155",
+      "arabe": "وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّـٰبِرِينَ",
+      "francais": "Très certainement, Nous vous éprouverons par un peu de peur, de faim et de diminution de biens, de personnes et de fruits. Et fais la bonne annonce aux endurants"
+    },
+    {
+      "jour": 65,
+      "type": "hadith",
+      "texte": "Fait partie de la beauté de l'islam d'une personne qu'elle délaisse ce qui ne la concerne pas.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 66,
+      "type": "hadith",
+      "texte": "Allie-toi à la patience dans l'épreuve : c'est au premier choc qu'elle compte.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 67,
+      "type": "coran",
+      "ref": "9:119",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَكُونُواْ مَعَ ٱلصَّـٰدِقِينَ",
+      "francais": "O vous qui croyez! Craignez Allah et soyez avec les véridiques"
+    },
+    {
+      "jour": 68,
+      "type": "coran",
+      "ref": "13:28",
+      "arabe": "ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ",
+      "francais": "ceux qui ont cru, et dont les cœurs se tranquillisent à l'évocation d'Allah». Certes, c'est par l'évocation d'Allah que les cœurs se tranquillisent"
+    },
+    {
+      "jour": 69,
+      "type": "hadith",
+      "texte": "Une bonne parole est une aumône.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 70,
+      "type": "hadith",
+      "texte": "Sourire au visage de ton frère est une aumône.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 71,
+      "type": "hadith",
+      "texte": "Quiconque emprunte un chemin en quête de savoir, Allah lui facilite par là un chemin vers le Paradis.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 72,
+      "type": "coran",
+      "ref": "94:5",
+      "arabe": "فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا",
+      "francais": "A côté de la difficulté est, certes, une facilité"
+    },
+    {
+      "jour": 73,
+      "type": "reflexion",
+      "texte": "La modération est une force tranquille ; l'excès, une faim sans fin."
+    },
+    {
+      "jour": 74,
+      "type": "coran",
+      "ref": "89:27",
+      "arabe": "يَـٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ",
+      "francais": "«O toi, âme apaisée"
+    },
+    {
+      "jour": 75,
+      "type": "reflexion",
+      "texte": "Le cœur se nettoie comme on polit un miroir : un peu, chaque jour."
+    },
+    {
+      "jour": 76,
+      "type": "hadith",
+      "texte": "La vraie richesse n'est pas l'abondance des biens ; la richesse, c'est celle de l'âme.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 77,
+      "type": "coran",
+      "ref": "65:2",
+      "arabe": "فَإِذَا بَلَغۡنَ أَجَلَهُنَّ فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ فَارِقُوهُنَّ بِمَعۡرُوفٖ وَأَشۡهِدُواْ ذَوَيۡ عَدۡلٖ مِّنكُمۡ وَأَقِيمُواْ ٱلشَّهَٰدَةَ لِلَّهِۚ ذَٰلِكُمۡ يُوعَظُ بِهِۦ مَن كَانَ يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مَخۡرَجٗا",
+      "francais": "Puis quand elles atteignent le terme prescrit, retenez-les de façon convenable, ou séparez-vous d'elles de façon convenable; et prenez deux hommes intègres parmi vous comme témoins. Et acquittez-vous du témoignage envers Allah. Voilà ce à quoi est exhorté celui qui croit en Allah et au Jour dernier. Et quiconque craint Allah, Il Lui donnera une issue favorable"
+    },
+    {
+      "jour": 78,
+      "type": "coran",
+      "ref": "93:4",
+      "arabe": "وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ",
+      "francais": "La vie dernière t'est, certes, meilleure que la vie présente"
+    },
+    {
+      "jour": 79,
+      "type": "hadith",
+      "texte": "Celui qui ne remercie pas les gens ne remercie pas Allah.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 80,
+      "type": "reflexion",
+      "texte": "Le silence t'épargne plus de regrets que la parole ne t'apporte de gains."
+    },
+    {
+      "jour": 81,
+      "type": "hadith",
+      "texte": "Le meilleur trésor de l'homme est une langue qui se souvient d'Allah et un cœur reconnaissant.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 82,
+      "type": "hadith",
+      "texte": "Les meilleurs des gens sont les plus utiles aux gens.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 83,
+      "type": "hadith",
+      "texte": "Les miséricordieux, le Tout-Miséricordieux leur fait miséricorde : soyez miséricordieux envers ceux qui sont sur terre.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 84,
+      "type": "coran",
+      "ref": "49:13",
+      "arabe": "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقۡنَٰكُم مِّن ذَكَرٖ وَأُنثَىٰ وَجَعَلۡنَٰكُمۡ شُعُوبٗا وَقَبَآئِلَ لِتَعَارَفُوٓاْۚ إِنَّ أَكۡرَمَكُمۡ عِندَ ٱللَّهِ أَتۡقَىٰكُمۡۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٞ",
+      "francais": "O hommes! Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des nations et des tribus, pour que vous vous entre-connaissiez. Le plus noble d'entre vous, auprès d'Allah, est le plus pieux. Allah est certes Omniscient et Grand Connaisseur"
+    },
+    {
+      "jour": 85,
+      "type": "reflexion",
+      "texte": "On ne perd jamais à pardonner ; la rancune ne pèse que sur celui qui la porte."
+    },
+    {
+      "jour": 86,
+      "type": "reflexion",
+      "texte": "Fais le bien sans témoin : c'est là que se mesure ta sincérité."
+    },
+    {
+      "jour": 87,
+      "type": "coran",
+      "ref": "20:124",
+      "arabe": "وَمَنۡ أَعۡرَضَ عَن ذِكۡرِي فَإِنَّ لَهُۥ مَعِيشَةٗ ضَنكٗا وَنَحۡشُرُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ أَعۡمَىٰ",
+      "francais": "Et quiconque se détourne de Mon Rappel, mènera certes, une vie pleine de gêne, et le Jour de la Résurrection Nous l'amènerons aveugle au rassemblement»"
+    },
+    {
+      "jour": 88,
+      "type": "coran",
+      "ref": "103:2",
+      "arabe": "إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ",
+      "francais": "L'homme est certes, en perdition"
+    },
+    {
+      "jour": 89,
+      "type": "coran",
+      "ref": "25:63",
+      "arabe": "وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا وَإِذَا خَاطَبَهُمُ ٱلۡجَٰهِلُونَ قَالُواْ سَلَٰمٗا",
+      "francais": "Les serviteurs du Tout Miséricordieux sont ceux qui marchent humblement sur terre, qui, lorsque les ignorants s'adressent à eux, disent: «Paix»"
+    },
+    {
+      "jour": 90,
+      "type": "hadith",
+      "texte": "Les actions ne valent que par leurs intentions, et chacun n'aura que ce qu'il a eu l'intention de faire.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 91,
+      "type": "reflexion",
+      "texte": "La meilleure réponse à une offense est souvent un bienfait."
+    },
+    {
+      "jour": 92,
+      "type": "reflexion",
+      "texte": "Ce qui te dérange chez les autres est souvent ce que tu dois corriger en toi."
+    },
+    {
+      "jour": 93,
+      "type": "hadith",
+      "texte": "Aucun de vous ne croit vraiment tant qu'il n'aime pas pour son frère ce qu'il aime pour lui-même.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 94,
+      "type": "coran",
+      "ref": "2:153",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+      "francais": "O les croyants! Cherchez secours dans l'endurance et la Salât. Car Allah est avec ceux qui sont endurants"
+    },
+    {
+      "jour": 95,
+      "type": "reflexion",
+      "texte": "La patience n'efface pas la douleur, mais elle t'empêche d'être dirigé par elle."
+    },
+    {
+      "jour": 96,
+      "type": "coran",
+      "ref": "16:97",
+      "arabe": "مَنۡ عَمِلَ صَٰلِحٗا مِّن ذَكَرٍ أَوۡ أُنثَىٰ وَهُوَ مُؤۡمِنٞ فَلَنُحۡيِيَنَّهُۥ حَيَوٰةٗ طَيِّبَةٗۖ وَلَنَجۡزِيَنَّهُمۡ أَجۡرَهُم بِأَحۡسَنِ مَا كَانُواْ يَعۡمَلُونَ",
+      "francais": "Quiconque, mâle ou femelle, fait une bonne œuvre tout en étant croyant, Nous lui ferons vivre une bonne vie. Et Nous les récompenserons, certes, en fonction des meilleures de leurs actions"
+    },
+    {
+      "jour": 97,
+      "type": "coran",
+      "ref": "65:3",
+      "arabe": "وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٖ قَدۡرٗا",
+      "francais": "et lui accordera Ses dons par [des moyens] sur lesquels il ne comptait pas. Et quiconque place sa confiance en Allah, Il [Allah] lui suffit. Allah atteint ce qu'Il Se propose, et Allah a assigné une mesure à chaque chose"
+    },
+    {
+      "jour": 98,
+      "type": "coran",
+      "ref": "93:3",
+      "arabe": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+      "francais": "Ton Seigneur ne t'a ni abandonné, ni détesté"
+    },
+    {
+      "jour": 99,
+      "type": "reflexion",
+      "texte": "L'envie te punit avant de punir quiconque."
+    },
+    {
+      "jour": 100,
+      "type": "coran",
+      "ref": "42:43",
+      "arabe": "وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنۡ عَزۡمِ ٱلۡأُمُورِ",
+      "francais": "Et celui qui endure et pardonne, cela en vérité, fait partie des bonnes dispositions et de la résolution dans les affaires"
+    },
+    {
+      "jour": 101,
+      "type": "hadith",
+      "texte": "Souris, donne, pardonne : ce sont des portes du bien à la portée de tous.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 102,
+      "type": "coran",
+      "ref": "2:45",
+      "arabe": "وَٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ",
+      "francais": "Et cherchez secours dans l'endurance et la salât: certes, la Salât est une lourde obligation, sauf pour les humbles"
+    },
+    {
+      "jour": 103,
+      "type": "hadith",
+      "texte": "Que celui qui croit en Allah et au Jour dernier dise du bien ou se taise.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 104,
+      "type": "coran",
+      "ref": "49:12",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱجۡتَنِبُواْ كَثِيرٗا مِّنَ ٱلظَّنِّ إِنَّ بَعۡضَ ٱلظَّنِّ إِثۡمٞۖ وَلَا تَجَسَّسُواْ وَلَا يَغۡتَب بَّعۡضُكُم بَعۡضًاۚ أَيُحِبُّ أَحَدُكُمۡ أَن يَأۡكُلَ لَحۡمَ أَخِيهِ مَيۡتٗا فَكَرِهۡتُمُوهُۚ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ تَوَّابٞ رَّحِيمٞ",
+      "francais": "O vous qui avez cru! Evitez de trop conjecturer [sur autrui] car une partie des conjectures est péché. Et n'espionnez pas; et ne médisez pas les uns des autres. L'un de vous aimerait-il manger la chair de son frère mort? (Non!) vous en aurez horreur. Et craignez Allah. Car Allah est Grand Accueillant au repentir, Très Miséricordieux"
+    },
+    {
+      "jour": 105,
+      "type": "coran",
+      "ref": "11:88",
+      "arabe": "قَالَ يَٰقَوۡمِ أَرَءَيۡتُمۡ إِن كُنتُ عَلَىٰ بَيِّنَةٖ مِّن رَّبِّي وَرَزَقَنِي مِنۡهُ رِزۡقًا حَسَنٗاۚ وَمَآ أُرِيدُ أَنۡ أُخَالِفَكُمۡ إِلَىٰ مَآ أَنۡهَىٰكُمۡ عَنۡهُۚ إِنۡ أُرِيدُ إِلَّا ٱلۡإِصۡلَٰحَ مَا ٱسۡتَطَعۡتُۚ وَمَا تَوۡفِيقِيٓ إِلَّا بِٱللَّهِۚ عَلَيۡهِ تَوَكَّلۡتُ وَإِلَيۡهِ أُنِيبُ",
+      "francais": "Il dit: «O mon peuple, voyez-vous si je me base sur une preuve évidente émanant de mon Seigneur, et s'Il m'attribue de Sa part une excellente donation?... Je ne veux nullement faire ce que je vous interdis. Je ne veux que la réforme, autant que je le puis. Et ma réussite ne dépend que d'Allah. En Lui je place ma confiance, et c'est vers Lui que je reviens repentant"
+    },
+    {
+      "jour": 106,
+      "type": "hadith",
+      "texte": "La pudeur n'apporte que du bien.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 107,
+      "type": "coran",
+      "ref": "13:11",
+      "arabe": "لَهُۥ مُعَقِّبَٰتٞ مِّنۢ بَيۡنِ يَدَيۡهِ وَمِنۡ خَلۡفِهِۦ يَحۡفَظُونَهُۥ مِنۡ أَمۡرِ ٱللَّهِۗ إِنَّ ٱللَّهَ لَا يُغَيِّرُ مَا بِقَوۡمٍ حَتَّىٰ يُغَيِّرُواْ مَا بِأَنفُسِهِمۡۗ وَإِذَآ أَرَادَ ٱللَّهُ بِقَوۡمٖ سُوٓءٗا فَلَا مَرَدَّ لَهُۥۚ وَمَا لَهُم مِّن دُونِهِۦ مِن وَالٍ",
+      "francais": "Il [l'homme] a par devant lui et derrière lui des Anges qui se relaient et qui veillent sur lui par ordre d'Allah. En vérité, Allah ne modifie point l'état d'un peuple, tant que les [individus qui le composent] ne modifient pas ce qui est en eux-mêmes. Et lorsqu'Allah veut [infliger] un mal à un peuple, nul ne peut le repousser: ils n'ont en dehors de Lui aucun protecteur"
+    },
+    {
+      "jour": 108,
+      "type": "coran",
+      "ref": "16:90",
+      "arabe": "۞إِنَّ ٱللَّهَ يَأۡمُرُ بِٱلۡعَدۡلِ وَٱلۡإِحۡسَٰنِ وَإِيتَآيِٕ ذِي ٱلۡقُرۡبَىٰ وَيَنۡهَىٰ عَنِ ٱلۡفَحۡشَآءِ وَٱلۡمُنكَرِ وَٱلۡبَغۡيِۚ يَعِظُكُمۡ لَعَلَّكُمۡ تَذَكَّرُونَ",
+      "francais": "Certes, Allah commande l'équité, la bienfaisance et l'assistance aux proches. Et Il interdit la turpitude, l'acte répréhensible et la rébellion. Il vous exhorte afin que vous vous souveniez"
+    },
+    {
+      "jour": 109,
+      "type": "hadith",
+      "texte": "Les actes les plus aimés d'Allah sont les plus constants, même s'ils sont petits.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 110,
+      "type": "hadith",
+      "texte": "Donne au travailleur son salaire avant que sa sueur ne sèche.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 111,
+      "type": "coran",
+      "ref": "9:51",
+      "arabe": "قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+      "francais": "Dis: «Rien ne nous atteindra, en dehors de ce qu'Allah a prescrit pour nous. Il est notre Protecteur. C'est en Allah que les croyants doivent mettre leur confiance»"
+    },
+    {
+      "jour": 112,
+      "type": "coran",
+      "ref": "50:16",
+      "arabe": "وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ",
+      "francais": "Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire"
+    },
+    {
+      "jour": 113,
+      "type": "coran",
+      "ref": "9:40",
+      "arabe": "إِلَّا تَنصُرُوهُ فَقَدۡ نَصَرَهُ ٱللَّهُ إِذۡ أَخۡرَجَهُ ٱلَّذِينَ كَفَرُواْ ثَانِيَ ٱثۡنَيۡنِ إِذۡ هُمَا فِي ٱلۡغَارِ إِذۡ يَقُولُ لِصَٰحِبِهِۦ لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَاۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيۡهِ وَأَيَّدَهُۥ بِجُنُودٖ لَّمۡ تَرَوۡهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُواْ ٱلسُّفۡلَىٰۗ وَكَلِمَةُ ٱللَّهِ هِيَ ٱلۡعُلۡيَاۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+      "francais": "Si vous ne lui portez pas secours... Allah l'a déjà secouru, lorsque ceux qui avaient mécru l'avaient banni, deuxième de deux. Quand ils étaient dans la grotte et qu'il disait à son compagnon: «Ne t'afflige pas, car Allah est avec nous.» Allah fit alors descendre sur Lui Sa sérénité «Sa sakîna» et le soutint de soldats (Anges) que vous ne voyiez pas, et Il abaissa ainsi la parole des mécréants, tandis que la parole d'Allah eut le dessus. Et Allah est Puissant et Sage"
+    },
+    {
+      "jour": 114,
+      "type": "coran",
+      "ref": "3:200",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱصۡبِرُواْ وَصَابِرُواْ وَرَابِطُواْ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُفۡلِحُونَ",
+      "francais": "O les croyants! Soyez endurants. Incitez-vous à l'endurance. Luttez constamment (contre l'ennemi) et craignez Allah, afin que vous réussissiez"
+    },
+    {
+      "jour": 115,
+      "type": "hadith",
+      "texte": "Ne sera pas reçu au Paradis celui dont le voisin n'est pas à l'abri de ses nuisances.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 116,
+      "type": "hadith",
+      "texte": "La modestie et la foi vont de pair : si l'une s'en va, l'autre la suit.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 117,
+      "type": "hadith",
+      "texte": "Quiconque couvre les défauts d'un croyant, Allah couvrira les siens.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 118,
+      "type": "coran",
+      "ref": "16:53",
+      "arabe": "وَمَا بِكُم مِّن نِّعۡمَةٖ فَمِنَ ٱللَّهِۖ ثُمَّ إِذَا مَسَّكُمُ ٱلضُّرُّ فَإِلَيۡهِ تَجۡـَٔرُونَ",
+      "francais": "Et tout ce que vous avez comme bienfait provient d'Allah. Puis quand le malheur vous touche, c'est Lui que vous implorez à haute voix"
+    },
+    {
+      "jour": 119,
+      "type": "coran",
+      "ref": "21:87",
+      "arabe": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبٗا فَظَنَّ أَن لَّن نَّقۡدِرَ عَلَيۡهِ فَنَادَىٰ فِي ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّـٰلِمِينَ",
+      "francais": "Et Dû'n-Nûn (Jonas) quand il partit, irrité. Il pensa que Nous N'allions pas l'éprouver. Puis il fit, dans les ténèbres, l'appel que voici: «Pas de divinité à part Toi! Pureté à Toi! J'ai été vraiment du nombre des injustes»"
+    },
+    {
+      "jour": 120,
+      "type": "hadith",
+      "texte": "La meilleure des aumônes est celle faite quand on est en bonne santé et qu'on craint la pauvreté.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 121,
+      "type": "coran",
+      "ref": "39:53",
+      "arabe": "۞قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
+      "francais": "Dis: «O Mes serviteurs qui avez commis des excès à votre propre détriment, ne désespérez pas de la miséricorde d'Allah. Car Allah pardonne tous les péchés. Oui, c'est Lui le Pardonneur, le Très Miséricordieux"
+    },
+    {
+      "jour": 122,
+      "type": "hadith",
+      "texte": "Celui qui ne fait pas miséricorde aux gens, Allah ne lui fait pas miséricorde.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 123,
+      "type": "coran",
+      "ref": "3:8",
+      "arabe": "رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ",
+      "francais": "«Seigneur! Ne laisse pas dévier nos cœurs après que Tu nous aies guidés; et accorde-nous Ta miséricorde. C'est Toi, certes, le Grand Donateur"
+    },
+    {
+      "jour": 124,
+      "type": "coran",
+      "ref": "73:8",
+      "arabe": "وَٱذۡكُرِ ٱسۡمَ رَبِّكَ وَتَبَتَّلۡ إِلَيۡهِ تَبۡتِيلٗا",
+      "francais": "Et rappelle-toi le nom de ton Seigneur et consacre-toi totalement à Lui"
+    },
+    {
+      "jour": 125,
+      "type": "reflexion",
+      "texte": "Tu n'as pas à tout contrôler ; fais ta part, confie le reste."
+    },
+    {
+      "jour": 126,
+      "type": "reflexion",
+      "texte": "Le regard des gens est une prison ; vivre pour Allah seul est une liberté."
+    },
+    {
+      "jour": 127,
+      "type": "hadith",
+      "texte": "Le fort n'est pas celui qui terrasse les gens ; le fort est celui qui se maîtrise dans la colère.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 128,
+      "type": "coran",
+      "ref": "94:6",
+      "arabe": "إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا",
+      "francais": "A côté de la difficulté est, certes, une facilité"
+    },
+    {
+      "jour": 129,
+      "type": "coran",
+      "ref": "64:11",
+      "arabe": "مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذۡنِ ٱللَّهِۗ وَمَن يُؤۡمِنۢ بِٱللَّهِ يَهۡدِ قَلۡبَهُۥۚ وَٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+      "francais": "Nul malheur n'atteint [l'homme] que par la permission d'Allah. Et quiconque croit en Allah, [Allah] guide son cœur. Allah est Omniscient"
+    },
+    {
+      "jour": 130,
+      "type": "reflexion",
+      "texte": "Un cœur reconnaissant ne manque de rien."
+    },
+    {
+      "jour": 131,
+      "type": "coran",
+      "ref": "28:77",
+      "arabe": "وَٱبۡتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلۡأٓخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنۡيَاۖ وَأَحۡسِن كَمَآ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُفۡسِدِينَ",
+      "francais": "Et recherche à travers ce qu'Allah t'a donné, la Demeure dernière. Et n'oublie pas ta part en cette vie. Et sois bienfaisant comme Allah a été bienfaisant envers toi. Et ne recherche pas la corruption sur terre. Car Allah n'aime point les corrupteurs»"
+    },
+    {
+      "jour": 132,
+      "type": "reflexion",
+      "texte": "Un petit acte constant vaut mieux qu'un grand élan sans lendemain."
+    },
+    {
+      "jour": 133,
+      "type": "hadith",
+      "texte": "N'est pas croyant celui qui se rassasie pendant que son voisin a faim à ses côtés.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 134,
+      "type": "coran",
+      "ref": "93:5",
+      "arabe": "وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ",
+      "francais": "Ton Seigneur t'accordera certes [Ses faveurs], et alors tu seras satisfait"
+    },
+    {
+      "jour": 135,
+      "type": "hadith",
+      "texte": "Les meilleurs d'entre vous sont les meilleurs envers leur famille.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 136,
+      "type": "coran",
+      "ref": "55:60",
+      "arabe": "هَلۡ جَزَآءُ ٱلۡإِحۡسَٰنِ إِلَّا ٱلۡإِحۡسَٰنُ",
+      "francais": "Y a-t-il d'autre récompense pour le bien, que le bien"
+    },
+    {
+      "jour": 137,
+      "type": "coran",
+      "ref": "53:39",
+      "arabe": "وَأَن لَّيۡسَ لِلۡإِنسَٰنِ إِلَّا مَا سَعَىٰ",
+      "francais": "et qu'en vérité, l'homme n'obtient que [le fruit] de ses efforts"
+    },
+    {
+      "jour": 138,
+      "type": "hadith",
+      "texte": "Crains l'invocation de l'opprimé, car il n'y a pas de voile entre elle et Allah.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 139,
+      "type": "coran",
+      "ref": "31:17",
+      "arabe": "يَٰبُنَيَّ أَقِمِ ٱلصَّلَوٰةَ وَأۡمُرۡ بِٱلۡمَعۡرُوفِ وَٱنۡهَ عَنِ ٱلۡمُنكَرِ وَٱصۡبِرۡ عَلَىٰ مَآ أَصَابَكَۖ إِنَّ ذَٰلِكَ مِنۡ عَزۡمِ ٱلۡأُمُورِ",
+      "francais": "O mon enfant accomplis la Salât, commande le convenable, interdis le blâmable et endure ce qui t'arrive avec patience. Telle est la résolution à prendre dans toute entreprise"
+    },
+    {
+      "jour": 140,
+      "type": "coran",
+      "ref": "2:286",
+      "arabe": "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+      "francais": "Allah n'impose à aucune âme une charge supérieure à sa capacité. Elle sera récompensée du bien qu'elle aura fait, punie du mal qu'elle aura fait. Seigneur, ne nous châtie pas s'il nous arrive d'oublier ou de commettre une erreur. Seigneur! Ne nous charge pas d'un fardeau lourd comme Tu as chargé ceux qui vécurent avant nous. Seigneur! Ne nous impose pas ce que nous ne pouvons supporter, efface nos fautes, pardonne-nous et fais nous miséricorde. Tu es Notre Maître, accorde-nous donc la victoire sur les peuples infidèles"
+    },
+    {
+      "jour": 141,
+      "type": "reflexion",
+      "texte": "Aujourd'hui suffit à aujourd'hui ; ne porte pas d'avance le poids de demain."
+    },
+    {
+      "jour": 142,
+      "type": "reflexion",
+      "texte": "Avant de parler, demande-toi : est-ce vrai, utile, bienveillant ?"
+    },
+    {
+      "jour": 143,
+      "type": "reflexion",
+      "texte": "La gratitude transforme ce que tu as en « assez »."
+    },
+    {
+      "jour": 144,
+      "type": "coran",
+      "ref": "87:14",
+      "arabe": "قَدۡ أَفۡلَحَ مَن تَزَكَّىٰ",
+      "francais": "Réussit, certes, celui qui se purifie"
+    },
+    {
+      "jour": 145,
+      "type": "coran",
+      "ref": "103:3",
+      "arabe": "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ",
+      "francais": "sauf ceux qui croient et accomplissent les bonnes œuvres, s'enjoignent mutuellement la vérité et s'enjoignent mutuellement l'endurance"
+    },
+    {
+      "jour": 146,
+      "type": "reflexion",
+      "texte": "La vraie force, c'est de se maîtriser quand on a le pouvoir de blesser."
+    },
+    {
+      "jour": 147,
+      "type": "coran",
+      "ref": "16:128",
+      "arabe": "إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَواْ وَّٱلَّذِينَ هُم مُّحۡسِنُونَ",
+      "francais": "Certes, Allah est avec ceux qui [L'] ont craint avec piété et ceux qui sont bienfaisants"
+    },
+    {
+      "jour": 148,
+      "type": "coran",
+      "ref": "41:34",
+      "arabe": "وَلَا تَسۡتَوِي ٱلۡحَسَنَةُ وَلَا ٱلسَّيِّئَةُۚ ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ",
+      "francais": "La bonne action et la mauvaise ne sont pas pareilles. Repousse (le mal) par ce qui est meilleur; et voilà que celui avec qui tu avais une animosité devient tel un ami chaleureux"
+    },
+    {
+      "jour": 149,
+      "type": "reflexion",
+      "texte": "Tends la main aux tiens avant que l'orgueil ne ferme la porte."
+    },
+    {
+      "jour": 150,
+      "type": "reflexion",
+      "texte": "La paix ne vient pas d'avoir plus, mais de désirer moins."
+    },
+    {
+      "jour": 151,
+      "type": "reflexion",
+      "texte": "Compare-toi à celui que tu étais hier, pas aux autres aujourd'hui."
+    },
+    {
+      "jour": 152,
+      "type": "reflexion",
+      "texte": "Reviens, encore et encore : la porte du retour ne se ferme jamais."
+    },
+    {
+      "jour": 153,
+      "type": "hadith",
+      "texte": "Facilitez et ne rendez pas les choses difficiles ; annoncez la bonne nouvelle et ne repoussez pas les gens.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 154,
+      "type": "hadith",
+      "texte": "Personne ne mange de meilleure nourriture que celle qu'il gagne du travail de ses mains.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 155,
+      "type": "coran",
+      "ref": "3:173",
+      "arabe": "ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ",
+      "francais": "Certes ceux auxquels l'on disait: «Les gens se sont rassemblés contre vous; craignez-les» - cela accrut leur foi - et ils dirent: «Allah nous suffit; Il est notre meilleur garant»"
+    },
+    {
+      "jour": 156,
+      "type": "reflexion",
+      "texte": "Donne, et tu sentiras que c'est toi qui te libères."
+    },
+    {
+      "jour": 157,
+      "type": "hadith",
+      "texte": "Quiconque soulage un croyant d'une détresse, Allah le soulagera d'une détresse au Jour de la résurrection.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 158,
+      "type": "reflexion",
+      "texte": "Ce que tu poursuis sans fin ne te remplira jamais ; ce qui comble le cœur est ailleurs."
+    },
+    {
+      "jour": 159,
+      "type": "coran",
+      "ref": "2:186",
+      "arabe": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ",
+      "francais": "Et quand Mes serviteurs t'interrogent sur Moi.. alors Je suis tout proche: Je réponds à l'appel de celui qui Me prie quand il Me prie. Qu'ils répondent à Mon appel, et qu'ils croient en Moi, afin qu'ils soient bien guidés"
+    },
+    {
+      "jour": 160,
+      "type": "coran",
+      "ref": "31:18",
+      "arabe": "وَلَا تُصَعِّرۡ خَدَّكَ لِلنَّاسِ وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٖ",
+      "francais": "Et ne détourne pas ton visage des hommes, et ne foule pas la terre avec arrogance: car Allah n'aime pas le présomptueux plein de gloriole"
+    },
+    {
+      "jour": 161,
+      "type": "coran",
+      "ref": "89:28",
+      "arabe": "ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةٗ مَّرۡضِيَّةٗ",
+      "francais": "retourne vers ton Seigneur, satisfaite et agréée"
+    },
+    {
+      "jour": 162,
+      "type": "hadith",
+      "texte": "Crains Allah où que tu sois, fais suivre la mauvaise action d'une bonne qui l'effacera, et traite les gens avec un bon caractère.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 163,
+      "type": "coran",
+      "ref": "25:74",
+      "arabe": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبۡ لَنَا مِنۡ أَزۡوَٰجِنَا وَذُرِّيَّـٰتِنَا قُرَّةَ أَعۡيُنٖ وَٱجۡعَلۡنَا لِلۡمُتَّقِينَ إِمَامًا",
+      "francais": "et qui disent: «Seigneur, donne-nous, en nos épouses et nos descendants, la joie des yeux, et fais de nous un guide pour les pieux»"
+    },
+    {
+      "jour": 164,
+      "type": "coran",
+      "ref": "3:134",
+      "arabe": "ٱلَّذِينَ يُنفِقُونَ فِي ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلۡكَٰظِمِينَ ٱلۡغَيۡظَ وَٱلۡعَافِينَ عَنِ ٱلنَّاسِۗ وَٱللَّهُ يُحِبُّ ٱلۡمُحۡسِنِينَ",
+      "francais": "qui dépensent dans l'aisance et dans l'adversité, qui dominent leur rage et pardonnent à autrui - car Allah aime les bienfaisants"
+    },
+    {
+      "jour": 165,
+      "type": "coran",
+      "ref": "18:24",
+      "arabe": "إِلَّآ أَن يَشَآءَ ٱللَّهُۚ وَٱذۡكُر رَّبَّكَ إِذَا نَسِيتَ وَقُلۡ عَسَىٰٓ أَن يَهۡدِيَنِ رَبِّي لِأَقۡرَبَ مِنۡ هَٰذَا رَشَدٗا",
+      "francais": "sans ajouter: «Si Allah le veut», et invoque ton Seigneur quand tu oublies et dis: «Je souhaite que mon Seigneur me guide et me mène plus près de ce qui est correct»"
+    },
+    {
+      "jour": 166,
+      "type": "reflexion",
+      "texte": "Tu es ce que tu répètes ; choisis tes habitudes avec soin."
+    },
+    {
+      "jour": 167,
+      "type": "reflexion",
+      "texte": "Sois doux : la douceur n'enlève jamais sa beauté à une chose."
+    },
+    {
+      "jour": 168,
+      "type": "coran",
+      "ref": "40:60",
+      "arabe": "وَقَالَ رَبُّكُمُ ٱدۡعُونِيٓ أَسۡتَجِبۡ لَكُمۡۚ إِنَّ ٱلَّذِينَ يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِي سَيَدۡخُلُونَ جَهَنَّمَ دَاخِرِينَ",
+      "francais": "Et votre Seigneur dit: «Appelez-Moi, Je vous répondrai. Ceux qui, par orgueil, se refusent à M'adorer entreront bientôt dans l'Enfer, humiliés»"
+    },
+    {
+      "jour": 169,
+      "type": "coran",
+      "ref": "99:8",
+      "arabe": "وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ",
+      "francais": "et quiconque fait un mal fût-ce du poids d'un atome, le verra"
+    },
+    {
+      "jour": 170,
+      "type": "coran",
+      "ref": "99:7",
+      "arabe": "فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ",
+      "francais": "Quiconque fait un bien fût-ce du poids d'un atome, le verra"
+    },
+    {
+      "jour": 171,
+      "type": "hadith",
+      "texte": "Le croyant n'est pas médisant, ni maudisseur, ni grossier, ni obscène.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 172,
+      "type": "reflexion",
+      "texte": "Chaque jour est une page vierge : que vas-tu y écrire ?"
+    },
+    {
+      "jour": 173,
+      "type": "coran",
+      "ref": "29:69",
+      "arabe": "وَٱلَّذِينَ جَٰهَدُواْ فِينَا لَنَهۡدِيَنَّهُمۡ سُبُلَنَاۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلۡمُحۡسِنِينَ",
+      "francais": "Et quant à ceux qui luttent pour Notre cause, Nous les guiderons certes sur Nos sentiers. Allah est en vérité avec les bienfaisants"
+    },
+    {
+      "jour": 174,
+      "type": "hadith",
+      "texte": "La propreté est une moitié de la foi.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 175,
+      "type": "coran",
+      "ref": "2:152",
+      "arabe": "فَٱذۡكُرُونِيٓ أَذۡكُرۡكُمۡ وَٱشۡكُرُواْ لِي وَلَا تَكۡفُرُونِ",
+      "francais": "Souvenez-vous de Moi donc. Je vous récompenserai. Remerciez-Moi et ne soyez pas ingrats envers Moi"
+    },
+    {
+      "jour": 176,
+      "type": "reflexion",
+      "texte": "Le repentir n'assombrit pas le cœur ; c'est l'oubli qui le ternit."
+    },
+    {
+      "jour": 177,
+      "type": "coran",
+      "ref": "3:159",
+      "arabe": "فَبِمَا رَحۡمَةٖ مِّنَ ٱللَّهِ لِنتَ لَهُمۡۖ وَلَوۡ كُنتَ فَظًّا غَلِيظَ ٱلۡقَلۡبِ لَٱنفَضُّواْ مِنۡ حَوۡلِكَۖ فَٱعۡفُ عَنۡهُمۡ وَٱسۡتَغۡفِرۡ لَهُمۡ وَشَاوِرۡهُمۡ فِي ٱلۡأَمۡرِۖ فَإِذَا عَزَمۡتَ فَتَوَكَّلۡ عَلَى ٱللَّهِۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَوَكِّلِينَ",
+      "francais": "C'est par quelque miséricorde de la part d'Allah que tu (Muhammad) as été si doux envers eux! Mais si tu étais rude, au cœur dur, ils se seraient enfuis de ton entourage. Pardonne-leur donc, et implore pour eux le pardon (d'Allah). Et consulte-les à propos des affaires; puis une fois que tu t'es décidé, confie-toi donc à Allah, Allah aime, en vérité, ceux qui Lui font confiance"
+    },
+    {
+      "jour": 178,
+      "type": "reflexion",
+      "texte": "Ce que tu fais en secret façonne qui tu es en public."
+    },
+    {
+      "jour": 179,
+      "type": "reflexion",
+      "texte": "Ton cœur est un miroir : ce que tu nourris s'y reflète."
+    },
+    {
+      "jour": 180,
+      "type": "coran",
+      "ref": "6:162",
+      "arabe": "قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+      "francais": "Dis: «En vérité, ma Salât, mes actes de dévotion, ma vie et ma mort appartiennent à Allah, Seigneur de l'Univers"
+    },
+    {
+      "jour": 181,
+      "type": "hadith",
+      "texte": "Fais partie des gens du milieu : ni excès, ni négligence.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 182,
+      "type": "coran",
+      "ref": "3:139",
+      "arabe": "وَلَا تَهِنُواْ وَلَا تَحۡزَنُواْ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ إِن كُنتُم مُّؤۡمِنِينَ",
+      "francais": "Ne vous laissez pas battre, ne vous affligez pas alors que vous êtes les supérieurs, si vous êtes de vrais croyants"
+    },
+    {
+      "jour": 183,
+      "type": "hadith",
+      "texte": "Allah est doux et aime la douceur en toute chose.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 184,
+      "type": "coran",
+      "ref": "31:19",
+      "arabe": "وَٱقۡصِدۡ فِي مَشۡيِكَ وَٱغۡضُضۡ مِن صَوۡتِكَۚ إِنَّ أَنكَرَ ٱلۡأَصۡوَٰتِ لَصَوۡتُ ٱلۡحَمِيرِ",
+      "francais": "Sois modeste dans ta démarche, et baisse ta voix, car la plus détestée des voix, c'est bien la voix des ânes»"
+    },
+    {
+      "jour": 185,
+      "type": "coran",
+      "ref": "17:24",
+      "arabe": "وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا",
+      "francais": "et par miséricorde, abaisse pour eux l'aile de l'humilité, et dis: «O mon Seigneur, fais-leur, à tous deux, miséricorde comme ils m'ont élevé tout petit»"
+    },
+    {
+      "jour": 186,
+      "type": "hadith",
+      "texte": "Le meilleur d'entre vous est celui dont on espère le bien et dont on est à l'abri du mal.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 187,
+      "type": "coran",
+      "ref": "14:7",
+      "arabe": "وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٞ",
+      "francais": "Et lorsque votre Seigneur proclama: «Si vous êtes reconnaissants, très certainement J'augmenterai [Mes bienfaits] pour vous. Mais si vous êtes ingrats, Mon châtiment sera terrible»"
+    },
+    {
+      "jour": 188,
+      "type": "reflexion",
+      "texte": "Ton temps est ta vie : à quoi le donnes-tu ?"
+    },
+    {
+      "jour": 189,
+      "type": "coran",
+      "ref": "2:155",
+      "arabe": "وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّـٰبِرِينَ",
+      "francais": "Très certainement, Nous vous éprouverons par un peu de peur, de faim et de diminution de biens, de personnes et de fruits. Et fais la bonne annonce aux endurants"
+    },
+    {
+      "jour": 190,
+      "type": "hadith",
+      "texte": "Fait partie de la beauté de l'islam d'une personne qu'elle délaisse ce qui ne la concerne pas.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 191,
+      "type": "hadith",
+      "texte": "Allie-toi à la patience dans l'épreuve : c'est au premier choc qu'elle compte.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 192,
+      "type": "coran",
+      "ref": "9:119",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَكُونُواْ مَعَ ٱلصَّـٰدِقِينَ",
+      "francais": "O vous qui croyez! Craignez Allah et soyez avec les véridiques"
+    },
+    {
+      "jour": 193,
+      "type": "coran",
+      "ref": "13:28",
+      "arabe": "ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ",
+      "francais": "ceux qui ont cru, et dont les cœurs se tranquillisent à l'évocation d'Allah». Certes, c'est par l'évocation d'Allah que les cœurs se tranquillisent"
+    },
+    {
+      "jour": 194,
+      "type": "hadith",
+      "texte": "Une bonne parole est une aumône.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 195,
+      "type": "hadith",
+      "texte": "Sourire au visage de ton frère est une aumône.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 196,
+      "type": "hadith",
+      "texte": "Quiconque emprunte un chemin en quête de savoir, Allah lui facilite par là un chemin vers le Paradis.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 197,
+      "type": "coran",
+      "ref": "94:5",
+      "arabe": "فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا",
+      "francais": "A côté de la difficulté est, certes, une facilité"
+    },
+    {
+      "jour": 198,
+      "type": "reflexion",
+      "texte": "La modération est une force tranquille ; l'excès, une faim sans fin."
+    },
+    {
+      "jour": 199,
+      "type": "coran",
+      "ref": "89:27",
+      "arabe": "يَـٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ",
+      "francais": "«O toi, âme apaisée"
+    },
+    {
+      "jour": 200,
+      "type": "reflexion",
+      "texte": "Le cœur se nettoie comme on polit un miroir : un peu, chaque jour."
+    },
+    {
+      "jour": 201,
+      "type": "hadith",
+      "texte": "La vraie richesse n'est pas l'abondance des biens ; la richesse, c'est celle de l'âme.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 202,
+      "type": "coran",
+      "ref": "65:2",
+      "arabe": "فَإِذَا بَلَغۡنَ أَجَلَهُنَّ فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ فَارِقُوهُنَّ بِمَعۡرُوفٖ وَأَشۡهِدُواْ ذَوَيۡ عَدۡلٖ مِّنكُمۡ وَأَقِيمُواْ ٱلشَّهَٰدَةَ لِلَّهِۚ ذَٰلِكُمۡ يُوعَظُ بِهِۦ مَن كَانَ يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مَخۡرَجٗا",
+      "francais": "Puis quand elles atteignent le terme prescrit, retenez-les de façon convenable, ou séparez-vous d'elles de façon convenable; et prenez deux hommes intègres parmi vous comme témoins. Et acquittez-vous du témoignage envers Allah. Voilà ce à quoi est exhorté celui qui croit en Allah et au Jour dernier. Et quiconque craint Allah, Il Lui donnera une issue favorable"
+    },
+    {
+      "jour": 203,
+      "type": "coran",
+      "ref": "93:4",
+      "arabe": "وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ",
+      "francais": "La vie dernière t'est, certes, meilleure que la vie présente"
+    },
+    {
+      "jour": 204,
+      "type": "hadith",
+      "texte": "Celui qui ne remercie pas les gens ne remercie pas Allah.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 205,
+      "type": "reflexion",
+      "texte": "Le silence t'épargne plus de regrets que la parole ne t'apporte de gains."
+    },
+    {
+      "jour": 206,
+      "type": "hadith",
+      "texte": "Le meilleur trésor de l'homme est une langue qui se souvient d'Allah et un cœur reconnaissant.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 207,
+      "type": "hadith",
+      "texte": "Les meilleurs des gens sont les plus utiles aux gens.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 208,
+      "type": "hadith",
+      "texte": "Les miséricordieux, le Tout-Miséricordieux leur fait miséricorde : soyez miséricordieux envers ceux qui sont sur terre.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 209,
+      "type": "coran",
+      "ref": "49:13",
+      "arabe": "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقۡنَٰكُم مِّن ذَكَرٖ وَأُنثَىٰ وَجَعَلۡنَٰكُمۡ شُعُوبٗا وَقَبَآئِلَ لِتَعَارَفُوٓاْۚ إِنَّ أَكۡرَمَكُمۡ عِندَ ٱللَّهِ أَتۡقَىٰكُمۡۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٞ",
+      "francais": "O hommes! Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des nations et des tribus, pour que vous vous entre-connaissiez. Le plus noble d'entre vous, auprès d'Allah, est le plus pieux. Allah est certes Omniscient et Grand Connaisseur"
+    },
+    {
+      "jour": 210,
+      "type": "reflexion",
+      "texte": "On ne perd jamais à pardonner ; la rancune ne pèse que sur celui qui la porte."
+    },
+    {
+      "jour": 211,
+      "type": "reflexion",
+      "texte": "Fais le bien sans témoin : c'est là que se mesure ta sincérité."
+    },
+    {
+      "jour": 212,
+      "type": "coran",
+      "ref": "20:124",
+      "arabe": "وَمَنۡ أَعۡرَضَ عَن ذِكۡرِي فَإِنَّ لَهُۥ مَعِيشَةٗ ضَنكٗا وَنَحۡشُرُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ أَعۡمَىٰ",
+      "francais": "Et quiconque se détourne de Mon Rappel, mènera certes, une vie pleine de gêne, et le Jour de la Résurrection Nous l'amènerons aveugle au rassemblement»"
+    },
+    {
+      "jour": 213,
+      "type": "coran",
+      "ref": "103:2",
+      "arabe": "إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ",
+      "francais": "L'homme est certes, en perdition"
+    },
+    {
+      "jour": 214,
+      "type": "coran",
+      "ref": "25:63",
+      "arabe": "وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا وَإِذَا خَاطَبَهُمُ ٱلۡجَٰهِلُونَ قَالُواْ سَلَٰمٗا",
+      "francais": "Les serviteurs du Tout Miséricordieux sont ceux qui marchent humblement sur terre, qui, lorsque les ignorants s'adressent à eux, disent: «Paix»"
+    },
+    {
+      "jour": 215,
+      "type": "hadith",
+      "texte": "Les actions ne valent que par leurs intentions, et chacun n'aura que ce qu'il a eu l'intention de faire.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 216,
+      "type": "reflexion",
+      "texte": "La meilleure réponse à une offense est souvent un bienfait."
+    },
+    {
+      "jour": 217,
+      "type": "reflexion",
+      "texte": "Ce qui te dérange chez les autres est souvent ce que tu dois corriger en toi."
+    },
+    {
+      "jour": 218,
+      "type": "hadith",
+      "texte": "Aucun de vous ne croit vraiment tant qu'il n'aime pas pour son frère ce qu'il aime pour lui-même.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 219,
+      "type": "coran",
+      "ref": "2:153",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+      "francais": "O les croyants! Cherchez secours dans l'endurance et la Salât. Car Allah est avec ceux qui sont endurants"
+    },
+    {
+      "jour": 220,
+      "type": "reflexion",
+      "texte": "La patience n'efface pas la douleur, mais elle t'empêche d'être dirigé par elle."
+    },
+    {
+      "jour": 221,
+      "type": "coran",
+      "ref": "16:97",
+      "arabe": "مَنۡ عَمِلَ صَٰلِحٗا مِّن ذَكَرٍ أَوۡ أُنثَىٰ وَهُوَ مُؤۡمِنٞ فَلَنُحۡيِيَنَّهُۥ حَيَوٰةٗ طَيِّبَةٗۖ وَلَنَجۡزِيَنَّهُمۡ أَجۡرَهُم بِأَحۡسَنِ مَا كَانُواْ يَعۡمَلُونَ",
+      "francais": "Quiconque, mâle ou femelle, fait une bonne œuvre tout en étant croyant, Nous lui ferons vivre une bonne vie. Et Nous les récompenserons, certes, en fonction des meilleures de leurs actions"
+    },
+    {
+      "jour": 222,
+      "type": "coran",
+      "ref": "65:3",
+      "arabe": "وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٖ قَدۡرٗا",
+      "francais": "et lui accordera Ses dons par [des moyens] sur lesquels il ne comptait pas. Et quiconque place sa confiance en Allah, Il [Allah] lui suffit. Allah atteint ce qu'Il Se propose, et Allah a assigné une mesure à chaque chose"
+    },
+    {
+      "jour": 223,
+      "type": "coran",
+      "ref": "93:3",
+      "arabe": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+      "francais": "Ton Seigneur ne t'a ni abandonné, ni détesté"
+    },
+    {
+      "jour": 224,
+      "type": "reflexion",
+      "texte": "L'envie te punit avant de punir quiconque."
+    },
+    {
+      "jour": 225,
+      "type": "coran",
+      "ref": "42:43",
+      "arabe": "وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنۡ عَزۡمِ ٱلۡأُمُورِ",
+      "francais": "Et celui qui endure et pardonne, cela en vérité, fait partie des bonnes dispositions et de la résolution dans les affaires"
+    },
+    {
+      "jour": 226,
+      "type": "hadith",
+      "texte": "Souris, donne, pardonne : ce sont des portes du bien à la portée de tous.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 227,
+      "type": "coran",
+      "ref": "2:45",
+      "arabe": "وَٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ",
+      "francais": "Et cherchez secours dans l'endurance et la salât: certes, la Salât est une lourde obligation, sauf pour les humbles"
+    },
+    {
+      "jour": 228,
+      "type": "hadith",
+      "texte": "Que celui qui croit en Allah et au Jour dernier dise du bien ou se taise.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 229,
+      "type": "coran",
+      "ref": "49:12",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱجۡتَنِبُواْ كَثِيرٗا مِّنَ ٱلظَّنِّ إِنَّ بَعۡضَ ٱلظَّنِّ إِثۡمٞۖ وَلَا تَجَسَّسُواْ وَلَا يَغۡتَب بَّعۡضُكُم بَعۡضًاۚ أَيُحِبُّ أَحَدُكُمۡ أَن يَأۡكُلَ لَحۡمَ أَخِيهِ مَيۡتٗا فَكَرِهۡتُمُوهُۚ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ تَوَّابٞ رَّحِيمٞ",
+      "francais": "O vous qui avez cru! Evitez de trop conjecturer [sur autrui] car une partie des conjectures est péché. Et n'espionnez pas; et ne médisez pas les uns des autres. L'un de vous aimerait-il manger la chair de son frère mort? (Non!) vous en aurez horreur. Et craignez Allah. Car Allah est Grand Accueillant au repentir, Très Miséricordieux"
+    },
+    {
+      "jour": 230,
+      "type": "coran",
+      "ref": "11:88",
+      "arabe": "قَالَ يَٰقَوۡمِ أَرَءَيۡتُمۡ إِن كُنتُ عَلَىٰ بَيِّنَةٖ مِّن رَّبِّي وَرَزَقَنِي مِنۡهُ رِزۡقًا حَسَنٗاۚ وَمَآ أُرِيدُ أَنۡ أُخَالِفَكُمۡ إِلَىٰ مَآ أَنۡهَىٰكُمۡ عَنۡهُۚ إِنۡ أُرِيدُ إِلَّا ٱلۡإِصۡلَٰحَ مَا ٱسۡتَطَعۡتُۚ وَمَا تَوۡفِيقِيٓ إِلَّا بِٱللَّهِۚ عَلَيۡهِ تَوَكَّلۡتُ وَإِلَيۡهِ أُنِيبُ",
+      "francais": "Il dit: «O mon peuple, voyez-vous si je me base sur une preuve évidente émanant de mon Seigneur, et s'Il m'attribue de Sa part une excellente donation?... Je ne veux nullement faire ce que je vous interdis. Je ne veux que la réforme, autant que je le puis. Et ma réussite ne dépend que d'Allah. En Lui je place ma confiance, et c'est vers Lui que je reviens repentant"
+    },
+    {
+      "jour": 231,
+      "type": "hadith",
+      "texte": "La pudeur n'apporte que du bien.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 232,
+      "type": "coran",
+      "ref": "13:11",
+      "arabe": "لَهُۥ مُعَقِّبَٰتٞ مِّنۢ بَيۡنِ يَدَيۡهِ وَمِنۡ خَلۡفِهِۦ يَحۡفَظُونَهُۥ مِنۡ أَمۡرِ ٱللَّهِۗ إِنَّ ٱللَّهَ لَا يُغَيِّرُ مَا بِقَوۡمٍ حَتَّىٰ يُغَيِّرُواْ مَا بِأَنفُسِهِمۡۗ وَإِذَآ أَرَادَ ٱللَّهُ بِقَوۡمٖ سُوٓءٗا فَلَا مَرَدَّ لَهُۥۚ وَمَا لَهُم مِّن دُونِهِۦ مِن وَالٍ",
+      "francais": "Il [l'homme] a par devant lui et derrière lui des Anges qui se relaient et qui veillent sur lui par ordre d'Allah. En vérité, Allah ne modifie point l'état d'un peuple, tant que les [individus qui le composent] ne modifient pas ce qui est en eux-mêmes. Et lorsqu'Allah veut [infliger] un mal à un peuple, nul ne peut le repousser: ils n'ont en dehors de Lui aucun protecteur"
+    },
+    {
+      "jour": 233,
+      "type": "coran",
+      "ref": "16:90",
+      "arabe": "۞إِنَّ ٱللَّهَ يَأۡمُرُ بِٱلۡعَدۡلِ وَٱلۡإِحۡسَٰنِ وَإِيتَآيِٕ ذِي ٱلۡقُرۡبَىٰ وَيَنۡهَىٰ عَنِ ٱلۡفَحۡشَآءِ وَٱلۡمُنكَرِ وَٱلۡبَغۡيِۚ يَعِظُكُمۡ لَعَلَّكُمۡ تَذَكَّرُونَ",
+      "francais": "Certes, Allah commande l'équité, la bienfaisance et l'assistance aux proches. Et Il interdit la turpitude, l'acte répréhensible et la rébellion. Il vous exhorte afin que vous vous souveniez"
+    },
+    {
+      "jour": 234,
+      "type": "hadith",
+      "texte": "Les actes les plus aimés d'Allah sont les plus constants, même s'ils sont petits.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 235,
+      "type": "hadith",
+      "texte": "Donne au travailleur son salaire avant que sa sueur ne sèche.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 236,
+      "type": "coran",
+      "ref": "9:51",
+      "arabe": "قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+      "francais": "Dis: «Rien ne nous atteindra, en dehors de ce qu'Allah a prescrit pour nous. Il est notre Protecteur. C'est en Allah que les croyants doivent mettre leur confiance»"
+    },
+    {
+      "jour": 237,
+      "type": "coran",
+      "ref": "50:16",
+      "arabe": "وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ",
+      "francais": "Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire"
+    },
+    {
+      "jour": 238,
+      "type": "coran",
+      "ref": "9:40",
+      "arabe": "إِلَّا تَنصُرُوهُ فَقَدۡ نَصَرَهُ ٱللَّهُ إِذۡ أَخۡرَجَهُ ٱلَّذِينَ كَفَرُواْ ثَانِيَ ٱثۡنَيۡنِ إِذۡ هُمَا فِي ٱلۡغَارِ إِذۡ يَقُولُ لِصَٰحِبِهِۦ لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَاۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيۡهِ وَأَيَّدَهُۥ بِجُنُودٖ لَّمۡ تَرَوۡهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُواْ ٱلسُّفۡلَىٰۗ وَكَلِمَةُ ٱللَّهِ هِيَ ٱلۡعُلۡيَاۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+      "francais": "Si vous ne lui portez pas secours... Allah l'a déjà secouru, lorsque ceux qui avaient mécru l'avaient banni, deuxième de deux. Quand ils étaient dans la grotte et qu'il disait à son compagnon: «Ne t'afflige pas, car Allah est avec nous.» Allah fit alors descendre sur Lui Sa sérénité «Sa sakîna» et le soutint de soldats (Anges) que vous ne voyiez pas, et Il abaissa ainsi la parole des mécréants, tandis que la parole d'Allah eut le dessus. Et Allah est Puissant et Sage"
+    },
+    {
+      "jour": 239,
+      "type": "coran",
+      "ref": "3:200",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱصۡبِرُواْ وَصَابِرُواْ وَرَابِطُواْ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُفۡلِحُونَ",
+      "francais": "O les croyants! Soyez endurants. Incitez-vous à l'endurance. Luttez constamment (contre l'ennemi) et craignez Allah, afin que vous réussissiez"
+    },
+    {
+      "jour": 240,
+      "type": "hadith",
+      "texte": "Ne sera pas reçu au Paradis celui dont le voisin n'est pas à l'abri de ses nuisances.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 241,
+      "type": "hadith",
+      "texte": "La modestie et la foi vont de pair : si l'une s'en va, l'autre la suit.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 242,
+      "type": "hadith",
+      "texte": "Quiconque couvre les défauts d'un croyant, Allah couvrira les siens.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 243,
+      "type": "coran",
+      "ref": "16:53",
+      "arabe": "وَمَا بِكُم مِّن نِّعۡمَةٖ فَمِنَ ٱللَّهِۖ ثُمَّ إِذَا مَسَّكُمُ ٱلضُّرُّ فَإِلَيۡهِ تَجۡـَٔرُونَ",
+      "francais": "Et tout ce que vous avez comme bienfait provient d'Allah. Puis quand le malheur vous touche, c'est Lui que vous implorez à haute voix"
+    },
+    {
+      "jour": 244,
+      "type": "coran",
+      "ref": "21:87",
+      "arabe": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبٗا فَظَنَّ أَن لَّن نَّقۡدِرَ عَلَيۡهِ فَنَادَىٰ فِي ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّـٰلِمِينَ",
+      "francais": "Et Dû'n-Nûn (Jonas) quand il partit, irrité. Il pensa que Nous N'allions pas l'éprouver. Puis il fit, dans les ténèbres, l'appel que voici: «Pas de divinité à part Toi! Pureté à Toi! J'ai été vraiment du nombre des injustes»"
+    },
+    {
+      "jour": 245,
+      "type": "hadith",
+      "texte": "La meilleure des aumônes est celle faite quand on est en bonne santé et qu'on craint la pauvreté.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 246,
+      "type": "coran",
+      "ref": "39:53",
+      "arabe": "۞قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
+      "francais": "Dis: «O Mes serviteurs qui avez commis des excès à votre propre détriment, ne désespérez pas de la miséricorde d'Allah. Car Allah pardonne tous les péchés. Oui, c'est Lui le Pardonneur, le Très Miséricordieux"
+    },
+    {
+      "jour": 247,
+      "type": "hadith",
+      "texte": "Celui qui ne fait pas miséricorde aux gens, Allah ne lui fait pas miséricorde.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 248,
+      "type": "coran",
+      "ref": "3:8",
+      "arabe": "رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ",
+      "francais": "«Seigneur! Ne laisse pas dévier nos cœurs après que Tu nous aies guidés; et accorde-nous Ta miséricorde. C'est Toi, certes, le Grand Donateur"
+    },
+    {
+      "jour": 249,
+      "type": "coran",
+      "ref": "73:8",
+      "arabe": "وَٱذۡكُرِ ٱسۡمَ رَبِّكَ وَتَبَتَّلۡ إِلَيۡهِ تَبۡتِيلٗا",
+      "francais": "Et rappelle-toi le nom de ton Seigneur et consacre-toi totalement à Lui"
+    },
+    {
+      "jour": 250,
+      "type": "reflexion",
+      "texte": "Tu n'as pas à tout contrôler ; fais ta part, confie le reste."
+    },
+    {
+      "jour": 251,
+      "type": "reflexion",
+      "texte": "Le regard des gens est une prison ; vivre pour Allah seul est une liberté."
+    },
+    {
+      "jour": 252,
+      "type": "hadith",
+      "texte": "Le fort n'est pas celui qui terrasse les gens ; le fort est celui qui se maîtrise dans la colère.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 253,
+      "type": "coran",
+      "ref": "94:6",
+      "arabe": "إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا",
+      "francais": "A côté de la difficulté est, certes, une facilité"
+    },
+    {
+      "jour": 254,
+      "type": "coran",
+      "ref": "64:11",
+      "arabe": "مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذۡنِ ٱللَّهِۗ وَمَن يُؤۡمِنۢ بِٱللَّهِ يَهۡدِ قَلۡبَهُۥۚ وَٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+      "francais": "Nul malheur n'atteint [l'homme] que par la permission d'Allah. Et quiconque croit en Allah, [Allah] guide son cœur. Allah est Omniscient"
+    },
+    {
+      "jour": 255,
+      "type": "reflexion",
+      "texte": "Un cœur reconnaissant ne manque de rien."
+    },
+    {
+      "jour": 256,
+      "type": "coran",
+      "ref": "28:77",
+      "arabe": "وَٱبۡتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلۡأٓخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنۡيَاۖ وَأَحۡسِن كَمَآ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُفۡسِدِينَ",
+      "francais": "Et recherche à travers ce qu'Allah t'a donné, la Demeure dernière. Et n'oublie pas ta part en cette vie. Et sois bienfaisant comme Allah a été bienfaisant envers toi. Et ne recherche pas la corruption sur terre. Car Allah n'aime point les corrupteurs»"
+    },
+    {
+      "jour": 257,
+      "type": "reflexion",
+      "texte": "Un petit acte constant vaut mieux qu'un grand élan sans lendemain."
+    },
+    {
+      "jour": 258,
+      "type": "hadith",
+      "texte": "N'est pas croyant celui qui se rassasie pendant que son voisin a faim à ses côtés.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 259,
+      "type": "coran",
+      "ref": "93:5",
+      "arabe": "وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ",
+      "francais": "Ton Seigneur t'accordera certes [Ses faveurs], et alors tu seras satisfait"
+    },
+    {
+      "jour": 260,
+      "type": "hadith",
+      "texte": "Les meilleurs d'entre vous sont les meilleurs envers leur famille.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 261,
+      "type": "coran",
+      "ref": "55:60",
+      "arabe": "هَلۡ جَزَآءُ ٱلۡإِحۡسَٰنِ إِلَّا ٱلۡإِحۡسَٰنُ",
+      "francais": "Y a-t-il d'autre récompense pour le bien, que le bien"
+    },
+    {
+      "jour": 262,
+      "type": "coran",
+      "ref": "53:39",
+      "arabe": "وَأَن لَّيۡسَ لِلۡإِنسَٰنِ إِلَّا مَا سَعَىٰ",
+      "francais": "et qu'en vérité, l'homme n'obtient que [le fruit] de ses efforts"
+    },
+    {
+      "jour": 263,
+      "type": "hadith",
+      "texte": "Crains l'invocation de l'opprimé, car il n'y a pas de voile entre elle et Allah.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 264,
+      "type": "coran",
+      "ref": "31:17",
+      "arabe": "يَٰبُنَيَّ أَقِمِ ٱلصَّلَوٰةَ وَأۡمُرۡ بِٱلۡمَعۡرُوفِ وَٱنۡهَ عَنِ ٱلۡمُنكَرِ وَٱصۡبِرۡ عَلَىٰ مَآ أَصَابَكَۖ إِنَّ ذَٰلِكَ مِنۡ عَزۡمِ ٱلۡأُمُورِ",
+      "francais": "O mon enfant accomplis la Salât, commande le convenable, interdis le blâmable et endure ce qui t'arrive avec patience. Telle est la résolution à prendre dans toute entreprise"
+    },
+    {
+      "jour": 265,
+      "type": "coran",
+      "ref": "2:286",
+      "arabe": "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+      "francais": "Allah n'impose à aucune âme une charge supérieure à sa capacité. Elle sera récompensée du bien qu'elle aura fait, punie du mal qu'elle aura fait. Seigneur, ne nous châtie pas s'il nous arrive d'oublier ou de commettre une erreur. Seigneur! Ne nous charge pas d'un fardeau lourd comme Tu as chargé ceux qui vécurent avant nous. Seigneur! Ne nous impose pas ce que nous ne pouvons supporter, efface nos fautes, pardonne-nous et fais nous miséricorde. Tu es Notre Maître, accorde-nous donc la victoire sur les peuples infidèles"
+    },
+    {
+      "jour": 266,
+      "type": "reflexion",
+      "texte": "Aujourd'hui suffit à aujourd'hui ; ne porte pas d'avance le poids de demain."
+    },
+    {
+      "jour": 267,
+      "type": "reflexion",
+      "texte": "Avant de parler, demande-toi : est-ce vrai, utile, bienveillant ?"
+    },
+    {
+      "jour": 268,
+      "type": "reflexion",
+      "texte": "La gratitude transforme ce que tu as en « assez »."
+    },
+    {
+      "jour": 269,
+      "type": "coran",
+      "ref": "87:14",
+      "arabe": "قَدۡ أَفۡلَحَ مَن تَزَكَّىٰ",
+      "francais": "Réussit, certes, celui qui se purifie"
+    },
+    {
+      "jour": 270,
+      "type": "coran",
+      "ref": "103:3",
+      "arabe": "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ",
+      "francais": "sauf ceux qui croient et accomplissent les bonnes œuvres, s'enjoignent mutuellement la vérité et s'enjoignent mutuellement l'endurance"
+    },
+    {
+      "jour": 271,
+      "type": "reflexion",
+      "texte": "La vraie force, c'est de se maîtriser quand on a le pouvoir de blesser."
+    },
+    {
+      "jour": 272,
+      "type": "coran",
+      "ref": "16:128",
+      "arabe": "إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَواْ وَّٱلَّذِينَ هُم مُّحۡسِنُونَ",
+      "francais": "Certes, Allah est avec ceux qui [L'] ont craint avec piété et ceux qui sont bienfaisants"
+    },
+    {
+      "jour": 273,
+      "type": "coran",
+      "ref": "41:34",
+      "arabe": "وَلَا تَسۡتَوِي ٱلۡحَسَنَةُ وَلَا ٱلسَّيِّئَةُۚ ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ",
+      "francais": "La bonne action et la mauvaise ne sont pas pareilles. Repousse (le mal) par ce qui est meilleur; et voilà que celui avec qui tu avais une animosité devient tel un ami chaleureux"
+    },
+    {
+      "jour": 274,
+      "type": "reflexion",
+      "texte": "Tends la main aux tiens avant que l'orgueil ne ferme la porte."
+    },
+    {
+      "jour": 275,
+      "type": "reflexion",
+      "texte": "La paix ne vient pas d'avoir plus, mais de désirer moins."
+    },
+    {
+      "jour": 276,
+      "type": "reflexion",
+      "texte": "Compare-toi à celui que tu étais hier, pas aux autres aujourd'hui."
+    },
+    {
+      "jour": 277,
+      "type": "reflexion",
+      "texte": "Reviens, encore et encore : la porte du retour ne se ferme jamais."
+    },
+    {
+      "jour": 278,
+      "type": "hadith",
+      "texte": "Facilitez et ne rendez pas les choses difficiles ; annoncez la bonne nouvelle et ne repoussez pas les gens.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 279,
+      "type": "hadith",
+      "texte": "Personne ne mange de meilleure nourriture que celle qu'il gagne du travail de ses mains.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 280,
+      "type": "coran",
+      "ref": "3:173",
+      "arabe": "ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ",
+      "francais": "Certes ceux auxquels l'on disait: «Les gens se sont rassemblés contre vous; craignez-les» - cela accrut leur foi - et ils dirent: «Allah nous suffit; Il est notre meilleur garant»"
+    },
+    {
+      "jour": 281,
+      "type": "reflexion",
+      "texte": "Donne, et tu sentiras que c'est toi qui te libères."
+    },
+    {
+      "jour": 282,
+      "type": "hadith",
+      "texte": "Quiconque soulage un croyant d'une détresse, Allah le soulagera d'une détresse au Jour de la résurrection.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 283,
+      "type": "reflexion",
+      "texte": "Ce que tu poursuis sans fin ne te remplira jamais ; ce qui comble le cœur est ailleurs."
+    },
+    {
+      "jour": 284,
+      "type": "coran",
+      "ref": "2:186",
+      "arabe": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ",
+      "francais": "Et quand Mes serviteurs t'interrogent sur Moi.. alors Je suis tout proche: Je réponds à l'appel de celui qui Me prie quand il Me prie. Qu'ils répondent à Mon appel, et qu'ils croient en Moi, afin qu'ils soient bien guidés"
+    },
+    {
+      "jour": 285,
+      "type": "coran",
+      "ref": "31:18",
+      "arabe": "وَلَا تُصَعِّرۡ خَدَّكَ لِلنَّاسِ وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٖ",
+      "francais": "Et ne détourne pas ton visage des hommes, et ne foule pas la terre avec arrogance: car Allah n'aime pas le présomptueux plein de gloriole"
+    },
+    {
+      "jour": 286,
+      "type": "coran",
+      "ref": "89:28",
+      "arabe": "ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةٗ مَّرۡضِيَّةٗ",
+      "francais": "retourne vers ton Seigneur, satisfaite et agréée"
+    },
+    {
+      "jour": 287,
+      "type": "hadith",
+      "texte": "Crains Allah où que tu sois, fais suivre la mauvaise action d'une bonne qui l'effacera, et traite les gens avec un bon caractère.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 288,
+      "type": "coran",
+      "ref": "25:74",
+      "arabe": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبۡ لَنَا مِنۡ أَزۡوَٰجِنَا وَذُرِّيَّـٰتِنَا قُرَّةَ أَعۡيُنٖ وَٱجۡعَلۡنَا لِلۡمُتَّقِينَ إِمَامًا",
+      "francais": "et qui disent: «Seigneur, donne-nous, en nos épouses et nos descendants, la joie des yeux, et fais de nous un guide pour les pieux»"
+    },
+    {
+      "jour": 289,
+      "type": "coran",
+      "ref": "3:134",
+      "arabe": "ٱلَّذِينَ يُنفِقُونَ فِي ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلۡكَٰظِمِينَ ٱلۡغَيۡظَ وَٱلۡعَافِينَ عَنِ ٱلنَّاسِۗ وَٱللَّهُ يُحِبُّ ٱلۡمُحۡسِنِينَ",
+      "francais": "qui dépensent dans l'aisance et dans l'adversité, qui dominent leur rage et pardonnent à autrui - car Allah aime les bienfaisants"
+    },
+    {
+      "jour": 290,
+      "type": "coran",
+      "ref": "18:24",
+      "arabe": "إِلَّآ أَن يَشَآءَ ٱللَّهُۚ وَٱذۡكُر رَّبَّكَ إِذَا نَسِيتَ وَقُلۡ عَسَىٰٓ أَن يَهۡدِيَنِ رَبِّي لِأَقۡرَبَ مِنۡ هَٰذَا رَشَدٗا",
+      "francais": "sans ajouter: «Si Allah le veut», et invoque ton Seigneur quand tu oublies et dis: «Je souhaite que mon Seigneur me guide et me mène plus près de ce qui est correct»"
+    },
+    {
+      "jour": 291,
+      "type": "reflexion",
+      "texte": "Tu es ce que tu répètes ; choisis tes habitudes avec soin."
+    },
+    {
+      "jour": 292,
+      "type": "reflexion",
+      "texte": "Sois doux : la douceur n'enlève jamais sa beauté à une chose."
+    },
+    {
+      "jour": 293,
+      "type": "coran",
+      "ref": "40:60",
+      "arabe": "وَقَالَ رَبُّكُمُ ٱدۡعُونِيٓ أَسۡتَجِبۡ لَكُمۡۚ إِنَّ ٱلَّذِينَ يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِي سَيَدۡخُلُونَ جَهَنَّمَ دَاخِرِينَ",
+      "francais": "Et votre Seigneur dit: «Appelez-Moi, Je vous répondrai. Ceux qui, par orgueil, se refusent à M'adorer entreront bientôt dans l'Enfer, humiliés»"
+    },
+    {
+      "jour": 294,
+      "type": "coran",
+      "ref": "99:8",
+      "arabe": "وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ",
+      "francais": "et quiconque fait un mal fût-ce du poids d'un atome, le verra"
+    },
+    {
+      "jour": 295,
+      "type": "coran",
+      "ref": "99:7",
+      "arabe": "فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ",
+      "francais": "Quiconque fait un bien fût-ce du poids d'un atome, le verra"
+    },
+    {
+      "jour": 296,
+      "type": "hadith",
+      "texte": "Le croyant n'est pas médisant, ni maudisseur, ni grossier, ni obscène.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 297,
+      "type": "reflexion",
+      "texte": "Chaque jour est une page vierge : que vas-tu y écrire ?"
+    },
+    {
+      "jour": 298,
+      "type": "coran",
+      "ref": "29:69",
+      "arabe": "وَٱلَّذِينَ جَٰهَدُواْ فِينَا لَنَهۡدِيَنَّهُمۡ سُبُلَنَاۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلۡمُحۡسِنِينَ",
+      "francais": "Et quant à ceux qui luttent pour Notre cause, Nous les guiderons certes sur Nos sentiers. Allah est en vérité avec les bienfaisants"
+    },
+    {
+      "jour": 299,
+      "type": "hadith",
+      "texte": "La propreté est une moitié de la foi.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 300,
+      "type": "coran",
+      "ref": "2:152",
+      "arabe": "فَٱذۡكُرُونِيٓ أَذۡكُرۡكُمۡ وَٱشۡكُرُواْ لِي وَلَا تَكۡفُرُونِ",
+      "francais": "Souvenez-vous de Moi donc. Je vous récompenserai. Remerciez-Moi et ne soyez pas ingrats envers Moi"
+    },
+    {
+      "jour": 301,
+      "type": "reflexion",
+      "texte": "Le repentir n'assombrit pas le cœur ; c'est l'oubli qui le ternit."
+    },
+    {
+      "jour": 302,
+      "type": "coran",
+      "ref": "3:159",
+      "arabe": "فَبِمَا رَحۡمَةٖ مِّنَ ٱللَّهِ لِنتَ لَهُمۡۖ وَلَوۡ كُنتَ فَظًّا غَلِيظَ ٱلۡقَلۡبِ لَٱنفَضُّواْ مِنۡ حَوۡلِكَۖ فَٱعۡفُ عَنۡهُمۡ وَٱسۡتَغۡفِرۡ لَهُمۡ وَشَاوِرۡهُمۡ فِي ٱلۡأَمۡرِۖ فَإِذَا عَزَمۡتَ فَتَوَكَّلۡ عَلَى ٱللَّهِۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَوَكِّلِينَ",
+      "francais": "C'est par quelque miséricorde de la part d'Allah que tu (Muhammad) as été si doux envers eux! Mais si tu étais rude, au cœur dur, ils se seraient enfuis de ton entourage. Pardonne-leur donc, et implore pour eux le pardon (d'Allah). Et consulte-les à propos des affaires; puis une fois que tu t'es décidé, confie-toi donc à Allah, Allah aime, en vérité, ceux qui Lui font confiance"
+    },
+    {
+      "jour": 303,
+      "type": "reflexion",
+      "texte": "Ce que tu fais en secret façonne qui tu es en public."
+    },
+    {
+      "jour": 304,
+      "type": "reflexion",
+      "texte": "Ton cœur est un miroir : ce que tu nourris s'y reflète."
+    },
+    {
+      "jour": 305,
+      "type": "coran",
+      "ref": "6:162",
+      "arabe": "قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+      "francais": "Dis: «En vérité, ma Salât, mes actes de dévotion, ma vie et ma mort appartiennent à Allah, Seigneur de l'Univers"
+    },
+    {
+      "jour": 306,
+      "type": "hadith",
+      "texte": "Fais partie des gens du milieu : ni excès, ni négligence.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 307,
+      "type": "coran",
+      "ref": "3:139",
+      "arabe": "وَلَا تَهِنُواْ وَلَا تَحۡزَنُواْ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ إِن كُنتُم مُّؤۡمِنِينَ",
+      "francais": "Ne vous laissez pas battre, ne vous affligez pas alors que vous êtes les supérieurs, si vous êtes de vrais croyants"
+    },
+    {
+      "jour": 308,
+      "type": "hadith",
+      "texte": "Allah est doux et aime la douceur en toute chose.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 309,
+      "type": "coran",
+      "ref": "31:19",
+      "arabe": "وَٱقۡصِدۡ فِي مَشۡيِكَ وَٱغۡضُضۡ مِن صَوۡتِكَۚ إِنَّ أَنكَرَ ٱلۡأَصۡوَٰتِ لَصَوۡتُ ٱلۡحَمِيرِ",
+      "francais": "Sois modeste dans ta démarche, et baisse ta voix, car la plus détestée des voix, c'est bien la voix des ânes»"
+    },
+    {
+      "jour": 310,
+      "type": "coran",
+      "ref": "17:24",
+      "arabe": "وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا",
+      "francais": "et par miséricorde, abaisse pour eux l'aile de l'humilité, et dis: «O mon Seigneur, fais-leur, à tous deux, miséricorde comme ils m'ont élevé tout petit»"
+    },
+    {
+      "jour": 311,
+      "type": "hadith",
+      "texte": "Le meilleur d'entre vous est celui dont on espère le bien et dont on est à l'abri du mal.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 312,
+      "type": "coran",
+      "ref": "14:7",
+      "arabe": "وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٞ",
+      "francais": "Et lorsque votre Seigneur proclama: «Si vous êtes reconnaissants, très certainement J'augmenterai [Mes bienfaits] pour vous. Mais si vous êtes ingrats, Mon châtiment sera terrible»"
+    },
+    {
+      "jour": 313,
+      "type": "reflexion",
+      "texte": "Ton temps est ta vie : à quoi le donnes-tu ?"
+    },
+    {
+      "jour": 314,
+      "type": "coran",
+      "ref": "2:155",
+      "arabe": "وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّـٰبِرِينَ",
+      "francais": "Très certainement, Nous vous éprouverons par un peu de peur, de faim et de diminution de biens, de personnes et de fruits. Et fais la bonne annonce aux endurants"
+    },
+    {
+      "jour": 315,
+      "type": "hadith",
+      "texte": "Fait partie de la beauté de l'islam d'une personne qu'elle délaisse ce qui ne la concerne pas.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 316,
+      "type": "hadith",
+      "texte": "Allie-toi à la patience dans l'épreuve : c'est au premier choc qu'elle compte.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 317,
+      "type": "coran",
+      "ref": "9:119",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَكُونُواْ مَعَ ٱلصَّـٰدِقِينَ",
+      "francais": "O vous qui croyez! Craignez Allah et soyez avec les véridiques"
+    },
+    {
+      "jour": 318,
+      "type": "coran",
+      "ref": "13:28",
+      "arabe": "ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ",
+      "francais": "ceux qui ont cru, et dont les cœurs se tranquillisent à l'évocation d'Allah». Certes, c'est par l'évocation d'Allah que les cœurs se tranquillisent"
+    },
+    {
+      "jour": 319,
+      "type": "hadith",
+      "texte": "Une bonne parole est une aumône.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 320,
+      "type": "hadith",
+      "texte": "Sourire au visage de ton frère est une aumône.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 321,
+      "type": "hadith",
+      "texte": "Quiconque emprunte un chemin en quête de savoir, Allah lui facilite par là un chemin vers le Paradis.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 322,
+      "type": "coran",
+      "ref": "94:5",
+      "arabe": "فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا",
+      "francais": "A côté de la difficulté est, certes, une facilité"
+    },
+    {
+      "jour": 323,
+      "type": "reflexion",
+      "texte": "La modération est une force tranquille ; l'excès, une faim sans fin."
+    },
+    {
+      "jour": 324,
+      "type": "coran",
+      "ref": "89:27",
+      "arabe": "يَـٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ",
+      "francais": "«O toi, âme apaisée"
+    },
+    {
+      "jour": 325,
+      "type": "reflexion",
+      "texte": "Le cœur se nettoie comme on polit un miroir : un peu, chaque jour."
+    },
+    {
+      "jour": 326,
+      "type": "hadith",
+      "texte": "La vraie richesse n'est pas l'abondance des biens ; la richesse, c'est celle de l'âme.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 327,
+      "type": "coran",
+      "ref": "65:2",
+      "arabe": "فَإِذَا بَلَغۡنَ أَجَلَهُنَّ فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ فَارِقُوهُنَّ بِمَعۡرُوفٖ وَأَشۡهِدُواْ ذَوَيۡ عَدۡلٖ مِّنكُمۡ وَأَقِيمُواْ ٱلشَّهَٰدَةَ لِلَّهِۚ ذَٰلِكُمۡ يُوعَظُ بِهِۦ مَن كَانَ يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مَخۡرَجٗا",
+      "francais": "Puis quand elles atteignent le terme prescrit, retenez-les de façon convenable, ou séparez-vous d'elles de façon convenable; et prenez deux hommes intègres parmi vous comme témoins. Et acquittez-vous du témoignage envers Allah. Voilà ce à quoi est exhorté celui qui croit en Allah et au Jour dernier. Et quiconque craint Allah, Il Lui donnera une issue favorable"
+    },
+    {
+      "jour": 328,
+      "type": "coran",
+      "ref": "93:4",
+      "arabe": "وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ",
+      "francais": "La vie dernière t'est, certes, meilleure que la vie présente"
+    },
+    {
+      "jour": 329,
+      "type": "hadith",
+      "texte": "Celui qui ne remercie pas les gens ne remercie pas Allah.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 330,
+      "type": "reflexion",
+      "texte": "Le silence t'épargne plus de regrets que la parole ne t'apporte de gains."
+    },
+    {
+      "jour": 331,
+      "type": "hadith",
+      "texte": "Le meilleur trésor de l'homme est une langue qui se souvient d'Allah et un cœur reconnaissant.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 332,
+      "type": "hadith",
+      "texte": "Les meilleurs des gens sont les plus utiles aux gens.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 333,
+      "type": "hadith",
+      "texte": "Les miséricordieux, le Tout-Miséricordieux leur fait miséricorde : soyez miséricordieux envers ceux qui sont sur terre.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 334,
+      "type": "coran",
+      "ref": "49:13",
+      "arabe": "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقۡنَٰكُم مِّن ذَكَرٖ وَأُنثَىٰ وَجَعَلۡنَٰكُمۡ شُعُوبٗا وَقَبَآئِلَ لِتَعَارَفُوٓاْۚ إِنَّ أَكۡرَمَكُمۡ عِندَ ٱللَّهِ أَتۡقَىٰكُمۡۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٞ",
+      "francais": "O hommes! Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des nations et des tribus, pour que vous vous entre-connaissiez. Le plus noble d'entre vous, auprès d'Allah, est le plus pieux. Allah est certes Omniscient et Grand Connaisseur"
+    },
+    {
+      "jour": 335,
+      "type": "reflexion",
+      "texte": "On ne perd jamais à pardonner ; la rancune ne pèse que sur celui qui la porte."
+    },
+    {
+      "jour": 336,
+      "type": "reflexion",
+      "texte": "Fais le bien sans témoin : c'est là que se mesure ta sincérité."
+    },
+    {
+      "jour": 337,
+      "type": "coran",
+      "ref": "20:124",
+      "arabe": "وَمَنۡ أَعۡرَضَ عَن ذِكۡرِي فَإِنَّ لَهُۥ مَعِيشَةٗ ضَنكٗا وَنَحۡشُرُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ أَعۡمَىٰ",
+      "francais": "Et quiconque se détourne de Mon Rappel, mènera certes, une vie pleine de gêne, et le Jour de la Résurrection Nous l'amènerons aveugle au rassemblement»"
+    },
+    {
+      "jour": 338,
+      "type": "coran",
+      "ref": "103:2",
+      "arabe": "إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ",
+      "francais": "L'homme est certes, en perdition"
+    },
+    {
+      "jour": 339,
+      "type": "coran",
+      "ref": "25:63",
+      "arabe": "وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا وَإِذَا خَاطَبَهُمُ ٱلۡجَٰهِلُونَ قَالُواْ سَلَٰمٗا",
+      "francais": "Les serviteurs du Tout Miséricordieux sont ceux qui marchent humblement sur terre, qui, lorsque les ignorants s'adressent à eux, disent: «Paix»"
+    },
+    {
+      "jour": 340,
+      "type": "hadith",
+      "texte": "Les actions ne valent que par leurs intentions, et chacun n'aura que ce qu'il a eu l'intention de faire.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 341,
+      "type": "reflexion",
+      "texte": "La meilleure réponse à une offense est souvent un bienfait."
+    },
+    {
+      "jour": 342,
+      "type": "reflexion",
+      "texte": "Ce qui te dérange chez les autres est souvent ce que tu dois corriger en toi."
+    },
+    {
+      "jour": 343,
+      "type": "hadith",
+      "texte": "Aucun de vous ne croit vraiment tant qu'il n'aime pas pour son frère ce qu'il aime pour lui-même.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 344,
+      "type": "coran",
+      "ref": "2:153",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+      "francais": "O les croyants! Cherchez secours dans l'endurance et la Salât. Car Allah est avec ceux qui sont endurants"
+    },
+    {
+      "jour": 345,
+      "type": "reflexion",
+      "texte": "La patience n'efface pas la douleur, mais elle t'empêche d'être dirigé par elle."
+    },
+    {
+      "jour": 346,
+      "type": "coran",
+      "ref": "16:97",
+      "arabe": "مَنۡ عَمِلَ صَٰلِحٗا مِّن ذَكَرٍ أَوۡ أُنثَىٰ وَهُوَ مُؤۡمِنٞ فَلَنُحۡيِيَنَّهُۥ حَيَوٰةٗ طَيِّبَةٗۖ وَلَنَجۡزِيَنَّهُمۡ أَجۡرَهُم بِأَحۡسَنِ مَا كَانُواْ يَعۡمَلُونَ",
+      "francais": "Quiconque, mâle ou femelle, fait une bonne œuvre tout en étant croyant, Nous lui ferons vivre une bonne vie. Et Nous les récompenserons, certes, en fonction des meilleures de leurs actions"
+    },
+    {
+      "jour": 347,
+      "type": "coran",
+      "ref": "65:3",
+      "arabe": "وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٖ قَدۡرٗا",
+      "francais": "et lui accordera Ses dons par [des moyens] sur lesquels il ne comptait pas. Et quiconque place sa confiance en Allah, Il [Allah] lui suffit. Allah atteint ce qu'Il Se propose, et Allah a assigné une mesure à chaque chose"
+    },
+    {
+      "jour": 348,
+      "type": "coran",
+      "ref": "93:3",
+      "arabe": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+      "francais": "Ton Seigneur ne t'a ni abandonné, ni détesté"
+    },
+    {
+      "jour": 349,
+      "type": "reflexion",
+      "texte": "L'envie te punit avant de punir quiconque."
+    },
+    {
+      "jour": 350,
+      "type": "coran",
+      "ref": "42:43",
+      "arabe": "وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنۡ عَزۡمِ ٱلۡأُمُورِ",
+      "francais": "Et celui qui endure et pardonne, cela en vérité, fait partie des bonnes dispositions et de la résolution dans les affaires"
+    },
+    {
+      "jour": 351,
+      "type": "hadith",
+      "texte": "Souris, donne, pardonne : ce sont des portes du bien à la portée de tous.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 352,
+      "type": "coran",
+      "ref": "2:45",
+      "arabe": "وَٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ",
+      "francais": "Et cherchez secours dans l'endurance et la salât: certes, la Salât est une lourde obligation, sauf pour les humbles"
+    },
+    {
+      "jour": 353,
+      "type": "hadith",
+      "texte": "Que celui qui croit en Allah et au Jour dernier dise du bien ou se taise.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 354,
+      "type": "coran",
+      "ref": "49:12",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱجۡتَنِبُواْ كَثِيرٗا مِّنَ ٱلظَّنِّ إِنَّ بَعۡضَ ٱلظَّنِّ إِثۡمٞۖ وَلَا تَجَسَّسُواْ وَلَا يَغۡتَب بَّعۡضُكُم بَعۡضًاۚ أَيُحِبُّ أَحَدُكُمۡ أَن يَأۡكُلَ لَحۡمَ أَخِيهِ مَيۡتٗا فَكَرِهۡتُمُوهُۚ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ تَوَّابٞ رَّحِيمٞ",
+      "francais": "O vous qui avez cru! Evitez de trop conjecturer [sur autrui] car une partie des conjectures est péché. Et n'espionnez pas; et ne médisez pas les uns des autres. L'un de vous aimerait-il manger la chair de son frère mort? (Non!) vous en aurez horreur. Et craignez Allah. Car Allah est Grand Accueillant au repentir, Très Miséricordieux"
+    },
+    {
+      "jour": 355,
+      "type": "coran",
+      "ref": "11:88",
+      "arabe": "قَالَ يَٰقَوۡمِ أَرَءَيۡتُمۡ إِن كُنتُ عَلَىٰ بَيِّنَةٖ مِّن رَّبِّي وَرَزَقَنِي مِنۡهُ رِزۡقًا حَسَنٗاۚ وَمَآ أُرِيدُ أَنۡ أُخَالِفَكُمۡ إِلَىٰ مَآ أَنۡهَىٰكُمۡ عَنۡهُۚ إِنۡ أُرِيدُ إِلَّا ٱلۡإِصۡلَٰحَ مَا ٱسۡتَطَعۡتُۚ وَمَا تَوۡفِيقِيٓ إِلَّا بِٱللَّهِۚ عَلَيۡهِ تَوَكَّلۡتُ وَإِلَيۡهِ أُنِيبُ",
+      "francais": "Il dit: «O mon peuple, voyez-vous si je me base sur une preuve évidente émanant de mon Seigneur, et s'Il m'attribue de Sa part une excellente donation?... Je ne veux nullement faire ce que je vous interdis. Je ne veux que la réforme, autant que je le puis. Et ma réussite ne dépend que d'Allah. En Lui je place ma confiance, et c'est vers Lui que je reviens repentant"
+    },
+    {
+      "jour": 356,
+      "type": "hadith",
+      "texte": "La pudeur n'apporte que du bien.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 357,
+      "type": "coran",
+      "ref": "13:11",
+      "arabe": "لَهُۥ مُعَقِّبَٰتٞ مِّنۢ بَيۡنِ يَدَيۡهِ وَمِنۡ خَلۡفِهِۦ يَحۡفَظُونَهُۥ مِنۡ أَمۡرِ ٱللَّهِۗ إِنَّ ٱللَّهَ لَا يُغَيِّرُ مَا بِقَوۡمٍ حَتَّىٰ يُغَيِّرُواْ مَا بِأَنفُسِهِمۡۗ وَإِذَآ أَرَادَ ٱللَّهُ بِقَوۡمٖ سُوٓءٗا فَلَا مَرَدَّ لَهُۥۚ وَمَا لَهُم مِّن دُونِهِۦ مِن وَالٍ",
+      "francais": "Il [l'homme] a par devant lui et derrière lui des Anges qui se relaient et qui veillent sur lui par ordre d'Allah. En vérité, Allah ne modifie point l'état d'un peuple, tant que les [individus qui le composent] ne modifient pas ce qui est en eux-mêmes. Et lorsqu'Allah veut [infliger] un mal à un peuple, nul ne peut le repousser: ils n'ont en dehors de Lui aucun protecteur"
+    },
+    {
+      "jour": 358,
+      "type": "coran",
+      "ref": "16:90",
+      "arabe": "۞إِنَّ ٱللَّهَ يَأۡمُرُ بِٱلۡعَدۡلِ وَٱلۡإِحۡسَٰنِ وَإِيتَآيِٕ ذِي ٱلۡقُرۡبَىٰ وَيَنۡهَىٰ عَنِ ٱلۡفَحۡشَآءِ وَٱلۡمُنكَرِ وَٱلۡبَغۡيِۚ يَعِظُكُمۡ لَعَلَّكُمۡ تَذَكَّرُونَ",
+      "francais": "Certes, Allah commande l'équité, la bienfaisance et l'assistance aux proches. Et Il interdit la turpitude, l'acte répréhensible et la rébellion. Il vous exhorte afin que vous vous souveniez"
+    },
+    {
+      "jour": 359,
+      "type": "hadith",
+      "texte": "Les actes les plus aimés d'Allah sont les plus constants, même s'ils sont petits.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 360,
+      "type": "hadith",
+      "texte": "Donne au travailleur son salaire avant que sa sueur ne sèche.",
+      "source": "Hadith",
+      "a_verifier": true
+    },
+    {
+      "jour": 361,
+      "type": "coran",
+      "ref": "9:51",
+      "arabe": "قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+      "francais": "Dis: «Rien ne nous atteindra, en dehors de ce qu'Allah a prescrit pour nous. Il est notre Protecteur. C'est en Allah que les croyants doivent mettre leur confiance»"
+    },
+    {
+      "jour": 362,
+      "type": "coran",
+      "ref": "50:16",
+      "arabe": "وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ",
+      "francais": "Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire"
+    },
+    {
+      "jour": 363,
+      "type": "coran",
+      "ref": "9:40",
+      "arabe": "إِلَّا تَنصُرُوهُ فَقَدۡ نَصَرَهُ ٱللَّهُ إِذۡ أَخۡرَجَهُ ٱلَّذِينَ كَفَرُواْ ثَانِيَ ٱثۡنَيۡنِ إِذۡ هُمَا فِي ٱلۡغَارِ إِذۡ يَقُولُ لِصَٰحِبِهِۦ لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَاۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيۡهِ وَأَيَّدَهُۥ بِجُنُودٖ لَّمۡ تَرَوۡهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُواْ ٱلسُّفۡلَىٰۗ وَكَلِمَةُ ٱللَّهِ هِيَ ٱلۡعُلۡيَاۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+      "francais": "Si vous ne lui portez pas secours... Allah l'a déjà secouru, lorsque ceux qui avaient mécru l'avaient banni, deuxième de deux. Quand ils étaient dans la grotte et qu'il disait à son compagnon: «Ne t'afflige pas, car Allah est avec nous.» Allah fit alors descendre sur Lui Sa sérénité «Sa sakîna» et le soutint de soldats (Anges) que vous ne voyiez pas, et Il abaissa ainsi la parole des mécréants, tandis que la parole d'Allah eut le dessus. Et Allah est Puissant et Sage"
+    },
+    {
+      "jour": 364,
+      "type": "coran",
+      "ref": "3:200",
+      "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱصۡبِرُواْ وَصَابِرُواْ وَرَابِطُواْ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُفۡلِحُونَ",
+      "francais": "O les croyants! Soyez endurants. Incitez-vous à l'endurance. Luttez constamment (contre l'ennemi) et craignez Allah, afin que vous réussissiez"
+    },
+    {
+      "jour": 365,
+      "type": "hadith",
+      "texte": "Ne sera pas reçu au Paradis celui dont le voisin n'est pas à l'abri de ses nuisances.",
+      "source": "Hadith",
+      "a_verifier": true
+    }
+  ]
+}

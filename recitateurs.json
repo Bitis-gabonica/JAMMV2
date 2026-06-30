@@ -1,0 +1,64 @@
+{
+  "_doc": {
+    "description": "Récitateurs pour la lecture audio verset par verset. Les 6 plus écoutés (style Muslim Pro).",
+    "cdn": "everyayah.com",
+    "url_template": "https://everyayah.com/data/{folder}/{SSS}{AAA}.mp3",
+    "regle_url": "SSS = numéro de sourate sur 3 chiffres (zéro devant), AAA = numéro de verset sur 3 chiffres. Ex: sourate 2, verset 5 -> 002005.mp3",
+    "exemple_dart": "final s = surah.toString().padLeft(3,'0'); final a = ayah.toString().padLeft(3,'0'); final url = 'https://everyayah.com/data/$folder/$s$a.mp3';",
+    "synchro": "Audio par verset = surlignage au niveau du verset SANS données de timing. Construire une playlist just_audio (ConcatenatingAudioSource) des URLs de la sourate, écouter currentIndexStream pour surligner/scroller.",
+    "cache_offline": "Utiliser LockCachingAudioSource de just_audio : streame puis garde le fichier sur disque (offline au 2e passage).",
+    "basmala": "everyayah propose un fichier SSS000.mp3 (Basmala avant la sourate, ex 002000.mp3). Le texte fourni ne compte pas la Basmala comme verset (sauf sourate 1). Tu peux jouer SSS000.mp3 en intro optionnelle, sinon commence à SSS001.mp3.",
+    "fallback_cdn": "Alternative fiable si besoin (CORS/uptime) : cdn.islamic.network/quran/audio/128/{edition}/{g}.mp3 où {g} est le numéro global du verset (champ 'g' dans coran/, 1..6236). Vérifier les identifiants d'édition avant usage.",
+    "licence": "Vérifier les conditions d'usage des récitations everyayah avant publication commerciale."
+  },
+  "recitateurs": [
+    {
+      "id": "alafasy",
+      "nom": "Mishary Rashid Alafasy",
+      "arabe": "مشاري راشد العفاسي",
+      "folder": "Alafasy_128kbps",
+      "bitrate": "128kbps",
+      "note": "Le plus écouté au monde, voix claire et posée. Recommandé par défaut."
+    },
+    {
+      "id": "sudais",
+      "nom": "Abdurrahman As-Sudais",
+      "arabe": "عبد الرحمن السديس",
+      "folder": "Abdurrahmaan_As-Sudais_192kbps",
+      "bitrate": "192kbps",
+      "note": "Imam de la Grande Mosquée de La Mecque, très populaire."
+    },
+    {
+      "id": "ghamdi",
+      "nom": "Saad Al-Ghamdi",
+      "arabe": "سعد الغامدي",
+      "folder": "Ghamadi_40kbps",
+      "bitrate": "40kbps",
+      "note": "Très apprécié pour la mémorisation. Seule qualité dispo sur everyayah: 40kbps."
+    },
+    {
+      "id": "muaiqly",
+      "nom": "Maher Al-Muaiqly",
+      "arabe": "ماهر المعيقلي",
+      "folder": "MaherAlMuaiqly128kbps",
+      "bitrate": "128kbps",
+      "note": "Imam de la Grande Mosquée, voix douce, très demandé."
+    },
+    {
+      "id": "shatri",
+      "nom": "Abu Bakr Al-Shatri",
+      "arabe": "أبو بكر الشاطري",
+      "folder": "Abu_Bakr_Ash-Shaatree_128kbps",
+      "bitrate": "128kbps",
+      "note": "Récitation mélodieuse et accessible."
+    },
+    {
+      "id": "husary",
+      "nom": "Mahmoud Khalil Al-Husary",
+      "arabe": "محمود خليل الحصري",
+      "folder": "Husary_128kbps",
+      "bitrate": "128kbps",
+      "note": "Référence classique du tajwid, idéal pour apprendre."
+    }
+  ]
+}

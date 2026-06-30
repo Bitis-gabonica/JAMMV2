@@ -1,0 +1,271 @@
+{
+  "_doc": {
+    "description": "Questions pour le journal (page Pensées). Faire tourner une question par jour. Mélange volontaire de légères et de profondes pour rester tenable. Le journal est PRIVÉ et jamais jugé : ce qui compte, c'est l'acte de se sonder, pas la 'bonne' réponse.",
+    "usage": "Filtrer par 'ton' (leger/moyen/profond) selon l'humeur du jour, ou faire défiler dans l'ordre. Certaines questions sont liées à une fiche de la bibliothèque (champ 'lien') pour nourrir la boucle d'introspection.",
+    "tons": "leger = facile, tourné vers le positif | moyen = demande un peu de recul | profond = introspection plus exigeante (à espacer)."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "ton": "leger",
+      "theme": "gratitude",
+      "texte": "Quelles sont trois choses pour lesquelles tu es reconnaissant aujourd'hui ?",
+      "lien": "shukr"
+    },
+    {
+      "id": 2,
+      "ton": "leger",
+      "theme": "gratitude",
+      "texte": "Quel petit moment t'a fait du bien aujourd'hui ?",
+      "lien": "shukr"
+    },
+    {
+      "id": 3,
+      "ton": "leger",
+      "theme": "positif",
+      "texte": "Quelle bonne action, même minuscule, as-tu faite aujourd'hui ?"
+    },
+    {
+      "id": 4,
+      "ton": "leger",
+      "theme": "positif",
+      "texte": "Qui t'a aidé récemment, et l'as-tu remercié ?",
+      "lien": "shukr"
+    },
+    {
+      "id": 5,
+      "ton": "leger",
+      "theme": "croissance",
+      "texte": "Quelle est une chose que tu aimerais améliorer cette semaine ?"
+    },
+    {
+      "id": 6,
+      "ton": "leger",
+      "theme": "bien-etre",
+      "texte": "Comment as-tu pris soin de ton corps aujourd'hui ?",
+      "lien": "moderation"
+    },
+    {
+      "id": 7,
+      "ton": "leger",
+      "theme": "liens",
+      "texte": "À qui pourrais-tu faire plaisir par un simple message aujourd'hui ?",
+      "lien": "silat_rahim"
+    },
+    {
+      "id": 8,
+      "ton": "moyen",
+      "theme": "coeur",
+      "texte": "Comment va ton cœur en ce moment, vraiment ?",
+      "lien": "ghafla"
+    },
+    {
+      "id": 9,
+      "ton": "moyen",
+      "theme": "colere",
+      "texte": "Qu'est-ce qui t'a contrarié aujourd'hui, et comment as-tu réagi ?",
+      "lien": "ghadab"
+    },
+    {
+      "id": 10,
+      "ton": "moyen",
+      "theme": "langue",
+      "texte": "As-tu dit aujourd'hui quelque chose que tu regrettes ?",
+      "lien": "lisan"
+    },
+    {
+      "id": 11,
+      "ton": "moyen",
+      "theme": "envie",
+      "texte": "As-tu ressenti de la jalousie aujourd'hui ? Envers quoi ?",
+      "lien": "hasad"
+    },
+    {
+      "id": 12,
+      "ton": "moyen",
+      "theme": "orgueil",
+      "texte": "As-tu eu du mal à reconnaître un tort aujourd'hui ?",
+      "lien": "kibr"
+    },
+    {
+      "id": 13,
+      "ton": "moyen",
+      "theme": "intention",
+      "texte": "Pour qui as-tu agi aujourd'hui : pour Allah, ou pour le regard des gens ?",
+      "lien": "riya"
+    },
+    {
+      "id": 14,
+      "ton": "moyen",
+      "theme": "patience",
+      "texte": "Quelle épreuve testes-tu ta patience en ce moment ?",
+      "lien": "sabr"
+    },
+    {
+      "id": 15,
+      "ton": "moyen",
+      "theme": "confiance",
+      "texte": "Qu'est-ce qui t'angoisse, et qu'est-ce qui dépend réellement de toi là-dedans ?",
+      "lien": "tawakkul"
+    },
+    {
+      "id": 16,
+      "ton": "moyen",
+      "theme": "croissance",
+      "texte": "Quelle habitude aimerais-tu changer, et quel premier petit pas peux-tu faire ?"
+    },
+    {
+      "id": 17,
+      "ton": "moyen",
+      "theme": "liens",
+      "texte": "Y a-t-il une relation que tu négliges en ce moment ?",
+      "lien": "silat_rahim"
+    },
+    {
+      "id": 18,
+      "ton": "moyen",
+      "theme": "pardon",
+      "texte": "Y a-t-il quelqu'un envers qui tu gardes de la rancune ?"
+    },
+    {
+      "id": 19,
+      "ton": "moyen",
+      "theme": "temps",
+      "texte": "Comment as-tu occupé ton temps aujourd'hui ? En es-tu satisfait ?",
+      "lien": "ghafla"
+    },
+    {
+      "id": 20,
+      "ton": "moyen",
+      "theme": "valeurs",
+      "texte": "As-tu agi aujourd'hui en accord avec ce que tu crois vraiment ?",
+      "lien": "sidq"
+    },
+    {
+      "id": 21,
+      "ton": "moyen",
+      "theme": "bien-etre",
+      "texte": "Qu'est-ce qui t'a apporté de la paix aujourd'hui ?"
+    },
+    {
+      "id": 22,
+      "ton": "moyen",
+      "theme": "croissance",
+      "texte": "Qu'as-tu appris aujourd'hui sur toi-même ?"
+    },
+    {
+      "id": 23,
+      "ton": "moyen",
+      "theme": "generosite",
+      "texte": "As-tu donné quelque chose aujourd'hui — du temps, de l'aide, de l'argent ?",
+      "lien": "hub_dunya"
+    },
+    {
+      "id": 24,
+      "ton": "moyen",
+      "theme": "emotions",
+      "texte": "Quelle émotion a dominé ta journée, et d'où venait-elle ?"
+    },
+    {
+      "id": 25,
+      "ton": "profond",
+      "theme": "sens",
+      "texte": "Si cette journée était la dernière, en serais-tu en paix ?"
+    },
+    {
+      "id": 26,
+      "ton": "profond",
+      "theme": "sens",
+      "texte": "Quel sens donnes-tu à ta vie en ce moment ?"
+    },
+    {
+      "id": 27,
+      "ton": "profond",
+      "theme": "soi",
+      "texte": "Quelle est la faute que tu répètes le plus souvent, et pourquoi crois-tu y revenir ?"
+    },
+    {
+      "id": 28,
+      "ton": "profond",
+      "theme": "soi",
+      "texte": "Quelle vérité sur toi-même évites-tu de regarder en face ?"
+    },
+    {
+      "id": 29,
+      "ton": "profond",
+      "theme": "pardon",
+      "texte": "Qu'est-ce que tu n'arrives pas à te pardonner, et que dirais-tu à un ami dans ta situation ?"
+    },
+    {
+      "id": 30,
+      "ton": "profond",
+      "theme": "mort",
+      "texte": "Comment aimerais-tu qu'on se souvienne de toi ?"
+    },
+    {
+      "id": 31,
+      "ton": "profond",
+      "theme": "changement",
+      "texte": "Quelle personne veux-tu devenir dans un an ?"
+    },
+    {
+      "id": 32,
+      "ton": "profond",
+      "theme": "peur",
+      "texte": "De quoi as-tu réellement peur, et cette peur t'a-t-elle déjà empêché d'agir ?",
+      "lien": "tawakkul"
+    },
+    {
+      "id": 33,
+      "ton": "profond",
+      "theme": "coeur",
+      "texte": "Qu'est-ce qui éloigne le plus ton cœur d'Allah en ce moment ?",
+      "lien": "ghafla"
+    },
+    {
+      "id": 34,
+      "ton": "profond",
+      "theme": "relations",
+      "texte": "À qui dois-tu des excuses que tu repousses ?"
+    },
+    {
+      "id": 35,
+      "ton": "profond",
+      "theme": "reconnaissance",
+      "texte": "Quel bienfait immense tiens-tu pour acquis sans plus jamais le remarquer ?",
+      "lien": "shukr"
+    },
+    {
+      "id": 36,
+      "ton": "profond",
+      "theme": "intention",
+      "texte": "Quelle est la vraie motivation derrière ce que tu poursuis le plus en ce moment ?",
+      "lien": "riya"
+    },
+    {
+      "id": 37,
+      "ton": "leger",
+      "theme": "positif",
+      "texte": "Qu'est-ce qui t'a fait sourire aujourd'hui ?"
+    },
+    {
+      "id": 38,
+      "ton": "leger",
+      "theme": "croissance",
+      "texte": "Quelle petite victoire as-tu remportée aujourd'hui ?"
+    },
+    {
+      "id": 39,
+      "ton": "moyen",
+      "theme": "langue",
+      "texte": "As-tu écouté plus que tu n'as parlé aujourd'hui ?",
+      "lien": "lisan"
+    },
+    {
+      "id": 40,
+      "ton": "moyen",
+      "theme": "soi",
+      "texte": "Qu'est-ce qui te ressemble le moins dans ce que tu as fait aujourd'hui ?"
+    }
+  ]
+}

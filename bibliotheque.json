@@ -1,0 +1,661 @@
+{
+  "_doc": {
+    "description": "Bibliothèque du comportement, centrée sur le POURQUOI : comprendre l'impact de chaque chose sur soi (psychologique, spirituel, relationnel, physique) pour devenir meilleur par la compréhension, pas par la peur.",
+    "categories": {
+      "coeur": "Les maladies du cœur à soigner (orgueil, envie, colère…).",
+      "caractere": "Les vertus à cultiver (patience, gratitude, véracité…).",
+      "vie": "Les bons usages de la vie quotidienne (alimentation, liens, corps…)."
+    },
+    "champs": "definition (ce que c'est), pourquoi (le cœur du sujet : l'impact sur toi), histoire (un récit illustratif), versets (texte coranique EXACT depuis la base, par ref sourate:verset), hadiths (à FAIRE VÉRIFIER par ta référence scolastique avant publication), signes/signes_de_force (auto-diagnostic), remede (concret : spirituel + pratique + psychologique), action_du_jour (micro-action).",
+    "avertissement": "Les versets sont extraits exactement de la base Coran fournie. Les hadiths et les récits (histoire) sont à authentifier et à faire relire par une référence religieuse de confiance avant publication. Cet outil est un guide spirituel, pas un substitut à un avis savant ni à un accompagnement psychologique professionnel."
+  },
+  "fiches": [
+    {
+      "id": "kibr",
+      "categorie": "coeur",
+      "titre": "L'orgueil",
+      "arabe": "الكِبْر",
+      "translit": "al-Kibr",
+      "sous_titre": "Se croire au-dessus des autres, refuser la vérité",
+      "definition": "L'orgueil n'est pas d'aimer être propre ou compétent. Le Prophète ﷺ l'a défini très précisément : c'est rejeter la vérité quand elle te dérange, et regarder les gens de haut. C'est une posture du cœur avant d'être un comportement.",
+      "pourquoi": "Comprends ce que l'orgueil te fait, à toi : il t'emprisonne. Quand tu te crois supérieur, tu ne peux plus apprendre de personne — ton esprit se ferme, tu cesses de grandir. Tu ne peux plus vraiment te lier aux autres, car on ne s'attache pas à quelqu'un qui nous méprise : l'orgueil rend seul. Et il repose sur une estime de soi fragile qui a besoin d'être défendue en permanence, ce qui crée une tension et une susceptibilité constantes. Psychologiquement, l'orgueilleux vit sur la défensive et s'épuise. Spirituellement, c'est la toute première désobéissance de l'histoire : Iblîs a refusé de se prosterner non par incapacité, mais par orgueil — « je suis meilleur que lui ». L'orgueil ferme le cœur exactement comme il a fermé le sien.",
+      "histoire": {
+        "titre": "Le refus d'Iblîs",
+        "recit": "Quand Allah créa Adam et ordonna aux anges de se prosterner devant lui, tous obéirent — sauf Iblîs. Sa raison ? « Je suis meilleur que lui : Tu m'as créé de feu et lui d'argile. » Ce n'est pas l'ignorance qui l'a perdu : il connaissait Allah mieux que quiconque. C'est l'orgueil. Il a placé son propre jugement au-dessus du commandement, et un seul instant d'arrogance a effacé une éternité d'adoration. La leçon : ce qui détruit le cœur, ce n'est pas de ne pas savoir, c'est de se croire trop grand pour se soumettre."
+      },
+      "versets": [
+        {
+          "ref": "2:34",
+          "arabe": "وَإِذۡ قُلۡنَا لِلۡمَلَـٰٓئِكَةِ ٱسۡجُدُواْ لِأٓدَمَ فَسَجَدُوٓاْ إِلَّآ إِبۡلِيسَ أَبَىٰ وَٱسۡتَكۡبَرَ وَكَانَ مِنَ ٱلۡكَٰفِرِينَ",
+          "francais": "Et lorsque Nous demandâmes aux Anges de se prosterner devant Adam, ils se prosternèrent à l'exception d'Iblis qui refusa, s'enfla d'orgueil et fut parmi les infidèles"
+        },
+        {
+          "ref": "7:146",
+          "arabe": "سَأَصۡرِفُ عَنۡ ءَايَٰتِيَ ٱلَّذِينَ يَتَكَبَّرُونَ فِي ٱلۡأَرۡضِ بِغَيۡرِ ٱلۡحَقِّ وَإِن يَرَوۡاْ كُلَّ ءَايَةٖ لَّا يُؤۡمِنُواْ بِهَا وَإِن يَرَوۡاْ سَبِيلَ ٱلرُّشۡدِ لَا يَتَّخِذُوهُ سَبِيلٗا وَإِن يَرَوۡاْ سَبِيلَ ٱلۡغَيِّ يَتَّخِذُوهُ سَبِيلٗاۚ ذَٰلِكَ بِأَنَّهُمۡ كَذَّبُواْ بِـَٔايَٰتِنَا وَكَانُواْ عَنۡهَا غَٰفِلِينَ",
+          "francais": "J'écarterai de Mes signes ceux qui, sans raison, s'enflent d'orgueil sur terre. Même s'ils voyaient tous les miracles, ils n'y croiraient pas. Et s'ils voient le bon sentier, ils ne le prennent pas comme sentier. Mais s'ils voient le sentier de l'erreur, ils le prennent comme sentier. C'est qu'en vérité ils traitent de mensonges Nos preuves et ils ne leur accordaient aucune attention"
+        },
+        {
+          "ref": "31:18",
+          "arabe": "وَلَا تُصَعِّرۡ خَدَّكَ لِلنَّاسِ وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٖ",
+          "francais": "Et ne détourne pas ton visage des hommes, et ne foule pas la terre avec arrogance: car Allah n'aime pas le présomptueux plein de gloriole"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "N'entrera pas au Paradis celui qui a dans le cœur le poids d'un atome d'orgueil. Un homme demanda : et si l'on aime porter de beaux habits ? Il répondit : Allah est beau et aime la beauté ; l'orgueil, c'est rejeter la vérité et mépriser les gens.",
+          "source": "Rapporté par Muslim",
+          "a_verifier": true
+        }
+      ],
+      "signes": [
+        "Tu as du mal à dire « je me suis trompé ».",
+        "Un conseil te vexe au lieu de t'aider.",
+        "Tu juges les gens « en dessous » de toi.",
+        "Tu veux toujours avoir le dernier mot."
+      ],
+      "remede": [
+        "Rappelle-toi ton origine : une goutte, et un jour la poussière. Cela dégonfle l'ego en douceur.",
+        "Sers les autres concrètement — rends un service humble, sans être vu.",
+        "Assieds-toi avec des gens simples, écoute plus que tu ne parles.",
+        "Quand on te corrige, entraîne-toi à dire merci avant de répondre."
+      ],
+      "action_du_jour": "Aujourd'hui, accepte une critique sans te justifier. Dis simplement : « tu as peut-être raison, je vais y réfléchir. »"
+    },
+    {
+      "id": "hasad",
+      "categorie": "coeur",
+      "titre": "L'envie",
+      "arabe": "الحَسَد",
+      "translit": "al-Hasad",
+      "sous_titre": "Souffrir du bien qu'ont les autres",
+      "definition": "L'envie, c'est ressentir un malaise face à ce qu'a reçu autrui, et désirer au fond que cela lui soit retiré. À distinguer de l'admiration saine, où tu souhaites le même bien sans vouloir qu'on le prive de ce qu'il a.",
+      "pourquoi": "L'envie est la seule faute qui punit d'abord celui qui la porte. Pendant que l'autre profite tranquillement de sa vie, toi tu te ronges. Tu transformes chaque bonne nouvelle des autres en ta propre douleur — tu ne peux donc jamais être en paix, puisque le monde est plein de gens qui réussissent. C'est le piège de la comparaison permanente : aujourd'hui amplifié par les réseaux, où l'on ne voit que les vitrines des autres. Psychologiquement, l'envieux vit dans un manque qui ne se comble jamais, parce que le problème n'est pas ce qu'il n'a pas, mais son regard. Spirituellement, envier revient à contester la sagesse d'Allah dans Son partage : « pourquoi lui et pas moi ? » — comme si tu en savais plus que ton Créateur sur ce qui est bon pour chacun.",
+      "histoire": {
+        "titre": "Les deux fils d'Adam",
+        "recit": "Les premiers fils d'Adam offrirent chacun un sacrifice. Celui de l'un fut accepté, pas celui de l'autre. Au lieu de se demander « comment m'améliorer ? », l'envieux laissa la jalousie grandir jusqu'à tuer son propre frère. L'envie non soignée ne reste jamais petite : elle commence par un pincement au cœur et finit par détruire des vies — à commencer par celle de l'envieux."
+      },
+      "versets": [
+        {
+          "ref": "113:5",
+          "arabe": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+          "francais": "et contre le mal de l'envieux quand il envie»"
+        },
+        {
+          "ref": "4:54",
+          "arabe": "أَمۡ يَحۡسُدُونَ ٱلنَّاسَ عَلَىٰ مَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضۡلِهِۦۖ فَقَدۡ ءَاتَيۡنَآ ءَالَ إِبۡرَٰهِيمَ ٱلۡكِتَٰبَ وَٱلۡحِكۡمَةَ وَءَاتَيۡنَٰهُم مُّلۡكًا عَظِيمٗا",
+          "francais": "Envient-ils aux gens ce qu'Allah leur a donné de par Sa grâce? Or, Nous avons donné à la famille d'Abraham le Livre et la Sagesse; et Nous leur avons donné un immense royaume"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "Gardez-vous de l'envie, car l'envie dévore les bonnes actions comme le feu dévore le bois.",
+          "source": "Rapporté par Abu Dawud",
+          "a_verifier": true
+        }
+      ],
+      "signes": [
+        "La réussite d'un proche te serre le cœur.",
+        "Tu minimises les mérites des autres.",
+        "Tu te sens soulagé quand quelqu'un échoue.",
+        "Tu compares sans cesse ta vie à celle des autres."
+      ],
+      "remede": [
+        "Fais une du'a POUR la personne que tu envies — c'est le remède le plus puissant, il retourne le cœur.",
+        "Compte ce que tu as déjà (la gratitude est l'antidote direct de l'envie).",
+        "Coupe ce qui nourrit la comparaison, notamment le défilement sans fin des réseaux.",
+        "Rappelle-toi : tu ne vois que la surface de la vie des autres, jamais leurs épreuves."
+      ],
+      "action_du_jour": "Pense à une personne dont tu envies quelque chose, et fais sincèrement une invocation pour qu'Allah le lui bénisse."
+    },
+    {
+      "id": "riya",
+      "categorie": "coeur",
+      "titre": "L'ostentation",
+      "arabe": "الرِّياء",
+      "translit": "ar-Riya'",
+      "sous_titre": "Agir pour être vu plutôt que pour Allah",
+      "definition": "Le riya', c'est accomplir une bonne action — prière, aumône, savoir — en cherchant le regard et l'approbation des gens plutôt que l'agrément d'Allah. On l'appelle le « shirk caché » car il détourne discrètement l'intention.",
+      "pourquoi": "Le riya' creuse ta bonne action de l'intérieur et la laisse vide. Réfléchis : si tu pries pour qu'on te voie pieux, et qu'on te voit pieux… tu as déjà reçu exactement ce que tu cherchais. Il ne reste plus rien pour l'au-delà. Tu as payé un grand effort pour une petite monnaie. Pire encore sur le plan psychologique : qui agit pour le regard des autres devient prisonnier de ce regard. Ton estime de toi se met à dépendre entièrement de ce que pensent les gens — une foule que tu ne peux ni contrôler ni satisfaire. Tu n'es jamais en paix. À l'inverse, l'acte sincère, fait pour Allah seul, te rend libre : tu n'as plus besoin de l'approbation de personne.",
+      "histoire": {
+        "titre": "Les premiers jugés",
+        "recit": "Il est rapporté que parmi les premiers jugés au Jour dernier, il y aura un savant, un généreux et un combattant — des gens aux actes immenses. Mais quand on leur demandera pourquoi ils ont agi, la vérité apparaîtra : pour qu'on dise « quel savant », « quel généreux », « quel brave ». Et on leur dira : on l'a dit. Tu as eu ta récompense ici-bas. Leçon vertigineuse : ce n'est pas la taille de l'acte qui compte, c'est pour qui tu l'as fait."
+      },
+      "versets": [
+        {
+          "ref": "107:4",
+          "arabe": "فَوَيۡلٞ لِّلۡمُصَلِّينَ",
+          "francais": "Malheur donc, à ceux qui prient"
+        },
+        {
+          "ref": "107:5",
+          "arabe": "ٱلَّذِينَ هُمۡ عَن صَلَاتِهِمۡ سَاهُونَ",
+          "francais": "tout en négligeant (et retardant) leur Salât"
+        },
+        {
+          "ref": "107:6",
+          "arabe": "ٱلَّذِينَ هُمۡ يُرَآءُونَ",
+          "francais": "qui sont pleins d'ostentation"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "Ce que je crains le plus pour vous, c'est le petit shirk. On demanda : qu'est-ce que le petit shirk ? Il répondit : l'ostentation.",
+          "source": "Rapporté par Ahmad",
+          "a_verifier": true
+        }
+      ],
+      "signes": [
+        "Tu pries mieux quand on te regarde.",
+        "Tu trouves le moyen de mentionner tes bonnes actions.",
+        "Ton effort baisse dès que personne ne voit.",
+        "L'absence de reconnaissance te décourage."
+      ],
+      "remede": [
+        "Garde quelques bonnes actions totalement secrètes, connues d'Allah seul.",
+        "Avant d'agir, prends une seconde pour fixer ton intention : « pour Toi ».",
+        "Rappelle-toi que l'avis des gens ne change rien à ta réalité devant Allah.",
+        "Ne laisse pas non plus le riya' te pousser à abandonner le bien : agis, et corrige l'intention."
+      ],
+      "action_du_jour": "Fais aujourd'hui une bonne action que personne ne saura jamais."
+    },
+    {
+      "id": "ghadab",
+      "categorie": "coeur",
+      "titre": "La colère",
+      "arabe": "الغَضَب",
+      "translit": "al-Ghadab",
+      "sous_titre": "Quand l'émotion prend le contrôle",
+      "definition": "Ressentir de la colère est humain et parfois juste. Le problème est la colère qui te gouverne : celle qui te fait agir et parler avant de réfléchir, et que tu regrettes une fois retombée.",
+      "pourquoi": "La colère non maîtrisée détruit en quelques minutes ce que tu as mis des années à construire — une parole de trop, et une relation se brise ; un geste, et tout bascule. Dans la colère, ta raison se met en veille : tu ne décides plus, c'est l'émotion qui décide pour toi. Physiquement, le corps s'emballe (cœur qui s'accélère, tension), et la colère répétée use réellement la santé. Psychologiquement, elle laisse derrière elle de la honte et du regret, qui à leur tour nourrissent la colère suivante. Le Prophète ﷺ a donné des outils d'une justesse remarquable, qui sont aussi de vraies techniques de régulation émotionnelle : chercher refuge en Allah, changer de posture (s'asseoir si tu es debout, t'allonger si tu es assis), faire les ablutions, et surtout se taire. Le but n'est pas de ne jamais ressentir, mais de créer un espace entre l'émotion et l'action.",
+      "histoire": {
+        "titre": "« Ne te mets pas en colère »",
+        "recit": "Un homme vint voir le Prophète ﷺ et demanda un conseil qui résume tout. Il répondit : « Ne te mets pas en colère. » L'homme répéta sa demande plusieurs fois. La réponse resta la même : « Ne te mets pas en colère. » Pourquoi insister là-dessus ? Parce que la colère est la porte par laquelle entrent presque toutes les fautes : la dispute, l'injure, l'injustice, la rupture. Maîtrise-la, et tu as fermé beaucoup de portes d'un seul coup."
+      },
+      "versets": [
+        {
+          "ref": "3:134",
+          "arabe": "ٱلَّذِينَ يُنفِقُونَ فِي ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلۡكَٰظِمِينَ ٱلۡغَيۡظَ وَٱلۡعَافِينَ عَنِ ٱلنَّاسِۗ وَٱللَّهُ يُحِبُّ ٱلۡمُحۡسِنِينَ",
+          "francais": "qui dépensent dans l'aisance et dans l'adversité, qui dominent leur rage et pardonnent à autrui - car Allah aime les bienfaisants"
+        },
+        {
+          "ref": "7:199",
+          "arabe": "خُذِ ٱلۡعَفۡوَ وَأۡمُرۡ بِٱلۡعُرۡفِ وَأَعۡرِضۡ عَنِ ٱلۡجَٰهِلِينَ",
+          "francais": "Accepte ce qu'on t'offre de raisonnable, commande ce qui est convenable et éloigne-toi des ignorants"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "Le fort n'est pas celui qui terrasse les gens ; le fort est celui qui se maîtrise au moment de la colère.",
+          "source": "Rapporté par al-Bukhari et Muslim",
+          "a_verifier": true
+        }
+      ],
+      "signes": [
+        "Tu dis des choses que tu regrettes ensuite.",
+        "Tu hausses vite le ton.",
+        "Tu rumines longtemps une contrariété.",
+        "Tu « explose » puis tu t'en veux."
+      ],
+      "remede": [
+        "Dès que la colère monte, dis « a'ûdhu billâhi min ash-shaytân » et tais-toi.",
+        "Change de position physique, ou quitte la pièce quelques minutes.",
+        "Fais les ablutions : l'eau fraîche calme le corps et l'esprit.",
+        "Décide à l'avance : « je ne réponds jamais sur le coup de la colère »."
+      ],
+      "action_du_jour": "La prochaine fois que tu sens la colère monter aujourd'hui, tais-toi 10 secondes avant de répondre."
+    },
+    {
+      "id": "ghiba",
+      "categorie": "coeur",
+      "titre": "La médisance",
+      "arabe": "الغِيبة",
+      "translit": "al-Ghiba",
+      "sous_titre": "Parler d'autrui en son absence",
+      "definition": "La médisance, c'est mentionner ton frère en son absence par quelque chose qu'il détesterait entendre — même si c'est vrai. Si c'est faux, ce n'est plus de la médisance, c'est de la calomnie, plus grave encore.",
+      "pourquoi": "Le Coran emploie une image volontairement dérangeante pour que tu ressentes ce que tu fais : médire de quelqu'un, c'est comme manger la chair de ton frère mort. Pourquoi si fort ? Parce que la personne est absente, sans défense, comme un mort qui ne peut pas répondre. La médisance détruit la confiance qui tient une communauté : si tu parles des absents, chacun sait que tu parleras de lui aussi. Psychologiquement, elle t'abîme toi : elle te procure un petit plaisir facile mais te rend soupçonneux, négatif, focalisé sur les défauts des autres — et un esprit qui cherche les défauts finit malheureux. Et il y a un prix invisible : on rapporte que tes bonnes actions peuvent passer à celui dont tu as médit. Tu travailles, littéralement, pour la personne que tu critiques.",
+      "histoire": {
+        "titre": "La chair du frère",
+        "recit": "Quand le verset de la médisance fut révélé, l'image frappa les cœurs : « l'un de vous aimerait-il manger la chair de son frère mort ? Vous en éprouveriez du dégoût. » Le dégoût instinctif que tu ressens à cette idée, c'est exactement la laideur de la médisance aux yeux d'Allah. La prochaine fois qu'une critique d'un absent te vient à la bouche, rappelle-toi cette image : elle suffit souvent à fermer la bouche."
+      },
+      "versets": [
+        {
+          "ref": "49:12",
+          "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱجۡتَنِبُواْ كَثِيرٗا مِّنَ ٱلظَّنِّ إِنَّ بَعۡضَ ٱلظَّنِّ إِثۡمٞۖ وَلَا تَجَسَّسُواْ وَلَا يَغۡتَب بَّعۡضُكُم بَعۡضًاۚ أَيُحِبُّ أَحَدُكُمۡ أَن يَأۡكُلَ لَحۡمَ أَخِيهِ مَيۡتٗا فَكَرِهۡتُمُوهُۚ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ تَوَّابٞ رَّحِيمٞ",
+          "francais": "O vous qui avez cru! Evitez de trop conjecturer [sur autrui] car une partie des conjectures est péché. Et n'espionnez pas; et ne médisez pas les uns des autres. L'un de vous aimerait-il manger la chair de son frère mort? (Non!) vous en aurez horreur. Et craignez Allah. Car Allah est Grand Accueillant au repentir, Très Miséricordieux"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "Sais-tu ce qu'est la médisance ? Mentionner ton frère par ce qu'il déteste. On dit : et si ce que je dis est vrai ? Il répondit : si c'est vrai, tu as médit ; si c'est faux, tu l'as calomnié.",
+          "source": "Rapporté par Muslim",
+          "a_verifier": true
+        }
+      ],
+      "signes": [
+        "Tes conversations tournent souvent autour des autres.",
+        "Tu « informes » sur les défauts des gens.",
+        "Tu te sens supérieur en critiquant.",
+        "Tu participes pour ne pas être exclu du groupe."
+      ],
+      "remede": [
+        "Quand on médit devant toi, change de sujet ou défends l'absent.",
+        "Avant de parler de quelqu'un, demande-toi : le dirais-je devant lui ?",
+        "Occupe ta langue par le dhikr plutôt que par les gens.",
+        "Cherche tes propres défauts à corriger plutôt que ceux des autres."
+      ],
+      "action_du_jour": "Aujourd'hui, quand une conversation glisse vers la critique d'un absent, redirige-la avec douceur."
+    },
+    {
+      "id": "ghafla",
+      "categorie": "coeur",
+      "titre": "L'insouciance",
+      "arabe": "الغَفلة",
+      "translit": "al-Ghafla",
+      "sous_titre": "Traverser la vie en pilote automatique",
+      "definition": "La ghafla, c'est l'oubli — vivre distrait, le cœur ailleurs, sans jamais s'arrêter pour penser au sens de ce qu'on fait ni à Celui vers qui l'on retourne. Ce n'est pas un acte, c'est une absence.",
+      "pourquoi": "C'est la maladie la plus discrète, et donc la plus dangereuse : elle ne fait pas mal, on ne la sent pas. On enchaîne les jours, les écrans, les tâches, et la vie s'écoule sans qu'on l'ait vraiment vécue. Le cœur, comme un métal qu'on ne nettoie jamais, se couvre de rouille — non par de grands péchés, mais par simple négligence. Psychologiquement, l'insouciance, c'est vivre déconnecté de soi : on réagit sans choisir, on consomme sans goûter, on est présent sans être là. Le remède est exactement ce que ton cœur réclame : la présence. Le dhikr (se souvenir d'Allah) et la muhasaba (faire son bilan) sont des exercices de pleine conscience avant l'heure — ils te ramènent dans l'instant et redonnent du sens. C'est tout l'esprit de cette application : sortir du pilote automatique.",
+      "histoire": {
+        "titre": "Le miroir qui rouille",
+        "recit": "On compare le cœur à un miroir poli. Chaque négligence, chaque distraction y dépose une fine couche de poussière. Au début, on voit encore clair. Mais si l'on ne polit jamais — par le rappel, la réflexion, le retour à Allah — la poussière devient rouille, et la rouille devient un voile : le cœur ne reflète plus rien. Le danger n'est pas une grande chute, c'est l'oubli quotidien qu'on laisse s'installer."
+      },
+      "versets": [
+        {
+          "ref": "7:179",
+          "arabe": "وَلَقَدۡ ذَرَأۡنَا لِجَهَنَّمَ كَثِيرٗا مِّنَ ٱلۡجِنِّ وَٱلۡإِنسِۖ لَهُمۡ قُلُوبٞ لَّا يَفۡقَهُونَ بِهَا وَلَهُمۡ أَعۡيُنٞ لَّا يُبۡصِرُونَ بِهَا وَلَهُمۡ ءَاذَانٞ لَّا يَسۡمَعُونَ بِهَآۚ أُوْلَـٰٓئِكَ كَٱلۡأَنۡعَٰمِ بَلۡ هُمۡ أَضَلُّۚ أُوْلَـٰٓئِكَ هُمُ ٱلۡغَٰفِلُونَ",
+          "francais": "Nous avons destiné beaucoup de djinns et d'hommes pour l'Enfer. Ils ont des cœurs, mais ne comprennent pas. Ils ont des yeux, mais ne voient pas. Ils ont des oreilles, mais n'entendent pas. Ceux-là sont comme les bestiaux, même plus égarés encore. Tels sont les insouciants"
+        },
+        {
+          "ref": "63:9",
+          "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُلۡهِكُمۡ أَمۡوَٰلُكُمۡ وَلَآ أَوۡلَٰدُكُمۡ عَن ذِكۡرِ ٱللَّهِۚ وَمَن يَفۡعَلۡ ذَٰلِكَ فَأُوْلَـٰٓئِكَ هُمُ ٱلۡخَٰسِرُونَ",
+          "francais": "O vous qui avez cru! Que ni vos biens ni vos enfants ne vous distraient du rappel d'Allah. Et quiconque fait cela... alors ceux-là seront les perdants"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "L'exemple de celui qui se souvient de son Seigneur et de celui qui ne s'en souvient pas est comparable à celui du vivant et du mort.",
+          "source": "Rapporté par al-Bukhari",
+          "a_verifier": true
+        }
+      ],
+      "signes": [
+        "Des journées entières passent sans un moment de recul.",
+        "Tu pries machinalement, l'esprit ailleurs.",
+        "Tu te sens vaguement vide sans savoir pourquoi.",
+        "Tu remplis chaque silence par un écran."
+      ],
+      "remede": [
+        "Prends un court instant fixe chaque jour pour faire ton bilan (c'est la page Pensées).",
+        "Glisse du dhikr dans les temps morts au lieu de saisir le téléphone.",
+        "Avant chaque prière, respire et rappelle-toi devant Qui tu te tiens.",
+        "Médite un verset par jour, lentement, au lieu de lire vite."
+      ],
+      "action_du_jour": "Arrête-toi une minute aujourd'hui, en silence, et demande-toi simplement : comment va mon cœur ?"
+    },
+    {
+      "id": "hub_dunya",
+      "categorie": "coeur",
+      "titre": "L'attachement excessif au monde",
+      "arabe": "حُبّ الدُّنيا",
+      "translit": "Hubb ad-dunya",
+      "sous_titre": "Quand posséder devient une faim sans fin",
+      "definition": "Il ne s'agit pas de rejeter le monde — gagner sa vie, aimer les siens, profiter du licite est sain. Il s'agit de l'attachement qui prend le cœur : quand l'accumulation et le « toujours plus » deviennent le vrai but, et que la peur de perdre te gouverne.",
+      "pourquoi": "Cours après le monde, et tu découvriras une vérité cruelle : plus tu obtiens, plus tu en veux, et plus le vide se creuse. C'est un tapis roulant — tu atteins un objectif, la satisfaction dure quelques jours, puis l'horizon recule encore. Le Coran le dit sans détour : la rivalité dans l'accumulation vous distrait jusqu'à la tombe. Psychologiquement, l'attaché au monde ne profite même pas de ce qu'il a, car il est déjà tourné vers ce qui lui manque, et rongé par la crainte de perdre. Son cœur n'est jamais rassasié. La générosité et la modération sont libératrices : elles brisent l'emprise en te prouvant, par l'acte, que tu possèdes tes biens et qu'ils ne te possèdent pas.",
+      "histoire": {
+        "titre": "Qârûn et ses trésors",
+        "recit": "Qârûn était d'une richesse telle que les clés de ses coffres pesaient sur des hommes forts. On lui conseilla : cherche l'au-delà avec ce qu'Allah t'a donné, fais le bien, et ne sois pas insolent. Sa réponse résume la maladie : « tout cela, je l'ai obtenu par mon propre savoir. » Il s'attribua tout, oublia le Donateur. Et il fut englouti, lui et sa demeure. Leçon : le danger n'est pas la richesse, c'est le cœur qui s'y accroche et oublie d'où elle vient."
+      },
+      "versets": [
+        {
+          "ref": "102:1",
+          "arabe": "أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ",
+          "francais": "La course aux richesses vous distrait"
+        },
+        {
+          "ref": "102:2",
+          "arabe": "حَتَّىٰ زُرۡتُمُ ٱلۡمَقَابِرَ",
+          "francais": "jusqu'à ce que vous visitiez les tombes"
+        },
+        {
+          "ref": "64:16",
+          "arabe": "فَٱتَّقُواْ ٱللَّهَ مَا ٱسۡتَطَعۡتُمۡ وَٱسۡمَعُواْ وَأَطِيعُواْ وَأَنفِقُواْ خَيۡرٗا لِّأَنفُسِكُمۡۗ وَمَن يُوقَ شُحَّ نَفۡسِهِۦ فَأُوْلَـٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+          "francais": "Craignez Allah, donc autant que vous pouvez, écoutez, obéissez et faites largesses. Ce sera un bien pour vous. Et quiconque a été protégé contre sa propre avidité... ceux-là sont ceux qui réussissent"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "Si le fils d'Adam possédait une vallée d'or, il en désirerait une seconde ; et rien ne remplira sa bouche, sinon la terre.",
+          "source": "Rapporté par al-Bukhari et Muslim",
+          "a_verifier": true
+        }
+      ],
+      "signes": [
+        "« Assez » n'arrive jamais ; il faut toujours plus.",
+        "La peur de perdre t'empêche de donner.",
+        "Ta valeur, tu la mesures à ce que tu possèdes.",
+        "Tu n'arrives pas à profiter du présent."
+      ],
+      "remede": [
+        "Donne régulièrement, même un peu : l'aumône desserre l'emprise.",
+        "Regarde vers ceux qui ont moins, pas vers ceux qui ont plus.",
+        "Distingue le besoin réel du désir entretenu avant chaque achat.",
+        "Rappelle-toi que rien ne te suivra dans la tombe, sinon tes actes."
+      ],
+      "action_du_jour": "Donne quelque chose aujourd'hui — de l'argent, du temps, un objet utile — sans rien attendre en retour."
+    },
+    {
+      "id": "sabr",
+      "categorie": "caractere",
+      "titre": "La patience",
+      "arabe": "الصَّبر",
+      "translit": "as-Sabr",
+      "sous_titre": "Tenir bon sans se laisser gouverner par l'impulsion",
+      "definition": "Le sabr n'est pas la passivité ni l'encaissement résigné. C'est la force de rester ferme : patience face à l'épreuve, patience pour persévérer dans le bien, et patience pour s'abstenir du mal. C'est une endurance active.",
+      "pourquoi": "La patience est la racine de presque toute force intérieure. Celui qui ne sait pas patienter est gouverné par ses impulsions : il réagit au quart de tour, abandonne dès que c'est dur, cède à chaque envie. Le patient, lui, crée un espace entre ce qu'il ressent et ce qu'il fait — et dans cet espace naît la liberté de choisir. C'est exactement ce que la psychologie appelle la résilience et la régulation émotionnelle, et ce qui distingue ceux qui traversent les épreuves de ceux qu'elles brisent. Allah a lié la patience à un soutien direct (« Allah est avec les endurants »), et c'est l'unique vertu dont la récompense est promise sans mesure. Comprends-la bien : la patience ne signifie pas que tu ne souffres pas, mais que la souffrance ne te dirige pas.",
+      "histoire": {
+        "titre": "L'épreuve d'Ayyûb (Job)",
+        "recit": "Le prophète Ayyûb perdit sa santé, ses biens et ses proches, et l'épreuve dura des années. Pourtant il ne désespéra jamais de la miséricorde d'Allah ; il continua de L'invoquer avec douceur, sans révolte. Sa patience ne fut pas de l'indifférence — il souffrait réellement — mais une confiance qui tient malgré la douleur. Et le secours vint. On le cite jusqu'à aujourd'hui comme le modèle de celui que l'épreuve a élevé au lieu de l'abattre."
+      },
+      "versets": [
+        {
+          "ref": "2:153",
+          "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+          "francais": "O les croyants! Cherchez secours dans l'endurance et la Salât. Car Allah est avec ceux qui sont endurants"
+        },
+        {
+          "ref": "3:200",
+          "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱصۡبِرُواْ وَصَابِرُواْ وَرَابِطُواْ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُفۡلِحُونَ",
+          "francais": "O les croyants! Soyez endurants. Incitez-vous à l'endurance. Luttez constamment (contre l'ennemi) et craignez Allah, afin que vous réussissiez"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "Étonnante est l'affaire du croyant : tout est bien pour lui. Si un bonheur l'atteint, il remercie, et c'est un bien ; si un malheur l'atteint, il patiente, et c'est un bien.",
+          "source": "Rapporté par Muslim",
+          "a_verifier": true
+        }
+      ],
+      "signes_de_force": [
+        "Tu gardes ton calme quand les choses échappent à ton contrôle.",
+        "Tu persévères même quand les résultats tardent.",
+        "Tu ne cèdes pas à une envie juste parce qu'elle est là."
+      ],
+      "remede": [
+        "Face à une épreuve, rappelle-toi qu'elle est temporaire et qu'elle a un sens.",
+        "Décompose les grands objectifs en petits pas tenables.",
+        "Quand l'envie de tout lâcher monte, accorde-toi « encore aujourd'hui ».",
+        "Observe les épreuves passées que tu as fini par traverser : preuve que tu le peux."
+      ],
+      "action_du_jour": "Aujourd'hui, choisis une chose difficile mais bonne, et tiens-la jusqu'au bout sans abandonner."
+    },
+    {
+      "id": "shukr",
+      "categorie": "caractere",
+      "titre": "La gratitude",
+      "arabe": "الشُّكر",
+      "translit": "ash-Shukr",
+      "sous_titre": "Voir ce que tu as au lieu de ce qui te manque",
+      "definition": "La gratitude, c'est reconnaître les bienfaits, en remercier le Donateur du cœur et de la langue, et les employer dans le bien. Elle se travaille comme un muscle, elle n'est pas qu'un sentiment passager.",
+      "pourquoi": "La gratitude change littéralement ta perception du monde. L'esprit humain est conçu pour s'habituer vite à ce qu'il a et pour se fixer sur ce qui manque — c'est pourquoi on peut tout posséder et se sentir pauvre. La gratitude inverse ce réglage : elle entraîne ton regard à voir les bienfaits déjà présents (la santé, un toit, un proche, l'eau, la vue…). Les recherches en psychologie le confirment de façon constante : les gens qui cultivent la reconnaissance sont plus heureux, dorment mieux et résistent mieux au stress. Le Coran en fait une équation magnifique : « si vous êtes reconnaissants, Je vous donnerai davantage. » Comprends le double sens : Allah augmente réellement Ses dons, et la gratitude augmente ta capacité à en jouir. L'ingrat, lui, vit dans un manque permanent au milieu de l'abondance.",
+      "histoire": {
+        "titre": "Le serviteur reconnaissant",
+        "recit": "On rapporte que le Prophète ﷺ priait la nuit jusqu'à ce que ses pieds enflent. On lui dit : Allah t'a pourtant pardonné tout. Il répondit : « Ne devrais-je pas être un serviteur reconnaissant ? » Sa gratitude n'était pas un calcul pour obtenir plus : c'était une réponse d'amour à ce qu'il avait déjà reçu. Voilà la gratitude la plus haute — non pas remercier pour obtenir, mais remercier parce qu'on a reçu."
+      },
+      "versets": [
+        {
+          "ref": "14:7",
+          "arabe": "وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٞ",
+          "francais": "Et lorsque votre Seigneur proclama: «Si vous êtes reconnaissants, très certainement J'augmenterai [Mes bienfaits] pour vous. Mais si vous êtes ingrats, Mon châtiment sera terrible»"
+        },
+        {
+          "ref": "2:152",
+          "arabe": "فَٱذۡكُرُونِيٓ أَذۡكُرۡكُمۡ وَٱشۡكُرُواْ لِي وَلَا تَكۡفُرُونِ",
+          "francais": "Souvenez-vous de Moi donc. Je vous récompenserai. Remerciez-Moi et ne soyez pas ingrats envers Moi"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "Celui qui ne remercie pas les gens ne remercie pas Allah.",
+          "source": "Rapporté par Abu Dawud et at-Tirmidhi",
+          "a_verifier": true
+        }
+      ],
+      "signes_de_force": [
+        "Tu remarques les petites bonnes choses de la journée.",
+        "Tu remercies les gens sincèrement et souvent.",
+        "Tu te sens riche de ce que tu as, sans le mesurer aux autres."
+      ],
+      "remede": [
+        "Chaque soir, nomme trois bienfaits de ta journée (c'est dans la page Pensées).",
+        "Dis « al-hamdulillah » en conscience, pas par réflexe.",
+        "Remercie une personne précise pour quelque chose de précis.",
+        "Quand tu te plains, force-toi à nommer aussi ce qui va bien."
+      ],
+      "action_du_jour": "Avant de dormir, écris ou dis trois choses pour lesquelles tu es reconnaissant aujourd'hui."
+    },
+    {
+      "id": "sidq",
+      "categorie": "caractere",
+      "titre": "La véracité",
+      "arabe": "الصِّدق",
+      "translit": "as-Sidq",
+      "sous_titre": "L'accord entre ce que tu dis, penses et fais",
+      "definition": "Le sidq, c'est la vérité à tous les niveaux : la langue qui ne ment pas, le cœur dont l'intention est droite, et les actes qui correspondent aux paroles. C'est l'intégrité au sens plein.",
+      "pourquoi": "La véracité est la base de la paix intérieure. Le menteur vit fragmenté : il doit se souvenir de ses mensonges, craindre d'être démasqué, jouer un personnage. Cette double vie épuise et angoisse. Le véridique, lui, est d'une seule pièce — ce qu'il montre est ce qu'il est — et cette cohérence procure un calme profond. Sur le plan relationnel, la vérité construit la confiance, qui est le ciment de toute relation durable ; un seul mensonge découvert peut détruire des années de confiance. Le Coran ordonne : « soyez avec les véridiques. » Et le Prophète ﷺ a montré que la véracité conduit, pas à pas, vers le bien, tandis que le mensonge entraîne, pas à pas, vers le mal — car un mensonge en appelle toujours un autre.",
+      "histoire": {
+        "titre": "Celui qui ne pouvait plus mentir",
+        "recit": "On raconte qu'un homme venu à l'islam aimait commettre bien des fautes. On lui demanda une seule chose : ne plus mentir. Il accepta, croyant cela facile. Mais chaque fois qu'il voulait mal agir, il se disait : si on me demande, que répondrai-je ? Mentir m'est interdit, et avouer me couvrira de honte. Une à une, la véracité l'amena à abandonner ses fautes. La vérité, quand on s'y tient vraiment, redresse tout le reste."
+      },
+      "versets": [
+        {
+          "ref": "9:119",
+          "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَكُونُواْ مَعَ ٱلصَّـٰدِقِينَ",
+          "francais": "O vous qui croyez! Craignez Allah et soyez avec les véridiques"
+        },
+        {
+          "ref": "33:70",
+          "arabe": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَقُولُواْ قَوۡلٗا سَدِيدٗا",
+          "francais": "O vous qui croyez! Craignez Allah et parlez avec droiture"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "La véracité mène à la piété, et la piété mène au Paradis. Le mensonge mène à la débauche, et la débauche mène au Feu.",
+          "source": "Rapporté par al-Bukhari et Muslim",
+          "a_verifier": true
+        }
+      ],
+      "signes_de_force": [
+        "Tu dis la vérité même quand elle te dessert.",
+        "Tes actes correspondent à tes paroles.",
+        "Tu ne promets que ce que tu comptes tenir."
+      ],
+      "remede": [
+        "Décide une fois pour toutes : « je ne mens pas », même pour de petites choses.",
+        "Si la vérité est dure à dire, dis-la avec douceur — mais dis-la.",
+        "Tiens tes promesses, ou ne promets pas.",
+        "Surveille les petits arrangements avec la vérité : ils ouvrent la porte aux grands."
+      ],
+      "action_du_jour": "Aujourd'hui, ne dis pas un seul mensonge — pas même un petit, pas même « pour arranger »."
+    },
+    {
+      "id": "tawakkul",
+      "categorie": "caractere",
+      "titre": "La confiance en Allah",
+      "arabe": "التَّوكُّل",
+      "translit": "at-Tawakkul",
+      "sous_titre": "Faire ta part, puis remettre le résultat",
+      "definition": "Le tawakkul, c'est s'appuyer sur Allah pour l'issue des choses, après avoir pris soi-même les moyens. Ce n'est ni la passivité (« je ne fais rien, Dieu fera ») ni l'angoisse du tout-contrôle : c'est l'équilibre entre l'effort et la remise.",
+      "pourquoi": "Le tawakkul est l'un des plus puissants remèdes à l'anxiété. Une grande part de notre angoisse vient d'une illusion : croire que tout dépend de nous, et vouloir contrôler des issues qui nous échappent. Cette charge écrase. Le tawakkul te libère de ce poids : tu fais sérieusement ta part — comme le dit l'enseignement prophétique, « attache ta chamelle, puis place ta confiance » — et tu remets le résultat à Celui qui détient réellement les choses. Ce que la psychologie nomme « lâcher prise » ou « accepter ce qu'on ne peut maîtriser », le croyant le vit avec un sens : ce n'est pas le vide, c'est la confiance. Le Coran promet : « quiconque place sa confiance en Allah, Il lui suffit. » Le résultat est un cœur apaisé, qui agit sans être dévoré par la peur du lendemain.",
+      "histoire": {
+        "titre": "Attache ta chamelle",
+        "recit": "Un homme laissa sa chamelle sans l'attacher en disant : « je place ma confiance en Allah. » Le Prophète ﷺ le corrigea par une formule qui résume tout l'islam pratique : « Attache-la, puis place ta confiance en Allah. » Le tawakkul n'annule pas l'effort, il le complète. Tu fais tout ce qui est en ton pouvoir, sérieusement — et seulement ensuite, tu confies le résultat. Agir et s'en remettre ne s'opposent pas : ils vont ensemble."
+      },
+      "versets": [
+        {
+          "ref": "65:3",
+          "arabe": "وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٖ قَدۡرٗا",
+          "francais": "et lui accordera Ses dons par [des moyens] sur lesquels il ne comptait pas. Et quiconque place sa confiance en Allah, Il [Allah] lui suffit. Allah atteint ce qu'Il Se propose, et Allah a assigné une mesure à chaque chose"
+        },
+        {
+          "ref": "3:159",
+          "arabe": "فَبِمَا رَحۡمَةٖ مِّنَ ٱللَّهِ لِنتَ لَهُمۡۖ وَلَوۡ كُنتَ فَظًّا غَلِيظَ ٱلۡقَلۡبِ لَٱنفَضُّواْ مِنۡ حَوۡلِكَۖ فَٱعۡفُ عَنۡهُمۡ وَٱسۡتَغۡفِرۡ لَهُمۡ وَشَاوِرۡهُمۡ فِي ٱلۡأَمۡرِۖ فَإِذَا عَزَمۡتَ فَتَوَكَّلۡ عَلَى ٱللَّهِۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَوَكِّلِينَ",
+          "francais": "C'est par quelque miséricorde de la part d'Allah que tu (Muhammad) as été si doux envers eux! Mais si tu étais rude, au cœur dur, ils se seraient enfuis de ton entourage. Pardonne-leur donc, et implore pour eux le pardon (d'Allah). Et consulte-les à propos des affaires; puis une fois que tu t'es décidé, confie-toi donc à Allah, Allah aime, en vérité, ceux qui Lui font confiance"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "Si vous placiez votre confiance en Allah comme il se doit, Il vous pourvoirait comme Il pourvoit les oiseaux : ils partent le ventre vide le matin et reviennent rassasiés le soir.",
+          "source": "Rapporté par at-Tirmidhi",
+          "a_verifier": true
+        }
+      ],
+      "signes_de_force": [
+        "Tu agis sans être paralysé par la peur du résultat.",
+        "Tu acceptes ce qui échappe à ton contrôle.",
+        "Une fois l'effort fait, tu dors tranquille."
+      ],
+      "remede": [
+        "Sépare ce qui dépend de toi de ce qui n'en dépend pas ; agis sur le premier, confie le second.",
+        "Après avoir fait ta part, dis « hasbiyallah » (Allah me suffit) et relâche.",
+        "Repense aux fois où tu as eu peur pour rien : la plupart des craintes ne se réalisent pas.",
+        "Fais la prière de consultation (istikhâra) avant les grandes décisions, puis avance serein."
+      ],
+      "action_du_jour": "Identifie une chose qui t'angoisse, fais le seul pas concret qui dépend de toi aujourd'hui, et confie le reste."
+    },
+    {
+      "id": "lisan",
+      "categorie": "caractere",
+      "titre": "La maîtrise de la langue",
+      "arabe": "حِفظ اللِّسان",
+      "translit": "Hifz al-lisan",
+      "sous_titre": "Réfléchir avant de parler",
+      "definition": "Garder sa langue, c'est peser ses mots avant de les dire : parler pour un bien, ou se taire. Cela inclut éviter le mensonge, la médisance, la moquerie, les paroles blessantes et le bavardage inutile.",
+      "pourquoi": "La langue est le plus petit organe et pourtant la source de la plupart des fautes — et des regrets. Une parole, une fois sortie, ne se rattrape pas : elle peut blesser durablement, briser une relation, détruire une réputation en une phrase. Réfléchis à la disproportion : quelques secondes de parole peuvent causer des années de dégât. À l'inverse, savoir se taire est une force tranquille qui t'évite d'innombrables problèmes. Psychologiquement, l'habitude de parler avant de penser trahit un manque de maîtrise de soi ; apprendre à marquer un temps avant de répondre, c'est reprendre le contrôle. Le Coran rappelle qu'aucune parole n'est prononcée sans qu'un observateur ne l'enregistre — de quoi mesurer le poids réel de ce qu'on laisse sortir.",
+      "histoire": {
+        "titre": "Ce qui jette les gens dans le Feu",
+        "recit": "Le Prophète ﷺ énuméra à un compagnon les piliers du bien, puis lui dit de retenir sa langue. L'homme s'étonna : « serons-nous jugés sur ce que nous disons ? » La réponse fut marquante : ce qui jette le plus les gens dans le Feu, ce sont les récoltes de leurs langues. Non pas les grands crimes d'abord, mais les mots — la médisance, le mensonge, la moquerie — qu'on lâche sans y penser. D'où la sagesse : qui se tait est sauvé."
+      },
+      "versets": [
+        {
+          "ref": "50:18",
+          "arabe": "مَّا يَلۡفِظُ مِن قَوۡلٍ إِلَّا لَدَيۡهِ رَقِيبٌ عَتِيدٞ",
+          "francais": "Il ne prononce pas une parole sans avoir auprès de lui un observateur prêt à l'inscrire"
+        },
+        {
+          "ref": "23:3",
+          "arabe": "وَٱلَّذِينَ هُمۡ عَنِ ٱللَّغۡوِ مُعۡرِضُونَ",
+          "francais": "qui se détournent des futilités"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "Que celui qui croit en Allah et au Jour dernier dise du bien ou se taise.",
+          "source": "Rapporté par al-Bukhari et Muslim",
+          "a_verifier": true
+        }
+      ],
+      "signes_de_force": [
+        "Tu réfléchis avant de répondre.",
+        "Tu sais te taire quand parler n'apporte rien.",
+        "Tu évites les conversations qui tournent à la critique."
+      ],
+      "remede": [
+        "Avant de parler, passe tes mots par trois filtres : est-ce vrai, utile, bienveillant ?",
+        "Entraîne-toi à la pause : une respiration avant de répondre.",
+        "Réduis le bavardage ; tout ne mérite pas d'être dit.",
+        "Remplace les paroles vaines par le dhikr."
+      ],
+      "action_du_jour": "Aujourd'hui, avant chaque parole sur quelqu'un, demande-toi : est-ce vrai, utile et bienveillant ?"
+    },
+    {
+      "id": "moderation",
+      "categorie": "vie",
+      "titre": "La modération en mangeant",
+      "arabe": "الاعتدال في الطعام",
+      "translit": "al-I'tidal fi t-ta'am",
+      "sous_titre": "Manger pour vivre, sans excès",
+      "definition": "La modération alimentaire, c'est manger ce dont le corps a besoin sans tomber dans l'excès. Le principe islamique est clair : remplir un tiers de nourriture, un tiers d'eau, et laisser un tiers pour le souffle.",
+      "pourquoi": "Ton corps t'est confié comme un dépôt (amâna) : en prendre soin fait partie de l'adoration. L'excès de nourriture alourdit autant le corps que le cœur. Sur le plan physique, trop manger fatigue, endort, et nuit à la santé sur la durée — la médecine moderne ne dit pas autre chose. Sur le plan spirituel et mental, un ventre trop plein engourdit l'esprit, rend la prière pesante et la concentration difficile, tandis qu'une légèreté raisonnable garde le cœur vif et clair. Le Prophète ﷺ a donné une mesure d'une justesse remarquable bien avant la nutrition moderne : « le fils d'Adam ne remplit pas de pire récipient que son ventre. » Comprends le principe, pas un chiffre rigide : la mesure, c'est la santé du corps et la clarté du cœur — pas la privation, mais l'équilibre.",
+      "histoire": {
+        "titre": "Le pire des récipients",
+        "recit": "Le Prophète ﷺ dit qu'il suffit au fils d'Adam de quelques bouchées pour tenir droit ; mais s'il lui faut absolument davantage, alors un tiers pour la nourriture, un tiers pour la boisson, un tiers pour le souffle. Une règle simple, mémorable, qui protège à la fois le corps et l'esprit. La sagesse n'est pas de se priver, mais de ne pas se laisser gouverner par l'appétit."
+      },
+      "versets": [
+        {
+          "ref": "7:31",
+          "arabe": "۞يَٰبَنِيٓ ءَادَمَ خُذُواْ زِينَتَكُمۡ عِندَ كُلِّ مَسۡجِدٖ وَكُلُواْ وَٱشۡرَبُواْ وَلَا تُسۡرِفُوٓاْۚ إِنَّهُۥ لَا يُحِبُّ ٱلۡمُسۡرِفِينَ",
+          "francais": "O enfants d'Adam, dans chaque lieu de Salât portez votre parure (vos habits). Et mangez et buvez; et ne commettez pas d'excès, car Il [Allah] n'aime pas ceux qui commettent des excès"
+        },
+        {
+          "ref": "20:81",
+          "arabe": "كُلُواْ مِن طَيِّبَٰتِ مَا رَزَقۡنَٰكُمۡ وَلَا تَطۡغَوۡاْ فِيهِ فَيَحِلَّ عَلَيۡكُمۡ غَضَبِيۖ وَمَن يَحۡلِلۡ عَلَيۡهِ غَضَبِي فَقَدۡ هَوَىٰ",
+          "francais": "«Mangez des bonnes choses que Nous vous avons attribuées et ne vous montrez pas ingrats, sinon Ma colère s'abattra sur vous: et celui sur qui Ma colère s'abat, va sûrement vers l'abîme"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "Le fils d'Adam ne remplit pas de récipient pire que son ventre. Quelques bouchées lui suffisent pour tenir le dos droit. S'il lui en faut plus : un tiers de nourriture, un tiers de boisson, un tiers d'air.",
+          "source": "Rapporté par at-Tirmidhi",
+          "a_verifier": true
+        }
+      ],
+      "signes_de_force": [
+        "Tu t'arrêtes avant d'être complètement rassasié.",
+        "Tu manges par faim, pas par ennui ou émotion.",
+        "Tu te sens léger et clair après les repas."
+      ],
+      "remede": [
+        "Arrête-toi quand tu n'as plus faim, pas quand tu es plein.",
+        "Mange lentement et en conscience, sans écran.",
+        "Ne mange pas pour calmer une émotion : nomme l'émotion à la place.",
+        "Garde le principe des trois tiers comme repère."
+      ],
+      "action_du_jour": "À ton prochain repas, arrête-toi quand tu n'as plus faim — sans aller jusqu'à être totalement rassasié."
+    },
+    {
+      "id": "silat_rahim",
+      "categorie": "vie",
+      "titre": "Les liens familiaux",
+      "arabe": "صِلة الرَّحِم",
+      "translit": "Silat ar-rahim",
+      "sous_titre": "Entretenir les liens du sang",
+      "definition": "La silat ar-rahim, c'est maintenir et honorer les liens de parenté : parents, fratrie, proches — par la visite, le contact, l'aide, la bonne parole — même envers ceux qui ne te le rendent pas.",
+      "pourquoi": "Couper les liens familiaux, c'est se couper d'une partie de soi. L'être humain a besoin d'appartenance ; les proches sont un filet de sécurité affectif et concret face aux épreuves de la vie. Les rancunes familiales, en revanche, sont un poids qui ronge en silence pendant des années, des deux côtés. Spirituellement, l'islam accorde à ce lien une place immense : le mot « rahim » (utérus, lien du sang) partage sa racine avec « ar-Rahmân » (le Tout-Miséricordieux) — celui qui maintient le lien reste relié à la miséricorde, celui qui le coupe s'en coupe. Et il est promis que maintenir ces liens prolonge la vie et élargit la subsistance. Comprends-le ainsi : on ne perd jamais à tendre la main aux siens, même quand l'orgueil pousse à se fermer.",
+      "histoire": {
+        "titre": "Le lien attaché au Miséricordieux",
+        "recit": "Il est rapporté que le lien de parenté (ar-rahim) se tient et dit : voici la place de celui qui cherche refuge contre la rupture. Et Allah répond : n'es-tu pas satisfait que Je sois lié à qui te maintient, et coupé de qui te coupe ? Image saisissante : entretenir les siens, ce n'est pas qu'une affaire de famille — c'est rester branché à la miséricorde divine elle-même."
+      },
+      "versets": [
+        {
+          "ref": "4:1",
+          "arabe": "يَـٰٓأَيُّهَا ٱلنَّاسُ ٱتَّقُواْ رَبَّكُمُ ٱلَّذِي خَلَقَكُم مِّن نَّفۡسٖ وَٰحِدَةٖ وَخَلَقَ مِنۡهَا زَوۡجَهَا وَبَثَّ مِنۡهُمَا رِجَالٗا كَثِيرٗا وَنِسَآءٗۚ وَٱتَّقُواْ ٱللَّهَ ٱلَّذِي تَسَآءَلُونَ بِهِۦ وَٱلۡأَرۡحَامَۚ إِنَّ ٱللَّهَ كَانَ عَلَيۡكُمۡ رَقِيبٗا",
+          "francais": "O hommes! Craignez votre Seigneur qui vous a créés d'un seul être, et a créé de celui-ci son épouse, et qui de ces deux là a fait répandre (sur la terre) beaucoup d'hommes et de femmes. Craignez Allah au nom duquel vous vous implorez les uns les autres, et craignez de rompre les liens du sang. Certes Allah vous observe parfaitement"
+        },
+        {
+          "ref": "13:21",
+          "arabe": "وَٱلَّذِينَ يَصِلُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيَخۡشَوۡنَ رَبَّهُمۡ وَيَخَافُونَ سُوٓءَ ٱلۡحِسَابِ",
+          "francais": "qui unissent ce qu'Allah a commandé d'unir, redoutent leur Seigneur et craignent une malheureuse reddition de compte"
+        }
+      ],
+      "hadiths": [
+        {
+          "texte": "Celui qui aime que sa subsistance soit élargie et sa vie prolongée, qu'il maintienne les liens de parenté.",
+          "source": "Rapporté par al-Bukhari et Muslim",
+          "a_verifier": true
+        }
+      ],
+      "signes_de_force": [
+        "Tu prends des nouvelles des tiens sans attendre qu'ils le fassent.",
+        "Tu pardonnes les froissements de famille au lieu de les entretenir.",
+        "Tu aides un proche dans le besoin, même discrètement."
+      ],
+      "remede": [
+        "Reprends contact avec un proche que tu as négligé, sans attendre le premier pas.",
+        "Si une rancune existe, fais le premier geste — c'est la force, pas la faiblesse.",
+        "Appelle tes parents régulièrement, ne te contente pas d'y penser.",
+        "Maintiens le lien même avec ceux qui le coupent : la récompense est là."
+      ],
+      "action_du_jour": "Aujourd'hui, contacte un membre de ta famille que tu n'as pas appelé depuis longtemps."
+    }
+  ]
+}

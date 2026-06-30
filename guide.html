@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&amp;family=Epilogue:wght@100;200;300;400;500&amp;family=Amiri:ital@0;1&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'soft-beige': '#F9F4F0',
+          'warm-orange': '#F3D5B5',
+          'deep-brown': '#4A3728',
+          'accent-orange': '#E69B5F',
+          'accent-ink': '#A85F27',
+        },
+        fontFamily: {
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+          thin: ['Epilogue', 'sans-serif'],
+          serif: ['Amiri', 'serif'],
+        },
+      },
+    },
+  };
+</script>
+<style type="text/tailwindcss">
+  @layer base {
+    body { @apply bg-soft-beige text-deep-brown font-sans antialiased; }
+  }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; }
+  .bg-main-gradient { background: linear-gradient(180deg, #F3D5B5 0%, #F9F4F0 45%); }
+  .glass-panel { background: rgba(255,255,255,0.42); -webkit-backdrop-filter: blur(22px) saturate(145%); backdrop-filter: blur(22px) saturate(145%); border: 1px solid rgba(255,255,255,0.55); box-shadow: 0 10px 34px -14px rgba(74,55,40,0.20), inset 0 1px 1px rgba(255,255,255,0.65); }
+  .glass-soft { background: rgba(255,255,255,0.38); -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%); }
+  .mosque-silhouette {
+    mask-image: linear-gradient(to bottom, black 20%, transparent 90%);
+    -webkit-mask-image: linear-gradient(to bottom, black 20%, transparent 90%);
+    opacity: 0.25;
+  }
+  .custom-scrollbar::-webkit-scrollbar { display: none; }
+  .custom-scrollbar { scrollbar-width: none; }
+  .tab-underline { transition: left 380ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .clamp2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  @keyframes fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-up { animation: fade-up 360ms cubic-bezier(0.22,1,0.36,1) both; }
+</style>
+<style>
+  body { min-height: max(884px, 100dvh); }
+</style>
+<link rel="stylesheet" href="assets/css/app.css"/>
+</head>
+<body class="min-h-screen">
+
+<div class="fixed top-0 left-0 right-0 h-80 overflow-hidden pointer-events-none z-0 mosque-silhouette" style="opacity:.26">
+<svg class="w-full h-full fill-deep-brown translate-y-4" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.4">
+<path d="M210,330 C210,300 226,272 250,256 C274,272 290,300 290,330 Z"></path>
+<path d="M495,330 C495,295 513,262 540,244 C567,262 585,295 585,330 Z"></path>
+<path d="M735,330 C735,302 749,276 770,260 C791,276 805,302 805,330 Z"></path>
+<rect x="144" y="210" width="12" height="120"></rect>
+<path d="M145,210 C145,203 147,198 150,196 C153,198 155,203 155,210 Z"></path>
+<rect x="614" y="200" width="12" height="130"></rect>
+<path d="M615,200 C615,193 617,188 620,186 C623,188 625,193 625,200 Z"></path>
+<rect x="874" y="215" width="11" height="115"></rect>
+<path d="M875,215 C875,208 877,203 880,201 C883,203 885,208 885,215 Z"></path>
+</g>
+<g>
+<path d="M0,400 L0,342 Q25,320 50,318 Q75,320 100,342 Q125,320 150,318 Q175,320 200,342 Q225,320 250,318 Q275,320 300,342 Q325,320 350,318 Q375,320 400,342 Q425,320 450,318 Q475,320 500,342 Q525,320 550,318 Q575,320 600,342 Q625,320 650,318 Q675,320 700,342 Q725,320 750,318 Q775,320 800,342 Q825,320 850,318 Q875,320 900,342 Q925,320 950,318 Q975,320 1000,342 L1000,400 Z"></path>
+<rect x="296" y="330" width="108" height="12"></rect>
+<path d="M280,336 C280,280 300,235 350,210 C400,235 420,280 420,336 Z"></path>
+<path d="M350,189 A7,7 0 1,0 350,203 A5.46,5.46 0 1,1 350,189 Z"></path>
+<rect x="596" y="330" width="108" height="12"></rect>
+<path d="M580,336 C580,280 600,235 650,210 C700,235 720,280 720,336 Z"></path>
+<path d="M650,189 A7,7 0 1,0 650,203 A5.46,5.46 0 1,1 650,189 Z"></path>
+<rect x="482" y="120" width="36" height="222"></rect>
+<rect x="474" y="176" width="52" height="10"></rect>
+<rect x="476" y="130" width="48" height="9"></rect>
+<path d="M484,120 C484,104 490,92 500,86 C510,92 516,104 516,120 Z"></path>
+<rect x="499" y="66" width="2" height="20"></rect>
+<path d="M500,51 A7,7 0 1,0 500,65 A5.46,5.46 0 1,1 500,51 Z"></path>
+<rect x="190" y="170" width="20" height="172"></rect>
+<rect x="184" y="196" width="32" height="8"></rect>
+<path d="M191,170 C191,159 195,150 200,146 C205,150 209,159 209,170 Z"></path>
+<rect x="199" y="130" width="2" height="16"></rect>
+<rect x="790" y="170" width="20" height="172"></rect>
+<rect x="784" y="196" width="32" height="8"></rect>
+<path d="M791,170 C791,159 795,150 800,146 C805,150 809,159 809,170 Z"></path>
+<rect x="799" y="130" width="2" height="16"></rect>
+<rect x="86" y="332" width="48" height="10"></rect>
+<path d="M70,338 C70,300 86,268 110,250 C134,268 150,300 150,338 Z"></path>
+<circle cx="110" cy="242" r="4"></circle>
+<rect x="866" y="332" width="48" height="10"></rect>
+<path d="M850,338 C850,300 866,268 890,250 C914,268 930,300 930,338 Z"></path>
+<circle cx="890" cy="242" r="4"></circle>
+</g>
+</svg>
+</div>
+<div class="fixed inset-0 pointer-events-none z-[-1] overflow-hidden">
+<div class="absolute inset-0 bg-main-gradient"></div>
+<div class="absolute -left-16 top-[42%] w-72 h-72 rounded-full" style="background:radial-gradient(circle,rgba(230,155,95,0.15) 0%,transparent 66%)"></div>
+<div class="absolute -right-24 top-[62%] w-96 h-96 rounded-full" style="background:radial-gradient(circle,rgba(243,213,181,0.42) 0%,transparent 70%)"></div>
+</div>
+
+<div class="relative z-10 pb-32">
+
+<header class="px-6 pt-14 pb-6 text-center">
+<p class="text-[10px] uppercase tracking-[0.32em] font-medium text-deep-brown/70 mb-2">Comprendre, pas juger</p>
+<h1 class="text-[28px] tracking-tight text-deep-brown" style="font-family:'Epilogue',sans-serif;font-weight:300;">Guide</h1>
+</header>
+
+<main class="px-5 space-y-5">
+
+<section id="featured"></section>
+
+<section>
+<div class="relative flex items-center border-b border-deep-brown/10">
+<button data-filter="all" class="tab-btn flex-1 py-3.5 text-[9px] font-semibold uppercase tracking-[0.12em] text-deep-brown transition-colors">Tout</button>
+<button data-filter="coeur" class="tab-btn flex-1 py-3.5 text-[9px] font-semibold uppercase tracking-[0.12em] text-deep-brown/65 transition-colors">Le cœur</button>
+<button data-filter="caractere" class="tab-btn flex-1 py-3.5 text-[9px] font-semibold uppercase tracking-[0.12em] text-deep-brown/65 transition-colors">Le caractère</button>
+<button data-filter="vie" class="tab-btn flex-1 py-3.5 text-[9px] font-semibold uppercase tracking-[0.12em] text-deep-brown/65 transition-colors">La vie</button>
+<div id="tabUnderline" class="tab-underline absolute bottom-0 h-[2px] bg-accent-orange rounded-full" style="width:25%;left:0"></div>
+</div>
+</section>
+
+<section id="grid" class="grid grid-cols-2 gap-3 items-stretch"></section>
+
+</main>
+</div>
+
+<script src="assets/js/bibliotheque-data.js"></script>
+<script src="assets/js/guide-illustrations.js"></script>
+<script>
+const fiches = (window.BIBLIO && window.BIBLIO.fiches) || [];
+const ILL = window.GUIDE_ILL || {};
+const CAT = { coeur: 'Le cœur', caractere: 'Le caractère', vie: 'La vie' };
+
+let filter = 'all';
+const grid = document.getElementById('grid');
+
+function card(f, i){
+  return `
+    <a href="detail.html?id=${f.id}" class="glass-soft rounded-[1.4rem] border border-white/40 px-4 pt-6 pb-5 flex flex-col items-center text-center fade-up active:scale-[0.98] transition" style="animation-delay:${i*35}ms">
+      <div class="w-[44px] h-[44px] text-accent-orange">${ILL[f.id] || ''}</div>
+      <h3 class="text-[14px] font-light text-deep-brown tracking-tight leading-tight mt-3.5">${f.titre}</h3>
+      <p class="text-[11px] font-light text-deep-brown/65 leading-snug mt-1.5 clamp2">${f.sous_titre || ''}</p>
+    </a>`;
+}
+
+function render(){
+  const items = fiches.filter(f => filter === 'all' || f.categorie === filter);
+  grid.innerHTML = items.map(card).join('');
+}
+
+// Lecture du jour (change chaque jour)
+const featured = fiches[new Date().getDate() % (fiches.length || 1)];
+if (featured) {
+  document.getElementById('featured').innerHTML = `
+    <a href="detail.html?id=${featured.id}" class="glass-panel rounded-[1.75rem] px-5 py-4 flex items-center gap-4 active:scale-[0.99] transition">
+      <div class="shrink-0 w-14 h-14 rounded-2xl flex items-center justify-center text-accent-orange" style="background:rgba(230,155,95,0.10)">
+        <div class="w-9 h-9">${ILL[featured.id] || ''}</div>
+      </div>
+      <div class="flex-1 min-w-0">
+        <p class="text-[9px] font-semibold uppercase tracking-[0.3em] text-accent-ink mb-1">Lecture du jour</p>
+        <h3 class="text-[16px] font-light text-deep-brown tracking-tight">${featured.titre}</h3>
+        <p class="text-[11px] font-light text-deep-brown/65 mt-0.5 truncate">${featured.sous_titre || ''}</p>
+      </div>
+      <span class="material-symbols-outlined text-deep-brown/30 text-[22px]">chevron_right</span>
+    </a>`;
+}
+
+const tabs = [...document.querySelectorAll('.tab-btn')];
+tabs.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === filter)));
+tabs.forEach((btn, idx) => {
+  btn.addEventListener('click', () => {
+    filter = btn.dataset.filter;
+    tabs.forEach(b => {
+      b.classList.toggle('text-deep-brown', b === btn);
+      b.classList.toggle('text-deep-brown/65', b !== btn);
+      b.setAttribute('aria-pressed', String(b === btn));
+    });
+    document.getElementById('tabUnderline').style.left = `${idx * 25}%`;
+    render();
+  });
+});
+
+render();
+</script>
+
+<script src="assets/js/nav.js"></script>
+<script>injectNav('guide');</script>
+</body>
+</html>

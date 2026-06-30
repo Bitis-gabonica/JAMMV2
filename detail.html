@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Guide · Lecture</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600&amp;family=Epilogue:wght@100;200;300;400;500&amp;family=Amiri:ital@0;1&amp;family=Scheherazade+New:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'soft-beige': '#F9F4F0',
+          'warm-orange': '#F3D5B5',
+          'deep-brown': '#4A3728',
+          'accent-orange': '#E69B5F',
+          'accent-ink': '#A85F27',
+        },
+        fontFamily: {
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+          thin: ['Epilogue', 'sans-serif'],
+          serif: ['Amiri', 'serif'],
+          uthmani: ['"Scheherazade New"', 'serif'],
+        },
+      },
+    },
+  };
+</script>
+<style type="text/tailwindcss">
+  @layer base {
+    body { @apply bg-soft-beige text-deep-brown font-sans antialiased; }
+  }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; }
+  .bg-main-gradient { background: linear-gradient(180deg, #F3D5B5 0%, #F9F4F0 38%); }
+  .glass-panel { background: rgba(255,255,255,0.42); -webkit-backdrop-filter: blur(20px) saturate(140%); backdrop-filter: blur(20px) saturate(140%); border: 1px solid rgba(255,255,255,0.55); }
+  .read p { text-wrap: pretty; }
+  @keyframes fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-up { animation: fade-up 500ms cubic-bezier(0.22,1,0.36,1) both; }
+  @media (prefers-reduced-motion: reduce) { .fade-up { animation: none !important; } }
+</style>
+<style>
+  body { min-height: max(884px, 100dvh); }
+</style>
+<link rel="stylesheet" href="assets/css/app.css"/>
+</head>
+<body class="min-h-screen">
+
+<div class="fixed inset-0 bg-main-gradient pointer-events-none z-[-1]"></div>
+<div class="fixed inset-0 pointer-events-none z-[-1] overflow-hidden">
+<div class="absolute left-1/2 -translate-x-1/2 top-[44px] w-72 h-72 rounded-full" style="background:radial-gradient(circle,rgba(230,155,95,0.20) 0%,transparent 62%)"></div>
+<div class="absolute -left-20 bottom-[-6%] w-80 h-80 rounded-full" style="background:radial-gradient(circle,rgba(243,213,181,0.38) 0%,transparent 70%)"></div>
+</div>
+<div class="absolute top-0 left-0 right-0 h-[24rem] overflow-hidden pointer-events-none z-0" style="-webkit-mask-image:linear-gradient(to bottom,black 30%,transparent 92%);mask-image:linear-gradient(to bottom,black 30%,transparent 92%)">
+<svg class="w-full h-full" viewBox="0 0 1000 560" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="#4A3728" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+<path d="M286,520 C286,360 360,250 500,205 C640,250 714,360 714,520" stroke-width="1.4" opacity="0.20"></path>
+<path d="M320,520 C320,378 384,282 500,242 C616,282 680,378 680,520" stroke-width="1" opacity="0.13"></path>
+<g transform="translate(500,196)" stroke-width="1.1" opacity="0.22">
+<rect x="-13" y="-13" width="26" height="26"></rect>
+<rect x="-13" y="-13" width="26" height="26" transform="rotate(45)"></rect>
+</g>
+<circle cx="500" cy="196" r="2" fill="#4A3728" stroke="none" opacity="0.3"></circle>
+<path d="M180,150 l2.6,7.5 7.5,2.6 -7.5,2.6 -2.6,7.5 -2.6,-7.5 -7.5,-2.6 7.5,-2.6 z" fill="#4A3728" stroke="none" opacity="0.13"></path>
+<path d="M820,168 l2.3,6.6 6.6,2.3 -6.6,2.3 -2.3,6.6 -2.3,-6.6 -6.6,-2.3 6.6,-2.3 z" fill="#4A3728" stroke="none" opacity="0.11"></path>
+</g>
+</svg>
+</div>
+
+<header class="relative z-10 px-5 pt-11">
+<button aria-label="Retour" onclick="history.length>1?history.back():location.href='guide.html'" class="w-11 h-11 -ml-2 flex items-center justify-center text-deep-brown/70 active:scale-95 transition">
+<span class="material-symbols-outlined text-[22px]">arrow_back_ios_new</span>
+</button>
+</header>
+
+<div id="content" class="relative z-10 pb-24 read"></div>
+
+<script src="assets/js/bibliotheque-data.js"></script>
+<script>
+const fiches = (window.BIBLIO && window.BIBLIO.fiches) || [];
+const AVERT = (window.BIBLIO && window.BIBLIO._doc && window.BIBLIO._doc.avertissement) || '';
+const CAT = { coeur: 'Le cœur', caractere: 'Le caractère', vie: 'La vie' };
+
+const params = new URLSearchParams(location.search);
+const id = params.get('id') || (fiches[0] && fiches[0].id);
+const f = fiches.find(x => x.id === id) || fiches[0];
+
+function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+function marker(t){
+  return `<div class="flex flex-col items-center mt-14 mb-6">
+    <div class="w-7 h-px bg-accent-orange/40 mb-4"></div>
+    <h2 class="text-[9.5px] uppercase tracking-[0.38em] font-semibold text-accent-ink">${t}</h2>
+  </div>`;
+}
+function para(s){ return `<p class="text-[14.5px] font-light text-deep-brown/85 leading-[1.95]">${esc(s)}</p>`; }
+function refLabel(r){ return 'Coran ' + esc(String(r).replace(':', ' : ')); }
+
+function build(){
+  if(!f){ document.getElementById('content').innerHTML = '<p class="px-7 pt-10 text-center text-deep-brown/70">Fiche introuvable.</p>'; return; }
+  let h = '';
+
+  // En-tête : mot arabe en grand (calligraphie)
+  h += `<section class="px-7 pt-3 pb-2 text-center fade-up">
+    <p class="text-[10px] uppercase tracking-[0.32em] font-medium text-deep-brown/70 mb-5">${CAT[f.categorie] || ''}</p>
+    <p class="font-uthmani text-[58px] leading-none text-deep-brown/90" dir="rtl">${esc(f.arabe)}</p>
+    <h1 class="text-[26px] tracking-tight text-deep-brown mt-5" style="font-family:'Epilogue',sans-serif;font-weight:300;">${esc(f.titre)}</h1>
+    <p class="font-serif italic text-[13px] text-deep-brown/65 mt-1.5">${esc(f.translit)}</p>
+    <p class="text-[12.5px] font-light text-deep-brown/80 leading-relaxed max-w-[300px] mx-auto mt-4">${esc(f.sous_titre)}</p>
+  </section>`;
+
+  // Définition (intro)
+  h += `<section class="px-7 mt-8 max-w-[560px] mx-auto">${para(f.definition)}</section>`;
+
+  // Pourquoi (le cœur)
+  if(f.pourquoi){
+    h += `<section class="px-7 max-w-[560px] mx-auto">${marker('Pourquoi')}${para(f.pourquoi)}</section>`;
+  }
+
+  // Histoire
+  if(f.histoire){
+    h += `<section class="px-7 max-w-[560px] mx-auto">${marker('Une histoire')}
+      <h3 class="font-serif italic text-[16px] text-deep-brown/85 text-center mb-5">${esc(f.histoire.titre)}</h3>
+      ${para(f.histoire.recit)}</section>`;
+  }
+
+  // Versets
+  if(f.versets && f.versets.length){
+    let v = marker('Dans le Coran');
+    f.versets.forEach((x, i) => {
+      v += `<div class="text-center ${i>0 ? 'mt-10 pt-10 border-t border-deep-brown/[0.07]' : 'mt-1'}">
+        <p class="font-uthmani text-[26px] leading-[2.05] text-deep-brown/90 px-1" dir="rtl">${esc(x.arabe)}</p>
+        <p class="text-[13px] font-light italic text-deep-brown/80 leading-relaxed mt-5 max-w-[320px] mx-auto">${esc(x.francais)}</p>
+        <p class="text-[9.5px] uppercase tracking-[0.22em] font-semibold text-accent-ink mt-4">${refLabel(x.ref)}</p>
+      </div>`;
+    });
+    h += `<section class="px-7 max-w-[560px] mx-auto">${v}</section>`;
+  }
+
+  // Hadith
+  if(f.hadiths && f.hadiths.length){
+    let hd = marker('Hadith');
+    f.hadiths.forEach((x) => {
+      hd += `<p class="font-serif italic text-[15px] text-deep-brown/85 leading-[1.85] text-center px-2">« ${esc(x.texte)} »</p>
+        <p class="text-[10px] uppercase tracking-[0.18em] text-deep-brown/60 text-center mt-4">${esc(x.source)}</p>`;
+    });
+    h += `<section class="px-7 max-w-[560px] mx-auto">${hd}</section>`;
+  }
+
+  // Signes (vices) ou signes de force (vertus)
+  const signes = f.signes || f.signes_de_force;
+  if(signes && signes.length){
+    const label = f.signes ? 'Te reconnais-tu ?' : 'Tes points forts';
+    let s = marker(label);
+    s += '<div class="space-y-3.5 max-w-[420px] mx-auto">' + signes.map(x => `
+      <div class="flex items-start gap-3.5">
+        <span class="shrink-0 w-1.5 h-1.5 rounded-full bg-accent-orange/80 mt-[7px]"></span>
+        <p class="text-[13.5px] font-light text-deep-brown/80 leading-relaxed">${esc(x)}</p>
+      </div>`).join('') + '</div>';
+    h += `<section class="px-7 max-w-[560px] mx-auto">${s}</section>`;
+  }
+
+  // Remède
+  if(f.remede && f.remede.length){
+    let r = marker('Le remède');
+    r += '<div class="space-y-4 max-w-[440px] mx-auto">' + f.remede.map((x, i) => `
+      <div class="flex items-start gap-4">
+        <span class="shrink-0 text-[12px] font-semibold text-accent-ink tabular-nums mt-[3px] w-4 text-center">${i+1}</span>
+        <p class="text-[13.5px] font-light text-deep-brown/85 leading-[1.7]">${esc(x)}</p>
+      </div>`).join('') + '</div>';
+    h += `<section class="px-7 max-w-[560px] mx-auto">${r}</section>`;
+  }
+
+  // Action du jour
+  if(f.action_du_jour){
+    h += `<section class="px-5 mt-14 max-w-[520px] mx-auto">
+      <div class="glass-panel rounded-[2rem] px-6 py-7 text-center shadow-[0_14px_40px_-18px_rgba(74,55,40,0.22)]">
+        <p class="text-[9.5px] uppercase tracking-[0.38em] font-semibold text-accent-ink mb-4">Aujourd'hui</p>
+        <p class="text-[14.5px] font-light text-deep-brown/90 leading-[1.8]">${esc(f.action_du_jour)}</p>
+      </div>
+    </section>`;
+  }
+
+  // Clôture
+  h += `<div class="flex justify-center mt-16 mb-4 opacity-50">
+    <svg width="24" height="24" viewBox="0 0 26 26" fill="none" stroke="#E69B5F" stroke-width="0.9"><rect x="5" y="5" width="16" height="16"/><rect x="5" y="5" width="16" height="16" transform="rotate(45 13 13)"/></svg>
+  </div>`;
+
+  // Avertissement (source de vérité, depuis le JSON)
+  if(AVERT){
+    h += `<p class="px-9 mt-2 text-[10.5px] font-light text-deep-brown/55 leading-relaxed text-center max-w-[460px] mx-auto">${esc(AVERT)}</p>`;
+  }
+
+  document.getElementById('content').innerHTML = h;
+  document.title = 'Guide · ' + (f.titre || 'Lecture');
+}
+
+build();
+</script>
+</body>
+</html>
